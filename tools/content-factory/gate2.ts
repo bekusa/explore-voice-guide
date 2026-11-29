@@ -93,6 +93,9 @@ export async function gate2Attractions(
   list: AttractionItem[],
   city: { lat: number; lng: number } | null,
   cityName = "",
+  /** Villages and small settlements (Beka 2026-11-29): keep only what can be shown to exist, an item with an English
+   *  Wikipedia article or one the map finds inside this place. No minimum size; an unverifiable item is dropped. */
+  strict = false,
 ): Promise<GateResult & { kept: AttractionItem[]; dropped: { name: string; reason: string }[]; fixedCoords: string[] }> {
   const G = CONFIG.geo;
   const soft: string[] = [];
@@ -107,6 +110,11 @@ export async function gate2Attractions(
     const sum = await wikiSummary(name);
     if (!sum.exists) soft.push(`no_enwiki_article:${name}`);
     if (sum.type === "disambiguation") soft.push(`disambiguation_title:${name}`);
+    if (strict && !sum.exists) {
+      const found = city && cityName ? await geocodeInCity(name, cityName) : null;
+      if (!found || km(city!, found) > G.maxKmPackaged) { dropped.push({ name, reason: "unverified" }); continue; }
+      item = { ...item, lat: found.lat, lng: found.lng };
+    }
     const own = typeof item.lat === "number" && typeof item.lng === "number" ? { lat: item.lat, lng: item.lng } : null;
     const wpos = typeof sum.lat === "number" && typeof sum.lng === "number" ? { lat: sum.lat, lng: sum.lng } : null;
     if (own && wpos && km(own, wpos) > 25) soft.push(`coords_disagree:${name}:${Math.round(km(own, wpos))}km`);
@@ -148,6 +156,6 @@ export async function gate2Attractions(
   const kept = scored.filter((s) => !tooMany.includes(s)).map((s) => s.item);
   if (dropped.length) soft.push(`dropped:${dropped.map((d) => `${d.name}(${d.reason})`).join(";")}`);
   if (fixedCoords.length) soft.push(`coords_fixed_by_city_geocode:${fixedCoords.join(";")}`);
-  if (kept.length < CONFIG.attractions.minItems) hard.push(`too_few_after_grounding:${kept.length}`);
+  if (kept.length < (strict ? 1 : CONFIG.attractions.minItems)) hard.push(`too_few_after_grounding:${kept.length}`);
   return { hard, soft, metrics: { kept: kept.length, dropped: dropped.length, coords_fixed: fixedCoords.length }, kept, dropped, fixedCoords };
 }

@@ -323,7 +323,7 @@ async function processCity(job: Job) {
     const g1raw = gate1Attractions(list, base ? genCount : maxItems);
     // An extend that needs only 1-2 more items is fine with 1-2 new ones (Szczecin 29 + 1 went to
     // review on Gate 1's minimum of 3).
-    const g1 = base && list.length > 0 ? { ...g1raw, hard: g1raw.hard.filter((h) => !h.startsWith("items_under:")) } : g1raw;
+    const g1 = (base || job.meta.any_size) && list.length > 0 ? { ...g1raw, hard: g1raw.hard.filter((h) => !h.startsWith("items_under:")) } : g1raw;
     // The model sometimes declines a city in prose (Damascus, first try at Pyongyang).
     // The app shows nothing in that case; give it one more try, then skip.
     const declined = !gen.payload && !/[{[]/.test(gen.call.text.slice(0, 200));
@@ -336,7 +336,9 @@ async function processCity(job: Job) {
       continue;
     }
     say("gate1 · gate2", job, `contract and grounding, ${list.length} new places`);
-    const g2 = await gate2Attractions(list, center, job.name);
+    const g2 = await gate2Attractions(list, center, job.name, job.meta.any_size === true);
+    // A village where nothing can be verified gets no list at all; rolling again would only invite invention.
+    if (job.meta.any_size && g2.kept.length === 0) return finish(job, "skipped", cost, { last_error: "no verifiable place" });
     // same for Gate 2's minimum: on an extend, 1-2 grounded new items are a valid result
     const g2hard = base && g2.kept.length > 0 ? g2.hard.filter((h) => !h.startsWith("too_few_after_grounding:")) : g2.hard;
     const edited = g2.dropped.length > 0 || g2.fixedCoords.length > 0;
