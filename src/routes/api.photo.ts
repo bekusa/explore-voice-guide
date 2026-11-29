@@ -527,6 +527,23 @@ type WikiSummaryResponse = {
   title?: string;
 };
 
+let lastPlacesPhotoLog = 0;
+
+/** Log a refused Places call — at most once a minute per Worker. */
+async function reportPlacesPhotoFailure(res: Response, query: string): Promise<void> {
+  const detail = await res.text().catch(() => "");
+  const now = Date.now();
+  if (now - lastPlacesPhotoLog < 60_000) return;
+  lastPlacesPhotoLog = now;
+  await logError({
+    service: "google-places",
+    route: "/api/photo",
+    status: res.status,
+    message: `Places searchText HTTP ${res.status}: ${detail.slice(0, 300)}`,
+    context: { query: query.slice(0, 120) },
+  });
+}
+
 /**
  * Google Places photo lookup. Tries multiple query variants because
  * Google's `findplacefromtext` is sensitive to query wording — a bare
@@ -580,7 +597,14 @@ async function googlePhoto(q: string, city: string | null): Promise<string | nul
         languageCode: "en",
       }),
     });
-    if (!searchRes.ok) continue;
+    if (!searchRes.ok) {
+      /* Beka 2026-11-29: Google refused every call from 11 November
+       * (billing account closed) and photos quietly fell back to
+       * Wikipedia with no trace anywhere. Now logged, once a minute at
+       * most per Worker. */
+      await reportPlacesPhotoFailure(searchRes, variant);
+      continue;
+    }
 
     const searchData = (await searchRes.json()) as SearchTextResponse;
     const photoName = searchData.places?.[0]?.photos?.[0]?.name;

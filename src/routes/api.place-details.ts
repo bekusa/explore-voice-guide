@@ -263,12 +263,19 @@ async function lookupPlace(
   });
 
   if (!res.ok) {
-    // 403 here almost always means "Places API (New) is not enabled on
-    // this Cloud project" rather than a bad key — worth spelling out,
-    // because that is the exact failure the account move can cause.
+    /* THROW, never return null. Beka 2026-11-29: from 11 November every
+     * lookup came back "not found" — 1,300+ rows in a fortnight, 0 found
+     * — because Google refused every call (the project's billing account
+     * was closed) and this branch returned null, which the caller treats
+     * as "Google has no such place" and caches for 30 days. Nothing was
+     * logged either. Thrown, it lands in the caller's catch: logged as
+     * google-places with the status, and not cached, so the place is
+     * looked up again once Google answers. (A 403 here can also mean
+     * Places API (New) is not enabled on the project.) */
     const detail = await res.text().catch(() => "");
-    console.warn("[api.place-details] searchText HTTP", res.status, detail.slice(0, 200));
-    return null;
+    const err = new Error(`Places searchText HTTP ${res.status}: ${detail.slice(0, 300)}`);
+    (err as Error & { status?: number }).status = res.status;
+    throw err;
   }
 
   const json = (await res.json()) as { places?: NewApiPlace[] };
@@ -339,6 +346,7 @@ export const Route = createFileRoute("/api/place-details")({
         } catch (err) {
           console.warn("[api.place-details] lookup threw", err);
           const { message, kind } = describeThrown(err);
+          const status = (err as { status?: unknown })?.status;
           /* Logged even though we answer 200: the caller cannot tell
            * "Google says this place has no hours" from "Google was
            * down", and before this the second case was invisible.
@@ -346,7 +354,7 @@ export const Route = createFileRoute("/api/place-details")({
           await logError({
             service: "google-places",
             route: "/api/place-details",
-            kind,
+            ...(typeof status === "number" ? { status } : { kind }),
             message,
             context: { name: name.slice(0, 120), city: city?.slice(0, 80) ?? null },
           });

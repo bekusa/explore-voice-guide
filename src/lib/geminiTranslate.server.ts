@@ -118,6 +118,23 @@ export async function geminiTranslateBatch(
     return texts;
   }
 
+  /* Big batches go in pieces, one after another. A 582-string request on
+   * 2026-11-28 ran out of output room mid-JSON (finishReason MAX_TOKENS)
+   * and failed whole. Sequential, not parallel: parallel pieces are
+   * exactly the burst that trips a per-minute limit. If any piece fails,
+   * the whole batch is returned untranslated — same rule as below, a
+   * half-translated payload must never be cached. */
+  const chunks = chunkTexts(texts);
+  if (chunks.length > 1) {
+    const out: string[] = [];
+    for (const part of chunks) {
+      const done = await geminiTranslateBatch(part, targetLangName);
+      if (done === part || done.every((t, i) => t === part[i])) return texts;
+      out.push(...done);
+    }
+    return out;
+  }
+
   const ctx = { target: targetLangName, strings: texts.length };
 
   /* Beka 2026-11-28, hours after the switch: "კიდე ჩავარდა". The new
@@ -161,6 +178,28 @@ export async function geminiTranslateBatch(
 }
 
 type Item = { id: number; text: string };
+
+/** Up to 80 strings and ~6,000 source characters per request — a full
+ *  guide script (one long string) still travels alone, in one piece. */
+const MAX_ITEMS = 80;
+const MAX_CHARS = 6000;
+
+function chunkTexts(texts: string[]): string[][] {
+  const chunks: string[][] = [];
+  let cur: string[] = [];
+  let chars = 0;
+  for (const t of texts) {
+    if (cur.length > 0 && (cur.length >= MAX_ITEMS || chars + t.length > MAX_CHARS)) {
+      chunks.push(cur);
+      cur = [];
+      chars = 0;
+    }
+    cur.push(t);
+    chars += t.length;
+  }
+  if (cur.length > 0) chunks.push(cur);
+  return chunks;
+}
 
 /**
  * One request: items with ids in, Map id → translation out. null on a

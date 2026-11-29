@@ -41,11 +41,20 @@ async function reportFailure(what: string, message: string, target: string): Pro
   if (now - (lastLogged.get(what) ?? 0) < 60_000) return;
   lastLogged.set(what, now);
   const status = Number(/HTTP (\d{3})/.exec(message)?.[1]) || null;
+  // Google answers a used-up quota with 403 "User Rate Limit Exceeded"
+  // (domain usageLimits). That is a limit, not a rejected key — filed as
+  // "quota" so the dashboard does not send anyone to replace a key that
+  // works (Beka 2026-11-29 saw "key rejected" for exactly this).
+  const isLimit = /rate limit|usageLimits|quota/i.test(message);
   await logError({
     service: "google-translate",
     route: "translate",
     status,
-    ...(status == null ? { kind: what === "config" ? "auth" : "bad-response" } : {}),
+    ...(isLimit
+      ? { kind: "quota" as const }
+      : status == null
+        ? { kind: what === "config" ? ("auth" as const) : ("bad-response" as const) }
+        : {}),
     message: `${what}: ${message}`.slice(0, 600),
     context: { target },
   });
