@@ -351,8 +351,19 @@ def parse_hubcards(old):
     for m in re.finditer(r'<a class="hub-card" href="([^"]+)"><span class="hc-head"><b>(.*?)</b><span class="km">(.*?)</span></span><span class="mp-brief">(.*?)</span></a>', old or ""):
         cnt = re.match(r"(\d+)", m.group(3))
         out.append({"url": html.unescape(m.group(1)), "name": html.unescape(m.group(2)), "n": int(cnt.group(1)) if cnt else 0,
-                    "brief": html.unescape(m.group(4))})
+                    "brief": html.unescape(m.group(4)), "right": m.group(3)})
     return out
+
+
+# Guides per city folder in the pre-wave tree plus this wave. Since 2026-11-13 the country hubs show no
+# counts (lk_post.py), so the old cards no longer carry the number the list is sorted by (wave 3).
+CITY_N = collections.Counter(k.split("/")[1] for k, v in META.items()
+                             if k.startswith("en/") and k.count("/") == 2 and not k.startswith("en/country/")
+                             and not v.get("ni") and v.get("can") == k)
+for _a in I:
+    CITY_N[_a["city"]] += 1
+CITY_URL = re.compile(r"https://lokali\.travel/explore/en/([^/]+)\.html$")
+PLACE_URL = re.compile(r"https://lokali\.travel/explore/en/([^/]+)/[^/]+\.html$")
 
 
 def hubcard(url, name, right, br):
@@ -365,10 +376,11 @@ def country_hub(cname, cities_upd, loose):
     path = f"{EXP}/en/country/{slug}.html"
     old = rd(path) if f"en/country/{slug}.html" in META and os.path.exists(path) else None
     url = f"{BASE}/explore/en/country/{slug}.html"
-    cities = parse_hubcards(old) if old else []
-    # drop the "More places" cards a previous run may have written: they are rebuilt below
-    cities = [c for c in cities if re.match(r"https://lokali\.travel/explore/en/[^/]+\.html$", c["url"])
-              and c["url"].split("/explore/", 1)[-1] in META]
+    cards = parse_hubcards(old) if old else []
+    # city cards of the pre-wave page; "More places" cards of THIS wave are rebuilt from items below
+    cities = [c for c in cards if CITY_URL.match(c["url"]) and c["url"].split("/explore/", 1)[-1] in META]
+    for c in cities:
+        c["n"] = c["n"] or CITY_N.get(CITY_URL.match(c["url"]).group(1), 0)
     byurl = {c["url"]: c for c in cities}
     for h in cities_upd:
         if h["noindex"]:
@@ -377,23 +389,29 @@ def country_hub(cname, cities_upd, loose):
         # no copied sight list under the city name (Beka 2026-11-13); the empty span keeps parse_hubcards working
         byurl[h["url"]] = {"url": h["url"], "name": h["name"], "n": h["n"], "brief": ""}
     cities = sorted(byurl.values(), key=lambda c: -c["n"])
+    in_hub = {CITY_URL.match(c["url"]).group(1) for c in cities}
+    # "More places" of earlier waves stay (wave 3: the items are this wave only), unless their city now has a hub
+    old_loose = [c for c in cards if PLACE_URL.match(c["url"]) and c["url"].split("/explore/", 1)[-1] in META
+                 and PLACE_URL.match(c["url"]).group(1) not in in_hub]
     loose = sorted(loose, key=lambda a: RANK.get(a["q"], 9999))
-    total = sum(c["n"] for c in cities) + len(loose)
+    nl = len(loose) + len(old_loose)
+    lnames = [c["name"] for c in old_loose] + [a["title"] for a in loose]
+    total = sum(c["n"] for c in cities) + nl
     nc = len(cities)
     lead_parts = []
     if nc:
         lead_parts.append(f"Lokali has {total} free audio guides in {cname}" + (f", across {nc} {'city' if nc == 1 else 'cities'}" if nc else "") +
-                          (f" and {len(loose)} more {'place' if len(loose) == 1 else 'places'} outside them" if loose else "") +
+                          (f" and {nl} more {'place' if nl == 1 else 'places'} outside them" if nl else "") +
                           f", led by {andlist([c['name'] for c in cities[:3]])}.")
     else:
-        lead_parts.append(f"Lokali has {total} free audio {'guide' if total == 1 else 'guides'} in {cname}, led by {andlist([a['title'] for a in loose[:3]])}.")
+        lead_parts.append(f"Lokali has {total} free audio {'guide' if total == 1 else 'guides'} in {cname}, led by {andlist(lnames[:3])}.")
     lead_parts.append("Every guide plays free in 50+ languages and works offline once downloaded.")
     lead = " ".join(lead_parts)
     for t in (f"{cname} Audio Guides — {total} Free Self-Guided Tours | Lokali", f"{cname} — {total} Free Audio Guides | Lokali", f"{cname} Audio Guides | Lokali"):
         if len(t) <= 62:
             title = t
             break
-    names = [c["name"] for c in cities[:3]] or [a["title"] for a in loose[:3]]
+    names = [c["name"] for c in cities[:3]] or lnames[:3]
     for k in (3, 2, 1):
         desc = (f"Free audio guides for {total} sights in {cname}, including {andlist(names[:k])}. Stories, what to look for and tips "
                 f"in 50+ languages, offline.")
@@ -408,6 +426,7 @@ def country_hub(cname, cities_upd, loose):
               "Yes. Every Lokali audio guide is free, with no ticket, tour group or subscription, and works offline once downloaded."))
     lst = [{"@type": "ListItem", "position": k + 1, "name": c["name"], "url": c["url"]} for k, c in enumerate(cities)]
     lst += [{"@type": "ListItem", "position": len(lst) + k + 1, "name": a["title"], "url": f'{BASE}/explore/en/{a["city"]}/{a["slug"]}.html'} for k, a in enumerate(loose)]
+    lst += [{"@type": "ListItem", "position": len(lst) + k + 1, "name": c["name"], "url": c["url"]} for k, c in enumerate(old_loose)]
     g = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": f"Free audio guides in {cname}", "url": url, "description": lead, "inLanguage": "en"},
         {"@type": "ItemList", "name": f"Free Lokali audio guides in {cname}", "numberOfItems": len(lst), "itemListElement": lst},
@@ -426,7 +445,7 @@ def country_hub(cname, cities_upd, loose):
     H = [head_block(old, title, desc, url, img, g, noindex=total < 3), topbar_of(old), '<main class="wrap">',
          f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{BASE}">Lokali</a> <span class="sep">&rsaquo;</span> '
          f'<a href="{BASE}/explore/index.html">Explore</a> <span class="sep">&rsaquo;</span> <span>{txt(cname)}</span></nav>']
-    tag = (f"{nc} {'city' if nc == 1 else 'cities'}" + (f" &middot; {len(loose)} more {'place' if len(loose) == 1 else 'places'}" if loose else "")) if nc else \
+    tag = (f"{nc} {'city' if nc == 1 else 'cities'}" + (f" &middot; {nl} more {'place' if nl == 1 else 'places'}" if nl else "")) if nc else \
         f"{total} {'place' if total == 1 else 'places'}"
     play = f"https://play.google.com/store/apps/details?id=app.lokali.travel&amp;utm_source=seo&amp;utm_medium=explore&amp;utm_campaign=en-{esc(slug)}"
     copy = (f'<div class="hero-copy"><span class="badge">{total} free audio guides</span><h1>{txt(cname)}</h1><p class="tag">{tag}</p><div class="btns">'
@@ -452,9 +471,11 @@ def country_hub(cname, cities_upd, loose):
         H.append(G.sec("More", "Where to start", f'<div class="prose"><p>{txt(top["name"])} has the most to see with {top["n"]} '
                        f'{"guide" if top["n"] == 1 else "guides"}, including {txt(top["brief"])}. Pick a city to see every sight with its type, '
                        f'what to look for and practical tips.</p></div>'))
-    if loose:
+    if loose or old_loose:
         H.append(G.sec("More", f"More places in {txt(cname)}", '<div class="hub-list">' + NL + NL.join(
-            hubcard(f'{BASE}/explore/en/{a["city"]}/{a["slug"]}.html', a["title"], txt(G.type_label(a["cat"])), a["city_disp"]) for a in loose) + NL + "</div>"))
+            [hubcard(c["url"], c["name"], c["right"], c["brief"]) for c in old_loose] +
+            [hubcard(f'{BASE}/explore/en/{a["city"]}/{a["slug"]}.html', a["title"], txt(G.type_label(a["cat"])), a["city_disp"]) for a in loose])
+            + NL + "</div>"))
     H.append(faq_html(F))
     H.append("</div>")
     H.append(f'<section class="apppanel"><div class="ap-copy"><span class="eyebrow">Free &middot; 50+ languages &middot; offline</span><h3>Walk {txt(cname)} '

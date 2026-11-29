@@ -469,9 +469,15 @@ def page(a, pool):
     return NL.join(H), {"url": url, "title": ttl, "desc": desc, "words": len(" ".join(paras).split()), "nearby": len(nb)}
 
 
+TWINS = os.environ.get("TWINS", "1") != "0"   # wave 3 (2026-11-29): TWINS=0, see below
+
+
 def wr(rel, h):
+    """Writes the page and, unless TWINS=0, its <slug>/index.html folder twin. The twins are no longer
+    reached: lokali.travel answers /x/ with a 307 to /x and the router (explore.$.tsx) 301s /x to /x.html,
+    so wave 3 writes no twins (half the files under Cloudflare's per-deploy file limit)."""
     h = lk_post.finish(h, rel)  # Listen buttons, no counts, "Updated" line at the bottom (lk_post.py)
-    for p in (os.path.join(STAGE, rel), os.path.join(STAGE, rel[:-5], "index.html")):
+    for p in (os.path.join(STAGE, rel),) + ((os.path.join(STAGE, rel[:-5], "index.html"),) if TWINS else ()):
         os.makedirs(os.path.dirname(p), exist_ok=True)
         tmp = p + ".tmp"
         with open(tmp, "w", encoding="utf-8") as fh:

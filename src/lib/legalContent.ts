@@ -17,7 +17,7 @@
  * Store reviews flag stale privacy policies (>12 months).
  */
 
-export const LEGAL_UPDATED = "2026-05-16";
+export const LEGAL_UPDATED = "2026-11-29";
 
 /**
  * The Privacy Policy has its own date since 2026-11-02 (Beka, iOS App
@@ -28,14 +28,20 @@ export const LEGAL_UPDATED = "2026-05-16";
  * it said coordinates are processed on our servers (they never leave
  * the device), and it left out error reports. The Terms did not change,
  * so they keep LEGAL_UPDATED.
+ *
+ * 2026-11-29 (Beka): both documents now name the operator, Bekus LLC
+ * (Wyoming, USA), in the first paragraph and under Contact. Apple's
+ * organization membership check needs the site's domain to be tied to
+ * the legal entity. Both dates were bumped; the data practices that
+ * the Privacy Policy describes did not change.
  */
-export const PRIVACY_UPDATED = "2026-11-02";
+export const PRIVACY_UPDATED = "2026-11-29";
 
 export const PRIVACY_EN = `# Privacy Policy
 
 **Last updated:** ${PRIVACY_UPDATED}
 
-Lokali ("we", "us") respects your privacy. This Policy explains what we collect, why, and what we do with it. By using the Lokali app or website, you agree to this Policy.
+Lokali is operated by Bekus LLC, a limited liability company registered in Wyoming, USA ("we", "us"). We respect your privacy. This Policy explains what we collect, why, and what we do with it. By using the Lokali app or website, you agree to this Policy.
 
 ## 1. What we collect
 
@@ -92,6 +98,8 @@ We may update this Policy. The "Last updated" date at the top reflects the most 
 
 ## 7. Contact
 
+Bekus LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA
+
 Email: lokaliapps@gmail.com
 `;
 
@@ -99,7 +107,7 @@ export const PRIVACY_KA = `# კონფიდენციალურობი
 
 **ბოლო განახლება:** ${PRIVACY_UPDATED}
 
-Lokali ("ჩვენ") პატივს სცემს თქვენს კონფიდენციალურობას. ეს პოლიტიკა აღწერს რას ვაგროვებთ, რატომ და როგორ ვიყენებთ. Lokali-ის გამოყენებით თქვენ ეთანხმებით ამ პოლიტიკას.
+Lokali-ის ოპერატორია Bekus LLC — აშშ-ის ვაიომინგის შტატში რეგისტრირებული შეზღუდული პასუხისმგებლობის კომპანია ("ჩვენ"). პატივს ვცემთ თქვენს კონფიდენციალურობას. ეს პოლიტიკა აღწერს რას ვაგროვებთ, რატომ და როგორ ვიყენებთ. Lokali-ის გამოყენებით თქვენ ეთანხმებით ამ პოლიტიკას.
 
 ## 1. რას ვაგროვებთ
 
@@ -156,6 +164,8 @@ Lokali არ არის გათვლილი 13 წლის ქვემ
 
 ## 7. კონტაქტი
 
+Bekus LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA
+
 ელ.ფოსტა: lokaliapps@gmail.com
 `;
 
@@ -163,7 +173,7 @@ export const TERMS_EN = `# Terms of Service
 
 **Last updated:** ${LEGAL_UPDATED}
 
-These Terms govern your use of Lokali. By using the app you agree to them.
+These Terms govern your use of Lokali. Lokali is operated by Bekus LLC, a limited liability company registered in Wyoming, USA ("we", "us"). By using the app you agree to them.
 
 ## 1. The service
 
@@ -216,6 +226,8 @@ These Terms are governed by the laws of Georgia (the country), without regard to
 
 ## 9. Contact
 
+Bekus LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA
+
 Email: lokaliapps@gmail.com
 `;
 
@@ -223,7 +235,7 @@ export const TERMS_KA = `# გამოყენების წესები
 
 **ბოლო განახლება:** ${LEGAL_UPDATED}
 
-ეს წესები აწესრიგებს Lokali-ის გამოყენებას. აპის გამოყენებით ეთანხმებით მათ.
+ეს წესები აწესრიგებს Lokali-ის გამოყენებას. Lokali-ის ოპერატორია Bekus LLC — აშშ-ის ვაიომინგის შტატში რეგისტრირებული შეზღუდული პასუხისმგებლობის კომპანია ("ჩვენ"). აპის გამოყენებით ეთანხმებით მათ.
 
 ## 1. სერვისი
 
@@ -275,6 +287,8 @@ Lokali "როგორც არის" გადმოგეცემათ. �
 ეს წესები რეგულირდება საქართველოს კანონებით, კოლიზიური ნორმების გათვალისწინების გარეშე. დავები წყდება თბილისის სასამართლოებში.
 
 ## 9. კონტაქტი
+
+Bekus LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA
 
 ელ.ფოსტა: lokaliapps@gmail.com
 `;

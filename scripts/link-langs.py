@@ -373,6 +373,13 @@ out=['<?xml version="1.0" encoding="UTF-8"?>',
      'xmlns:xhtml="http://www.w3.org/1999/xhtml">',
      '  <url>',f'    <loc>{BASE}/about/editorial-process.html</loc>',
      '    <changefreq>monthly</changefreq>','    <priority>0.5</priority>','  </url>']
+# Pages that are built and linked but kept OUT of the sitemap and llms.txt until Beka releases them
+# (Beka 2026-11-29: "don't put them in the sitemap, let Google first take in what was uploaded").
+# scripts/sitemap-hold.json {"pages": [rel, ...]}; release = remove the rels and run this script.
+try:
+    SITEMAP_HOLD=set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sitemap-hold.json'),encoding='utf-8'))['pages'])
+except OSError:
+    SITEMAP_HOLD=set()
 urls=[]
 for root,members in sorted(comp.items()):
     blk,byl,order=altblock(members)
@@ -386,7 +393,7 @@ for root,members in sorted(comp.items()):
         # and so must canonical-aliased duplicates (ALIASED's docstring said so,
         # but this line only checked noindex: 18 aliases sat in the sitemap until
         # 2026-11-10, e.g. en/tbilisi/sioni-katedralen.html -> sioni-cathedral.html)
-        if NOIDX(m): continue
+        if NOIDX(m) or m in SITEMAP_HOLD: continue
         urls.append(u)
         out+=['  <url>',f'    <loc>{u}</loc>',
               f'    <lastmod>{old.get(u) or TODAY}</lastmod>',
