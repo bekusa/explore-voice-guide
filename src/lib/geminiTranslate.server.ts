@@ -213,6 +213,7 @@ async function translateById(
   targetLangName: string,
   apiKey: string,
   ctx: Record<string, unknown>,
+  depth = 0,
 ): Promise<Map<number, string> | null> {
   // The model card prompt: explicit about preserving placeholders,
   // proper nouns, and the country-vs-state disambiguation that v2
@@ -231,24 +232,48 @@ async function translateById(
 
   const userPayload = JSON.stringify({ items });
 
-  const body = {
+  /* Structured output (Beka 2026-11-29: "Bad escaped character in JSON").
+   * Asked only in words, the model now and then wrote JSON it could not
+   * close — an unescaped " inside a translated sentence, a stray
+   * backslash — and the whole batch was thrown away ("Expected ':' after
+   * property name", eleven times in one morning). With responseSchema
+   * the API itself constrains the output to valid JSON of exactly this
+   * shape. If an API version ever rejects the schema (400), the same
+   * request is sent once more without it. */
+  const responseSchema = {
+    type: "OBJECT",
+    properties: {
+      items: {
+        type: "ARRAY",
+        items: {
+          type: "OBJECT",
+          properties: { id: { type: "INTEGER" }, text: { type: "STRING" } },
+          required: ["id", "text"],
+        },
+      },
+    },
+    required: ["items"],
+  };
+  const makeBody = (withSchema: boolean) => ({
     systemInstruction: { parts: [{ text: systemInstruction }] },
     contents: [{ role: "user", parts: [{ text: userPayload }] }],
     generationConfig: {
       temperature: 0,
       responseMimeType: "application/json",
+      ...(withSchema ? { responseSchema } : {}),
       // Output cap. Thinking tokens count against it on the current
       // models, and a full guide script in Georgian runs to several
       // thousand tokens on its own — 8192 was already close.
       maxOutputTokens: 16384,
     },
-  };
+  });
+  let useSchema = true;
 
   const post = (m: string) =>
     fetch(`${geminiUrl(m)}?key=${encodeURIComponent(apiKey)}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
+      body: JSON.stringify(makeBody(useSchema)),
     });
 
   let res: Response | null = null;
@@ -257,6 +282,17 @@ async function translateById(
     model = m;
     try {
       res = await post(m);
+      if (res.status === 400 && useSchema) {
+        const why = await res
+          .clone()
+          .text()
+          .catch(() => "");
+        if (/schema|Invalid JSON payload|Unknown name/i.test(why)) {
+          console.warn(`[geminiTranslate] schema rejected on ${m} — retrying without it`);
+          useSchema = false;
+          res = await post(m);
+        }
+      }
       if (res.status === 429) {
         // Logged only if the retry fails too (below) — a 429 that clears
         // after a second is not an incident.
@@ -313,13 +349,31 @@ async function translateById(
   try {
     parsed = JSON.parse(text);
   } catch (err) {
-    await reportFailure(
-      "parse",
-      `model JSON (finishReason ${candidate?.finishReason ?? "?"}): ${String(err)}`,
-      null,
-      { ...ctx, model, chars: text.length },
-    );
-    return null;
+    // A lone backslash before a character JSON does not escape ("\'",
+    // "\ ") is the one malformation that can be repaired safely.
+    try {
+      parsed = JSON.parse(text.replace(/\\(?!["\\/bfnrtu])/g, "\\\\"));
+    } catch {
+      await reportFailure(
+        "parse",
+        `model JSON (finishReason ${candidate?.finishReason ?? "?"}): ${String(err)}`,
+        null,
+        { ...ctx, model, chars: text.length, depth },
+      );
+      // Still broken: halve the batch and try each half on its own, so
+      // one bad sentence costs its own half rather than everything.
+      // Three levels at most (≤ 8 pieces).
+      if (items.length > 1 && depth < 3) {
+        const mid = Math.ceil(items.length / 2);
+        const merged = new Map<number, string>();
+        for (const part of [items.slice(0, mid), items.slice(mid)]) {
+          const got = await translateById(part, targetLangName, apiKey, ctx, depth + 1);
+          got?.forEach((v, k) => merged.set(k, v));
+        }
+        return merged.size > 0 ? merged : null;
+      }
+      return null;
+    }
   }
 
   // Expected {"items":[{id,text}]}; also accept a bare array of those.
