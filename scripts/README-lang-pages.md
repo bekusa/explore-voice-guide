@@ -374,3 +374,39 @@ covers both. The 18 were removed with `hold-pages.py --also-drop`.
 
 Detection was a text scan of the 7,488 EN attraction pages for a different major
 city named in the story, so a wrong text that names no city would not be caught.
+
+## Content-factory wave 3 (EN, 2026-11-29) — built, kept out of the sitemap
+
+Beka: "we have new guides and locations, generate the pages under Explore; don't put them in the sitemap
+so Google doesn't block us, let it first take in what was uploaded". The factory had published 31,068
+guides; 6,298 had pages from waves 1-2, so wave 3 built English pages for the rest that pass curation
+(~23,500), plus the city and country hubs they belong to.
+
+Pipeline (data outside the repo, FACTORY_DATA):
+1. Export: the published guide jobs with their EN `cached_guides` payload, read once through a temporary,
+   token-protected read-only database function (dropped afterwards; nothing paid, the site was not called).
+2. Wikidata (description, country, enwiki, official site, image, P31, P576, P5816, P276) and Commons
+   (photo, author, licence) — free public APIs.
+3. `scripts/factory_wave_prep.py` — curation, cities and the hub plan (rules in its docstring): skipped =
+   already has a page, dissolved / destroyed (unless ruins you can visit), objects kept in museums, former
+   states, ancient-city concepts without an archaeological-site type, non-places by Wikidata type, no
+   modern country; held (no page) = disputed / occupied areas by coordinates, the same policy as waves 1-2
+   (Jerusalem, West Bank, Gaza, Golan, Crimea, occupied Ukraine, Northern Cyprus, Western Sahara,
+   Transnistria, Karabakh). Abkhazia and the Tskhinvali region are Georgia. The factory's country wins
+   unless Wikidata's modern state disagrees; a factory "city" whose places span more than 300 km, or whose
+   name is a region ("Oblast", "County", "Republic" ...), or whose places spread over more than 60 km gets
+   no hub (its pages are listed on the country page).
+4. `gen_factory_en.py` with `TWINS=0`: no `<slug>/index.html` folder twins any more (the live site answers
+   /x/ with 307 → /x and the router 301s /x → /x.html, so twins are never served; this halves the files
+   under Cloudflare's per-deploy limit).
+5. `gen_factory_hubs.py`: existing hubs get the new cards (old cards, hreflang, hero kept); new hubs for
+   3+ guides; country hubs keep the "More places" of earlier waves (fixed 2026-11-29: they used to be
+   rebuilt from the current wave only) and sort their city list by guide counts taken from the tree.
+6. One page / hub at a time, with a dashboard report before each (CLAUDE.md): the runner called the same
+   temporary function, which records the factory heartbeat and a live-feed row by "explore-pages".
+
+**Sitemap hold.** `scripts/sitemap-hold.json` lists every wave-3 page, every new hub and every hub that could
+turn indexable. `link-langs.py` leaves them out of `sitemap-explore.xml` and `llms.txt`; they are not sent to
+IndexNow either. The pages are indexable and linked from their hubs, so Google may still find some through
+links — that is expected. **Release** (Beka's call, e.g. after the wave-gate check in tools/seo-agent/RULES.md):
+remove the rels (or empty the list) and run `link-langs.py`.

@@ -93,7 +93,8 @@ HOLD_ONLY_IN = {"Crimea": {"Ukraine", "Russia"}, "Occupied eastern Ukraine": {"U
                 "Karabakh": {"Azerbaijan", "Republic of Artsakh"}, "Northern Cyprus": {"Cyprus", "Northern Cyprus", "Turkish Republic of Northern Cyprus"}}
 HOLD_TITLE = re.compile(r"\bLine of Control\b", re.I)          # Kashmir
 NONPLACE = {"Q220659", "Q3305213", "Q12292478", "Q2668072", "Q11424", "Q7397", "Q43229", "Q4830453", "Q1144661",
-            "Q11060274", "Q93184", "Q1371849"}   # artefact, painting, private estate, collection, film, software, organisation,
+            "Q11060274", "Q93184", "Q1371849", "Q133442", "Q852190", "Q19860854", "Q11514315", "Q2973801", "Q15893266"}
+            # ... city-state, shipwreck, destroyed building, historical period, defence line, former entity   # artefact, painting, private estate, collection, film, software, organisation,
                                                  # business, amusement ride, print, drawing, ... : not a place you visit
 SETTLEMENT = {"Q15661340", "Q2202509", "Q22674925", "Q677678", "Q1549591", "Q515", "Q3957"}  # ancient / Roman / former city...
 AREA = re.compile(r"\b(oblast|region|county|province|municipality|district|governorate|prefecture|state|krai|kray|department|"

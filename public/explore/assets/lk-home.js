@@ -86,7 +86,7 @@
       });
       hits = hits.slice(0, 12); hl = -1;
       res.innerHTML = hits.length ? hits.map(function (x) {
-        return '<a href="' + esc(x.u) + '"><img src="' + esc(x.i) + '" alt="" loading="lazy"><span><span class="t">' + esc(x.t) +
+        return '<a href="' + esc(x.u) + '">' + (x.i ? '<img src="' + esc(x.i) + '" alt="" loading="lazy">' : '<span class="noimg" aria-hidden="true"></span>') + '<span><span class="t">' + esc(x.t) +
           '</span><br><span class="s">' + esc(x.s) + '</span></span><span class="k' + (x.own ? "" : " en") + '">' +
           esc(KIND[x.k] || x.k) + (x.own ? "" : " · EN") + "</span></a>";
       }).join("") : '<div class="none">' + esc(T.search_none) + "</div>";

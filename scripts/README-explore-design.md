@@ -208,3 +208,9 @@ folder twins) got the same replace on 2026-11-14 as a plain one-time pass, so no
 
 Rerun both scripts after adding pages, a language (add its block to lk_home_text.json first) or a Journal post
 you want on the English home.
+
+Search lists (2026-11-29, content-factory wave 3): entries now use site-relative URLs (`/explore/...`) and
+places carry no photo (cities and countries keep theirs; lk-home.js shows a pin instead). With wave 3 in it
+the English list had passed 10 MB; it is ~4 MB now and is only fetched when the search box gets focus.
+The home pages were rebuilt from the scan caches plus a scan of the wave-3 pages (the new pages and hubs are
+in search, Near me and the A–Z even though they are held out of the sitemap).

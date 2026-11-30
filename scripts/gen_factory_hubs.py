@@ -411,6 +411,8 @@ def country_hub(cname, cities_upd, loose):
         if len(t) <= 62:
             title = t
             break
+    else:   # a long country name ("South Georgia and the South Sandwich Islands")
+        title = f"{cname[:44].rstrip()} — Audio Guides | Lokali"
     names = [c["name"] for c in cities[:3]] or lnames[:3]
     for k in (3, 2, 1):
         desc = (f"Free audio guides for {total} sights in {cname}, including {andlist(names[:k])}. Stories, what to look for and tips "

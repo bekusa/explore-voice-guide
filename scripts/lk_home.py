@@ -128,6 +128,10 @@ def url(rel):
     return f"{SITE}/explore/{rel}"
 
 
+def rel_url(rel):
+    return f"/explore/{rel}"
+
+
 def home_url(lang):
     return f"{SITE}/explore/index.html" if lang == "en" else f"{SITE}/explore/{lang}/index.html"
 
@@ -386,17 +390,18 @@ def write_search(L, EN):
     for s, r in sorted(L.cities.items()):
         cs = country_of(r)
         cn = EN.countries[cs]["h1"] if L.lang == "en" and cs in EN.countries else crumb_text(r, f"/country/{cs}.html") if cs else ""
-        e = {"t": r["h1"], "s": cn, "u": url(r["rel"]), "i": card_img(city_photo(s, r)) or "", "k": "City"}
+        e = {"t": r["h1"], "s": cn, "u": rel_url(r["rel"]), "i": card_img(city_photo(s, r)) or "", "k": "City"}
         if L.lang != "en" and s in EN.cities:
-            e["e"] = url(EN.cities[s]["rel"])
+            e["e"] = rel_url(EN.cities[s]["rel"])
         ent.append(e)
     if L.lang == "en":
         for s, r in sorted(L.countries.items()):
-            ent.append({"t": r["h1"], "s": "", "u": url(r["rel"]), "i": card_img(r["img"]) or "", "k": "Country"})
+            ent.append({"t": r["h1"], "s": "", "u": rel_url(r["rel"]), "i": card_img(r["img"]) or "", "k": "Country"})
     for r in L.attr:
-        e = {"t": r["h1"], "s": L.meta(r), "u": url(r["rel"]), "i": card_img(r["img"]), "k": "Place"}
+        # places carry no photo: with every factory wave in it the English list passed 10 MB (2026-11-29)
+        e = {"t": r["h1"], "s": L.meta(r), "u": rel_url(r["rel"]), "k": "Place"}
         if L.lang != "en" and r.get("en"):
-            e["e"] = url(r["en"]["rel"])
+            e["e"] = rel_url(r["en"]["rel"])
         ent.append(e)
     if L.lang == "en":
         p = os.path.join(EXP, "search-index.json")
