@@ -65,8 +65,23 @@ function geminiUrl(model: string): string {
 
 /** Retired or unknown model — worth trying the next one; anything else is not. */
 function isModelGone(status: number, body: string): boolean {
+  if (isLocationBlock(status, body)) return false;
   return status === 404 || (status === 400 && /not found|not supported|unknown model/i.test(body));
 }
+
+/* "User location is not supported for the API use." (Beka 2026-12-01 —
+ * 45 rows in two minutes, all Russian.) Gemini refuses callers in some
+ * countries, and a Cloudflare Worker calls from the data centre nearest
+ * the VISITOR, so a visitor in Russia makes our server look Russian. No
+ * key or code change fixes that from here. Google Translate has no such
+ * restriction, so the right move is to step aside quickly: no second
+ * model, no error row per request (the Google fallback is what gets
+ * logged if it fails too), and this Worker skips Gemini for 10 minutes —
+ * a Worker instance serves one data centre, so the answer won't change. */
+function isLocationBlock(status: number, body: string): boolean {
+  return status === 400 && /location is not supported/i.test(body);
+}
+let geminiBlockedUntil = 0;
 
 /* One row per failure kind per minute per isolate. During an outage
  * every guide request fails the same way; a row each would bury the
@@ -110,6 +125,8 @@ export async function geminiTranslateBatch(
   targetLangName: string,
 ): Promise<string[]> {
   if (texts.length === 0) return [];
+  // Location-blocked from this data centre recently — straight to Google.
+  if (Date.now() < geminiBlockedUntil) return texts;
   const apiKey = typeof process !== "undefined" ? process.env?.GEMINI_API_KEY : undefined;
   if (!apiKey) {
     await reportFailure("config", "GEMINI_API_KEY missing — returning source", null, {
@@ -307,6 +324,11 @@ async function translateById(
     }
     if (res.ok) break;
     const errTxt = await res.text().catch(() => "");
+    if (isLocationBlock(res.status, errTxt)) {
+      geminiBlockedUntil = Date.now() + 10 * 60_000;
+      console.warn("[geminiTranslate] location not supported here — Google Translate for 10 min");
+      return null;
+    }
     await reportFailure("http", errTxt.slice(0, 300) || "(empty body)", res.status, {
       ...ctx,
       model: m,

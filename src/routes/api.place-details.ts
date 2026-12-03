@@ -71,6 +71,15 @@ const TTL_MS = PLACE_DETAILS_TTL_DAYS * 24 * 60 * 60 * 1000;
 /** Guard against a pathological `name` being pasted into an outbound URL. */
 const MAX_INPUT = 160;
 
+/**
+ * After a 429 (daily limit used up) this worker stops asking Google for
+ * 10 minutes and logs at most one row per pause. Per isolate, so a few
+ * rows can still arrive from different Cloudflare locations.
+ */
+const QUOTA_PAUSE_MS = 10 * 60 * 1000;
+let quotaBlockedUntil = 0;
+let lastQuotaLog = 0;
+
 function clean(raw: string | null, max = MAX_INPUT): string {
   return (raw ?? "").trim().slice(0, max);
 }
@@ -338,6 +347,12 @@ export const Route = createFileRoute("/api/place-details")({
           return corsJson({ notFound: true });
         }
 
+        // 2b. Google said the daily limit is used up: don't ask again for
+        //     a while. Every call would only bring back the same 429 and
+        //     another dashboard row (Beka 2026-12-03 — the limit ran out
+        //     to crawlers and the rows came in one every 30–50 s).
+        if (Date.now() < quotaBlockedUntil) return corsJson({ notFound: true });
+
         // 3. Cold path: ONE Google call (Text Search with a field mask
         //    that already carries the detail fields).
         let details: PlaceDetails | null = null;
@@ -347,6 +362,13 @@ export const Route = createFileRoute("/api/place-details")({
           console.warn("[api.place-details] lookup threw", err);
           const { message, kind } = describeThrown(err);
           const status = (err as { status?: unknown })?.status;
+          if (status === 429) {
+            const now = Date.now();
+            quotaBlockedUntil = now + QUOTA_PAUSE_MS;
+            // One row per pause is enough to show the limit was hit.
+            if (now - lastQuotaLog < QUOTA_PAUSE_MS) return corsJson({ notFound: true });
+            lastQuotaLog = now;
+          }
           /* Logged even though we answer 200: the caller cannot tell
            * "Google says this place has no hours" from "Google was
            * down", and before this the second case was invisible.

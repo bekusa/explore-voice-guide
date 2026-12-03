@@ -2,6 +2,8 @@
  * n8n webhook client for attractions + narrated guides.
  */
 
+import { whenHuman } from "./humanSignal";
+
 export type Attraction = {
   /**
    * Display name. May be in the user's language (e.g. "ძველი თბილისი")
@@ -1093,6 +1095,10 @@ async function fetchPlaceDetailsOnce(
     if (city?.trim()) params.set("city", city.trim());
     if (typeof lat === "number" && Number.isFinite(lat)) params.set("lat", String(lat));
     if (typeof lng === "number" && Number.isFinite(lng)) params.set("lng", String(lng));
+
+    // Paid Google lookup on a miss — only for a person, not a crawler.
+    // See lib/humanSignal.ts (Beka 2026-12-03, Places limit used up by bots).
+    await whenHuman();
 
     const res = await fetch(`/api/place-details?${params.toString()}`, {
       headers: { Accept: "application/json" },

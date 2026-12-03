@@ -64,6 +64,7 @@ import {
   type MuseumHighlight,
   type PlaceDetails,
 } from "@/lib/api";
+import { whenHuman } from "@/lib/humanSignal";
 import { findMuseumByName, type Museum } from "@/lib/topMuseums";
 import { usePreferredLanguage } from "@/hooks/usePreferredLanguage";
 import { getSaved, isSaved, removeItem, saveItem, updateItem } from "@/lib/savedStore";
@@ -821,7 +822,16 @@ function AttractionPage() {
     // capture from `guide` (the live state) rather than re-reading
     // cache because guide may have been hydrated from cache already.
     const hadCachedGuide = !!guide?.script;
-    fetchAttractions(fallbackName, language)
+    // Only for a person (first tap, key or wheel turn): for a name nobody
+    // searched before this is a paid Sonnet list, and crawlers following
+    // the /explore/ "open in the app" links triggered it on every visit
+    // (Beka 2026-12-03). About and Story already come from the free
+    // /api/place-summary cache, so nobody waits on this. lib/humanSignal.ts.
+    whenHuman()
+      .then(() => {
+        if (cancelled) return [] as Attraction[];
+        return fetchAttractions(fallbackName, language);
+      })
       .then((list) => {
         if (cancelled) return;
         // Match the requested attraction against BOTH the localised
