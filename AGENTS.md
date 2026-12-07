@@ -1,3 +1,3 @@
 # Build architecture
 
-- Filter byte-identical Explore folder twins through the build-only public-asset plugin, with Nitro as the sole public copier; this keeps canonical pages and committed source intact while leaving upload headroom below the file ceiling.
+- Filter byte-identical Explore folder twins in the build-only plugin's Nitro module after asset defaults resolve, with Nitro as the sole public copier and a final output-file budget check; Vite config-hook returns alone can arrive too late for Nitro initialization, so the copier itself must enforce exclusions while preserving canonical pages and committed source.
