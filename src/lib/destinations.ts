@@ -46,10 +46,16 @@ export type Destination = {
  * resolves to a sensible "Where next?" pill for users sitting in
  * Istanbul, Kyoto, Lisbon, etc. — they never render visually.
  *
- * Hero images for Paris / Bangkok / London point at curated Unsplash
- * URLs (1280px is plenty for the 100dvh × 420dvw frame at high DPI);
  * Tbilisi and Rome ship local /assets so the launch screen of the
- * default city doesn't depend on the network.
+ * default city doesn't depend on the network. The others use our own
+ * /images/cities/*.jpg (the same files cityHeroPhotos.ts uses).
+ *
+ * Beka 2026-12-13: they used to point at images.unsplash.com. The
+ * Istanbul one was the most frequent "Failed to load img / link" row on
+ * the dashboard (several devices, app and web): Unsplash is blocked or
+ * slow on some networks, and React's SSR preloads the hero <img> with a
+ * <link>, so one blocked host meant two error rows and an empty slide.
+ * Nothing on the home screen loads from a third-party image host now.
  */
 export const DESTINATIONS: Destination[] = [
   // ─── Hero rotation cities (have hero images) ────────────────────
@@ -59,7 +65,7 @@ export const DESTINATIONS: Destination[] = [
     slug: "paris",
     city: "Paris",
     country: "France",
-    hero: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1280&q=80",
+    hero: "/images/cities/paris.jpg",
     lat: 48.8566,
     lng: 2.3522,
   },
@@ -67,7 +73,7 @@ export const DESTINATIONS: Destination[] = [
     slug: "bangkok",
     city: "Bangkok",
     country: "Thailand",
-    hero: "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1280&q=80",
+    hero: "/images/cities/bangkok.jpg",
     lat: 13.7563,
     lng: 100.5018,
   },
@@ -75,19 +81,19 @@ export const DESTINATIONS: Destination[] = [
     slug: "london",
     city: "London",
     country: "United Kingdom",
-    hero: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1280&q=80",
+    hero: "/images/cities/london.jpg",
     lat: 51.5074,
     lng: -0.1278,
   },
 
   // Istanbul promoted into the Home hero rotation per Beka's spec
-  // (Tbilisi → Rome → Istanbul). Hero image from Unsplash (Galata
-  // Tower + the Bosphorus at golden hour).
+  // (Tbilisi → Rome → Istanbul). Hero: Sultanahmet + the Bosphorus at
+  // golden hour, self-hosted (was a Galata Tower photo on Unsplash).
   {
     slug: "istanbul",
     city: "Istanbul",
     country: "Türkiye",
-    hero: "https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=1280&q=80",
+    hero: "/images/cities/istanbul.jpg",
     lat: 41.0082,
     lng: 28.9784,
   },

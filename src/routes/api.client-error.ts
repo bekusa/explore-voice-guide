@@ -79,6 +79,16 @@ function num(v: unknown): number | null {
  */
 const ALLOWED_KINDS = new Set(["network", "js", "crash", "resource"]);
 
+/**
+ * Crawlers that run JavaScript and so trip our browser reporters. Beka
+ * 2026-12-13: a "Failed to load link" row on the dashboard came from
+ * Facebook's link-preview crawler (meta-webindexer). Named crawlers only,
+ * plus the "(compatible; …bot/…)" form they all share — a bare "bot"
+ * would also match phones such as "Cubot Note".
+ */
+const CRAWLER_UA =
+  /googlebot|google-inspectiontool|bingbot|bingpreview|yandex(bot|images)|duckduckbot|baiduspider|applebot|petalbot|ahrefsbot|semrushbot|mj12bot|dotbot|gptbot|oai-searchbot|chatgpt-user|claudebot|perplexitybot|bytespider|amazonbot|meta-externalagent|meta-webindexer|facebookexternalhit|twitterbot|linkedinbot|slackbot|discordbot|telegrambot|whatsapp|headlesschrome|lighthouse|\bcrawler\b|\bspider\b|compatible;[^)]*bot\b/i;
+
 export const Route = createFileRoute("/api/client-error")({
   server: {
     handlers: {
@@ -116,6 +126,7 @@ export const Route = createFileRoute("/api/client-error")({
          * LLC" is a datacentre, a telecom is a person) settle it at a
          * glance. Read from the request, never trusted from the body. */
         const ua = clip(request.headers.get("user-agent"), 200);
+        if (ua && CRAWLER_UA.test(ua)) return ok();
         let network: string | null = null;
         try {
           const cf = (request as Request & { cf?: { asOrganization?: unknown } }).cf;

@@ -82,6 +82,29 @@ const PAGE_SIZE = 10;
 const MAX_PAGES = 3;
 const MAX_RESULTS = PAGE_SIZE * MAX_PAGES;
 
+/**
+ * Resolves once the page is on screen and the device is online — right
+ * away (after a short pause) if it already is. Used to retry a search
+ * whose connection dropped while the app was in the background.
+ */
+function whenVisibleAndOnline(): Promise<void> {
+  return new Promise((resolve) => {
+    const ready = () => document.visibilityState === "visible" && navigator.onLine !== false;
+    if (ready()) {
+      setTimeout(resolve, 1000);
+      return;
+    }
+    const check = () => {
+      if (!ready()) return;
+      document.removeEventListener("visibilitychange", check);
+      window.removeEventListener("online", check);
+      resolve();
+    };
+    document.addEventListener("visibilitychange", check);
+    window.addEventListener("online", check);
+  });
+}
+
 export const Route = createFileRoute("/results")({
   validateSearch: (search: Record<string, unknown>): Search => {
     const rawInterests = typeof search.interests === "string" ? search.interests : "";
@@ -153,61 +176,74 @@ function ResultsPage() {
     // search stays fast (~5-10s) while pages 2-3 still feel instant
     // by the time they tap Next.
     const startedAt = Date.now();
-    fetchAttractionsWithMeta(q, language)
-      .then(({ attractions, canonicalQuery }) => {
-        if (cancelled) return;
-        setResults(attractions);
-        // Canonicalise the URL so "თბილისი" and "Tbilisi" share one
-        // shareable ?q=Tbilisi address. The server already resolved the
-        // canonical English name; we mirror it into the URL via replace
-        // (no new history entry). The re-run with the canonical q gets
-        // canonicalQuery === q back, so it never loops.
-        if (
-          canonicalQuery &&
-          canonicalQuery !== q &&
-          canonicalQuery !== canonicalizedRef.current
-        ) {
-          canonicalizedRef.current = canonicalQuery;
-          navigate({
-            to: "/results",
-            search: { q: canonicalQuery, page },
-            replace: true,
+    const run = (attempt: number): Promise<void> =>
+      fetchAttractionsWithMeta(q, language)
+        .then(({ attractions, canonicalQuery }) => {
+          if (cancelled) return;
+          setResults(attractions);
+          // Canonicalise the URL so "თბილისი" and "Tbilisi" share one
+          // shareable ?q=Tbilisi address. The server already resolved the
+          // canonical English name; we mirror it into the URL via replace
+          // (no new history entry). The re-run with the canonical q gets
+          // canonicalQuery === q back, so it never loops.
+          if (
+            canonicalQuery &&
+            canonicalQuery !== q &&
+            canonicalQuery !== canonicalizedRef.current
+          ) {
+            canonicalizedRef.current = canonicalQuery;
+            navigate({
+              to: "/results",
+              search: { q: canonicalQuery, page },
+              replace: true,
+            });
+          }
+        })
+        .catch((err: unknown): Promise<void> | void => {
+          /* The connection itself dropped (no HTTP status — Safari says
+           * "Load failed", Chrome "Failed to fetch"): try once more when
+           * the app is back on screen and online. Beka 2026-12-13: an iOS
+           * user searched "Athena", the list took 34 s to write, and the
+           * request died at 33 s — iOS suspends an app about 30 s after
+           * it goes to the background. The server finished and cached
+           * the list anyway, so the second try is usually a cache hit.
+           * One retry only, and only for this user's own search. */
+          const status = (err as { status?: number } | null)?.status;
+          if (attempt === 0 && status == null && err instanceof TypeError && !cancelled) {
+            return whenVisibleAndOnline().then(() => (cancelled ? undefined : run(1)));
+          }
+          /* Report BEFORE the early return. Beka 2026-10-15: "დღეს
+           * დამიწერა AI temporary busy, მაგრამ ლოგებში ვერ ამოვიკითხე."
+           *
+           * This catch used to be `.catch(() => ...)` — it threw the
+           * error away without even naming it, so a 502, a dead network,
+           * the 120 s abort and malformed JSON all produced the same
+           * toast and the same total silence in our logs. Every one of
+           * those needs a different fix, and we could not tell them
+           * apart.
+           *
+           * It also runs when `cancelled` is true (the user navigated
+           * away mid-search), which is exactly when a real failure is
+           * most likely to be dismissed as "they left". */
+          reportClientError({
+            where: "results:fetchAttractions",
+            error: err,
+            status: (err as { status?: number } | null)?.status ?? null,
+            query: q,
+            lang: language,
+            durationMs: Date.now() - startedAt,
           });
-        }
-      })
-      .catch((err: unknown) => {
-        /* Report BEFORE the early return. Beka 2026-10-15: "დღეს
-         * დამიწერა AI temporary busy, მაგრამ ლოგებში ვერ ამოვიკითხე."
-         *
-         * This catch used to be `.catch(() => ...)` — it threw the
-         * error away without even naming it, so a 502, a dead network,
-         * the 120 s abort and malformed JSON all produced the same
-         * toast and the same total silence in our logs. Every one of
-         * those needs a different fix, and we could not tell them
-         * apart.
-         *
-         * It also runs when `cancelled` is true (the user navigated
-         * away mid-search), which is exactly when a real failure is
-         * most likely to be dismissed as "they left". */
-        reportClientError({
-          where: "results:fetchAttractions",
-          error: err,
-          status: (err as { status?: number } | null)?.status ?? null,
-          query: q,
-          lang: language,
-          durationMs: Date.now() - startedAt,
+          if (cancelled) return;
+          // Friendly message instead of the raw "Request failed (502)".
+          // The usual cause is the AI provider being overloaded / down.
+          toast.error(t("toast.aiBusy"), {
+            description: t("toast.aiBusyDesc"),
+          });
+          setResults([]);
         });
-        if (cancelled) return;
-        // Friendly message instead of the raw "Request failed (502)".
-        // The usual cause is the AI provider being overloaded / down.
-        toast.error(t("toast.aiBusy"), {
-          description: t("toast.aiBusyDesc"),
-        });
-        setResults([]);
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
+    void run(0).finally(() => {
+      if (!cancelled) setLoading(false);
+    });
     return () => {
       cancelled = true;
     };

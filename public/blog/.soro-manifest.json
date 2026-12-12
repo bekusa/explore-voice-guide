@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-04T05:09:21.778396+00:00",
+  "generated": "2026-12-11T16:54:20.430834+00:00",
   "feed": "https://app.trysoro.com/api/rss/40e3fcd6-ae58-4652-bf7f-5ad9d903f38f",
   "noindex": false,
   "pages": [
+    "https://lokali.travel/blog/alhambra-palace-guide-calmer-visit.html",
     "https://lokali.travel/blog/architecture-audio-tour-for-travelers.html",
     "https://lokali.travel/blog/are-city-audio-guides-free.html",
     "https://lokali.travel/blog/audio-guide-for-famous-landmarks.html",
@@ -30,12 +31,19 @@
     "https://lokali.travel/blog/pompeii-audio-guide-free.html",
     "https://lokali.travel/blog/prado-audio-guide-free.html",
     "https://lokali.travel/blog/prado-self-guided-route-first-visit.html",
+    "https://lokali.travel/blog/prague-castle-without-rushing-your-visit.html",
     "https://lokali.travel/blog/self-guided-sightseeing.html",
     "https://lokali.travel/blog/time-machine-history-travel-experience.html",
+    "https://lokali.travel/blog/top-museums-worth-planning-a-trip-around.html",
+    "https://lokali.travel/blog/tour-uffizi-independently.html",
     "https://lokali.travel/blog/travel-guides-in-multiple-languages.html",
     "https://lokali.travel/blog/which-museum-guides-are-free.html"
   ],
   "in_feed": [
+    "https://lokali.travel/blog/alhambra-palace-guide-calmer-visit.html",
+    "https://lokali.travel/blog/tour-uffizi-independently.html",
+    "https://lokali.travel/blog/top-museums-worth-planning-a-trip-around.html",
+    "https://lokali.travel/blog/prague-castle-without-rushing-your-visit.html",
     "https://lokali.travel/blog/offline-travel-without-signal.html",
     "https://lokali.travel/blog/free-ephesus-ruins-guide.html",
     "https://lokali.travel/blog/are-city-audio-guides-free.html",
