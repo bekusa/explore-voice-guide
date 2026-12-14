@@ -1,0 +1,117 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/5214447c18dd5844b19884ca02132641184ade20.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/04f677a3c7ab17f525ab3ff31eac00cee079ed30.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/cee9fb4cc5a221d51b13aff19397b8f8a9998376.jpg"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/5214447c18dd5844b19884ca02132641184ade20.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 321021
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/04f677a3c7ab17f525ab3ff31eac00cee079ed30.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 164739
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/cee9fb4cc5a221d51b13aff19397b8f8a9998376.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg",
+   "file": "Luxor,_Tal_der_Könige_(1995,_860x605).jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "info": {
+    "file": "Luxor, Tal der Könige (1995, 860x605).jpg",
+    "width": 860,
+    "height": 605,
+    "date": "2005-05-11 07:01:50",
+    "author": "Fotograf/Photographer: Peter J. Bubenik (1995)",
+    "licence": "CC BY-SA 2.0",
+    "categories": [
+     "CC-BY-SA-2.0",
+     "Images with 10+ annotations",
+     "Images with annotations",
+     "KV10",
+     "KV11",
+     "KV12",
+     "KV16",
+     "KV17"
+    ]
+   },
+   "year": 2005,
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 860,
+   "bytes": 159131
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/41c71589b450f2b24551d4d0638759db3949b7d7.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: 500px duplicate of 1995 scan"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/e0336983c4106cbb64a107a8da78e8c20dec4f33.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "map_or_plan",
+   "reason": "curator: map"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/ac37e7a509c04eac322a0405d46bfad0d141e7b4.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "drawing_or_art",
+   "reason": "curator: drawing"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/41c71589b450f2b24551d4d0638759db3949b7d7.jpg — curator: 500px duplicate of 1995 scan",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/e0336983c4106cbb64a107a8da78e8c20dec4f33.jpg — curator: map",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/ac37e7a509c04eac322a0405d46bfad0d141e7b4.jpg — curator: drawing",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.09595000000000001
+}

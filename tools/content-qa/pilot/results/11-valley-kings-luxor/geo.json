@@ -1,0 +1,51 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 25.74083333,
+   "lng": 32.60222222
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 25.74025,
+    "lng": 32.602358
+   },
+   "osm": {
+    "lat": 25.7404899,
+    "lng": 32.6017581
+   },
+   "enwiki": {
+    "lat": 25.74083333,
+    "lng": 32.60222222
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 10000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 2,
+  "wrong": [],
+  "ok": [
+   "valley of the kings|luxor",
+   "valley of the kings|"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Valley of the Kings, Luxor"
+}
