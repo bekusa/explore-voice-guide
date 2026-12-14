@@ -1,0 +1,8 @@
+{"n":6,"unit_key":"library of celsus|efes","name":"Library of Celsus","city":"Selçuk","qid":"Q744406","verdict":"REGENERATE","reason":"both real EN payloads miss the length contract (861 and 753 words, 10 paragraphs); 8/10 paragraphs fail; invented details (quarries, ox-carts, worn threshold); false facts (3rd-century earthquake roof collapse; 'Roman copies' — statues are modern replicas)",
+"identity":"alias key 'biblioteca de celso|' holds a guide about the Isla Mágica (Seville) REPLICA — L3 wrong place; its pt-br row repeats it",
+"duplicates":{"keys":["library of celsus|efes","library of celsus|efeso","biblioteca de celso|"],"city_verdict":"selcuk (app convention; efes/efeso are outliers)","plan":"regenerate once with CITY Selçuk and write to every key; text.json carries a 14-fact brief"},
+"desc_patch":"enrichment 'built in 117 CE', 'survived earthquakes' (false), sunrise tip implying hours",
+"geo":{"coords":"kept","hours":"1 Google row plausible (address Selçuk)","maps_query_issue":"code emits 'Library of Celsus, Efes' — must use the corrected city Selçuk"},
+"photos":{"slides_before":6,"slides_after":5,"removed":["byte-identical gallery copy of hero"],"issues":["2 detail slides only 250 and 330 px wide (code now removes <600 px, flags <800)","duplicate keys point to another blob of the same facade"]},
+"aliases":{"accepted":45,"overruled":["sr/ru labels spelled 'Celsius' on Wikidata"]},
+"ROOT_CAUSE":"tools/content-factory/evidence.ts htmlToText breaks at the first DROP_SECTIONS heading; 'Gallery' sits 2nd in this article, so evidence kept only the History section (5.6k of ~17.5k chars). Affects every factory fact-check where a Gallery/See-also heading comes early. Fix: skip the dropped section instead of break (proposed diff, not applied)."}

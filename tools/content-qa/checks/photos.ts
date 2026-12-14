@@ -162,6 +162,12 @@ async function sizeCheck(slides: Slide[], sas: string | null, findings: Finding[
     const near = slides.find((o) => o !== s && o.bytes && (o as any).blobWidth === blobWidth && Math.abs(o.bytes - buf!.length) / o.bytes < 0.001 && o.verdict !== "remove");
     if (near && blobWidth) { s.verdict = "remove"; s.reason = `near-identical copy of ${near.blob} (same width, bytes within 0.1%)`; continue; }
     (s as any).blobWidth = blobWidth;
+    // Resolution floor (PROMPT H.5: Wikimedia ≥ 800 px; Google photos are 600 px by design).
+    const googleSrc = /googleusercontent|googleapis/.test(s.source ?? "");
+    if (blobWidth && !googleSrc && blobWidth < 800) {
+      if (blobWidth < 600) { s.verdict = "remove"; s.reason = `low resolution: ${blobWidth} px wide`; continue; }
+      findings.push({ check: "photos", severity: "soft", detail: `low resolution ${blobWidth} px (< 800): ${s.blob}` });
+    }
     s.bytes = h.bytes;
     const isGoogle = (s.source ?? "").includes("googleusercontent") || (s.source ?? "").includes("googleapis");
     if (isGoogle || !s.file) { if (h.bytes > QA_CONFIG.photos.shrink.minBytes && !s.file) { s.verdict = "unresolved"; s.reason = `>${QA_CONFIG.photos.shrink.minBytes} bytes, no Wikimedia source`; } continue; }

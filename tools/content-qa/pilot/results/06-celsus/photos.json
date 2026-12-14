@@ -1,0 +1,71 @@
+{
+ "unit_key": "library of celsus|efes",
+ "slides_before": 6,
+ "slides_after_proposed": 5,
+ "written": false,
+ "hero_today": "https://lokaliphotos.blob.core.windows.net/attractions/bc640166e7b145dbf15ac6384af2ec1ec8ef2cc2.jpg",
+ "hero_would_change": false,
+ "removed": [
+  {
+   "file": "https://lokaliphotos.blob.core.windows.net/attractions/e946acd1ac9705fced30515a7041c102bad9eb83.jpg",
+   "reason": "duplicate of hero"
+  }
+ ],
+ "added": [],
+ "would_shrink": 1,
+ "shrunk": [
+  {
+   "file": "Ephesus_Celsus_Library_Façade.jpg",
+   "bytes_before": 468987,
+   "bytes_after": null
+  }
+ ],
+ "shortage": false,
+ "unresolved": [],
+ "all_kept_viewed": true,
+ "cost_usd": 0.0508,
+ "slides": [
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/bc640166e7b145dbf15ac6384af2ec1ec8ef2cc2.jpg",
+   "file": "Ephesus_Celsus_Library_Façade.jpg",
+   "verdict": "keep_shrink",
+   "reason": "frontal facade, clear hero; 468987 B at 1280 px, code would replace with FilePath rendition if smaller",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/0ebccf9aeaba097e64fae0ffe101353bf2175d2e.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "exterior three-quarter view with Hadrian gate",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/49d083c6dd8d61496dfbe7c2cd73546547ab04d5.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "dusk view of facade, event crowd but subject clear",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/dd8fd75f70d9563d531940b22293c07a482683e1.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "detail: statue of Arete; 250 px wide, low res",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/119ec6543e7924c400158846faa97b99117b787d.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "detail: statue of Episteme; 330 px wide, low res",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/e946acd1ac9705fced30515a7041c102bad9eb83.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "byte-identical duplicate of hero",
+   "viewed": false
+  }
+ ]
+}
