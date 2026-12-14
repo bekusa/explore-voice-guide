@@ -1,0 +1,506 @@
+{
+ "unit_key": "istiklal street|istanbul",
+ "qid": "Q344348",
+ "mode": "CF_DRY_RUN=1 (nothing written)",
+ "summary": {
+  "accepted": 40,
+  "bare": 34,
+  "city_only": 6,
+  "rejected": 3,
+  "cost_usd": 0.022394
+ },
+ "accepted": [
+  {
+   "alias": "İstiklal Avenue",
+   "aliasNormalized": "istiklal avenue",
+   "language": "en",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Independence Avenue",
+   "aliasNormalized": "independence avenue",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Semantic translation of 'İstiklal' (meaning independence), but 'Independence Avenue' is a generic name used in many cities worldwide"
+  },
+  {
+   "alias": "İstiklal Caddesi",
+   "aliasNormalized": "istiklal caddesi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Cadde-i Kebir",
+   "aliasNormalized": "cadde-i kebir",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "улица Истикляль",
+   "aliasNormalized": "улица истикляль",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Истикляль",
+   "aliasNormalized": "истикляль",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "avenue Istiklal",
+   "aliasNormalized": "avenue istiklal",
+   "language": "fr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Grande Rue de Péra",
+   "aliasNormalized": "grande rue de pera",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Grand Rue de Pera",
+   "aliasNormalized": "grand rue de pera",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "avenida de İstiklal",
+   "aliasNormalized": "avenida de istiklal",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Avenida Istiklal",
+   "aliasNormalized": "avenida istiklal",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "شارع الاستقلال",
+   "aliasNormalized": "شارع الاستقلال",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "جادة الاستقلال",
+   "aliasNormalized": "جادة الاستقلال",
+   "language": "ar",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "独立大街",
+   "aliasNormalized": "独立大街",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Chinese translation meaning 'Independence Street', but this is a generic term used in many cities"
+  },
+  {
+   "alias": "イスティクラル通り",
+   "aliasNormalized": "イスティクラル通り",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "이스티클랄 거리",
+   "aliasNormalized": "이스티클랄 거리",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Істікляль",
+   "aliasNormalized": "істікляль",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "שדרות איסתיקלאל",
+   "aliasNormalized": "שדרות איסתיקלאל",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "خیابان استقلال",
+   "aliasNormalized": "خیابان استقلال",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "خیابان ایستیکلال",
+   "aliasNormalized": "خیابان ایستیکلال",
+   "language": "fa",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "İstiqlaliyyət küçəsi",
+   "aliasNormalized": "istiqlaliyyət kucəsi",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Istiklai Caddesi",
+   "aliasNormalized": "istiklai caddesi",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "İstiklal-laan",
+   "aliasNormalized": "istiklal-laan",
+   "language": "af",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Истиклял",
+   "aliasNormalized": "истиклял",
+   "language": "bg",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Onafhankelijkheidsstraat",
+   "aliasNormalized": "onafhankelijkheidsstraat",
+   "language": "nl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "curator: generic translated dedication (Independence Street) shared by many streets; city-qualified only"
+  },
+  {
+   "alias": "Улица Истиклал",
+   "aliasNormalized": "улица истиклал",
+   "language": "mk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Μεγάλη Οδός του Πέραν",
+   "aliasNormalized": "μεγαλη οδος του περαν",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "avinguda d'Istiklâl",
+   "aliasNormalized": "avinguda d'istiklal",
+   "language": "ca",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Jalan İstiklal",
+   "aliasNormalized": "jalan istiklal",
+   "language": "id",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Истикләл",
+   "aliasNormalized": "истикләл",
+   "language": "ba",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Истанбулдың Истикләл урамы, Истикләл урамы (Истанбул)",
+   "aliasNormalized": "истанбулдың истикләл урамы, истикләл урамы (истанбул)",
+   "language": "ba",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Իստիկլյալ պողոտա",
+   "aliasNormalized": "իստիկլյալ պողոտա",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "شەقامی ئیستقلال",
+   "aliasNormalized": "شەقامی ئیستقلال",
+   "language": "ckb",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "شارع استقلال",
+   "aliasNormalized": "شارع استقلال",
+   "language": "ur",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Arabic for 'Independence Street'. While this translates to the same meaning, 'Independence Street' is a generic name that could refer to other places. However, in cont"
+  },
+  {
+   "alias": "Jüzaqê İstiklali",
+   "aliasNormalized": "juzaqe istiklali",
+   "language": "diq",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Իսթիքլալ Պողոտայ (Պոլիս)",
+   "aliasNormalized": "իսթիքլալ պողոտայ (պոլիս)",
+   "language": "hyw",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "شارع الاستقلال (اسطنبول)",
+   "aliasNormalized": "شارع الاستقلال (اسطنبول)",
+   "language": "arz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Istiklal Cadessi",
+   "aliasNormalized": "istiklal cadessi",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Istiklal",
+   "aliasNormalized": "istiklal",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Single word 'Istiklal' (Independence in Turkish). While this is the common name for the street, 'Istiklal' as a standalone word meaning 'independence' could theoretica"
+  },
+  {
+   "alias": "Istiklal Street, istanbul",
+   "aliasNormalized": "istiklal street, istanbul",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Beyoğlu Caddesi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "reason": "names the parent district Beyoğlu (wikidata Q217411, tr.wikipedia), not the street; judge did not reject it",
+   "overruled_by": "curator"
+  },
+  {
+   "alias": "Beyoğlu Avenue",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "names the parent district Beyoğlu (Q217411); judge did not reject it",
+   "overruled_by": "curator"
+  },
+  {
+   "alias": "проспект истикляль",
+   "language": "ru",
+   "source": "user_log",
+   "reason": "resolver (haiku) mapped it to Istiklal Avenue, but no ru.wikipedia title ties it to Q344348 ('Проспект Истикляль' is 404; 'Истикляль (Стамбул)' = Q344348 says 'улица Истикляль'); tie check failed, stays accepted=false. Also 'Проспект Истикляль' (same normalized key)."
+  }
+ ],
+ "collisions": [
+  {
+   "alias": "İstiklal Avenue",
+   "points_to": "Istiklal Avenue (Istanbul), same QID, different name",
+   "action": "REVIEW"
+  },
+  {
+   "alias": "İstiklal Caddesi",
+   "points_to": "Istiklal Avenue (Istanbul), same QID",
+   "action": "REVIEW"
+  },
+  {
+   "alias": "Istiklal",
+   "points_to": "Istiklal Avenue (Istanbul), same QID",
+   "action": "REVIEW"
+  },
+  {
+   "alias": "Istiklal Street (canonical, not in alias set)",
+   "points_to": "Istiklal Avenue (Istanbul), same QID; not checked by code",
+   "action": "REVIEW"
+  }
+ ],
+ "duplicate_guides": [
+  "avenue istiklal|"
+ ],
+ "duplicate_detail": "avenue istiklal| EN editors row, title 'Avenue Istiklal', payload md5 5f1358f8 vs unit 7a2d66f4; 'istiklal avenue|', 'istiklal avenue|istanbul', 'istiklal street|', 'istiklal street|istanbul' carry the SAME payload. Namesakes (not this QID, different payload): 'istiqlal mosque', 'istiklal mosque, sarajevo'.",
+ "wikipedia_checks": [
+  {
+   "alias": "Cadde-i Kebir",
+   "lang": "tr",
+   "result": "ties to Q344348 (redirect to İstiklal Caddesi)"
+  },
+  {
+   "alias": "Istiklal-laan",
+   "lang": "af",
+   "result": "ties to Q344348"
+  },
+  {
+   "alias": "Istiklai Caddesi",
+   "lang": "cs",
+   "result": "ties to Q344348"
+  },
+  {
+   "alias": "Istiklal Cadessi",
+   "lang": "en",
+   "result": "ties to Q344348 (enwiki redirect to İstiklal Avenue)"
+  },
+  {
+   "alias": "Beyoğlu (parent check)",
+   "lang": "tr",
+   "result": "Q217411, a district: confirms overrule"
+  },
+  {
+   "alias": "Истикляль",
+   "lang": "ru",
+   "result": "disambiguation Q1195164, not ours; Истикляль (Стамбул) = Q344348"
+  },
+  {
+   "alias": "Jüzaqê İstiklali",
+   "lang": "diq",
+   "result": "no article (404); Wikidata label only, accepted as Wikidata source"
+  },
+  {
+   "alias": "проспект истикляль",
+   "lang": "ru",
+   "result": "no tie (404 for Проспект Истикляль)"
+  }
+ ],
+ "key_plan": {
+  "note": "dry run of cli.ts plus curator overrules; keys = city bucket always, '' bucket for bare aliases; Latin-only",
+  "written_by_code_dry_run": 33,
+  "after_overrules_estimate": 30
+ },
+ "code_notes": [
+  "collectAliases filters name_resolution_logs by exact resolved_to string (inList of unit.name and enTitle). 'İstiklal Avenue' (dotted I) vs 'Istiklal Avenue' differ, so 3 logs resolved_to 'Istiklal Avenue' (ru x2, es x1) were silently dropped.",
+  "The judge confidence (0.6-0.8 'unsure') is not persisted to qa_aliases, and the canonical name's own classification row ('istiklal street' -> Istiklal Avenue) is never checked: out.delete(canonN) runs before writeAliases."
+ ],
+ "cost_usd": 0.022394,
+ "findings_from_code": [
+  {
+   "check": "aliases",
+   "severity": "soft",
+   "detail": "classification collision: \"İstiklal Avenue\" → Istiklal Avenue (Istanbul), not Istiklal Street",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "soft",
+   "detail": "classification collision: \"İstiklal Caddesi\" → Istiklal Avenue (Istanbul), not Istiklal Street",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "soft",
+   "detail": "classification collision: \"Istiklal\" → Istiklal Avenue (Istanbul), not Istiklal Street",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key avenue istiklal|: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 42 accepted (0 rejected); 33 classification rows, 33 guide alias keys written",
+   "applied": false
+  }
+ ]
+}

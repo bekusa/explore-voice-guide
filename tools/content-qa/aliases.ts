@@ -62,15 +62,19 @@ export async function collectAliases(unit: Unit): Promise<AliasRecord[]> {
   for (const li of unit.listItems) { if (li.item.name) add(li.item.name, li.language, "db_list"); if (li.item.name_en) add(li.item.name_en, "en", "db_list"); }
   for (const c of unit.classifications) if (c.query_normalized !== canonN) add(c.query_normalized, null, "db_classification");
   // What users typed and the resolver mapped to this place.
-  const logs = await selectAll<{ input: string; source_lang: string | null; resolved_to: string | null; resolved_by: string }>(
-    "name_resolution_logs",
-    `select=input,source_lang,resolved_to,resolved_by&resolved_to=${inList([unit.name, ...(unit.wiki.enTitle ? [unit.wiki.enTitle] : [])])}`,
-  );
+  // Match resolved_to by normalizeName against every English name we already hold for the place
+  // (pilot 2026-12-14: exact-string match dropped "İstiklal Avenue" logs for "Istiklal Avenue").
+  // The table is small (hundreds of rows), so it is read once per process and filtered here.
+  const targets = new Set([unit.name, unit.wiki.enTitle ?? "", ...unit.names, ...[...out.values()].filter((a) => a.language === "en").map((a) => a.alias)].map((n) => normalizeName(n)).filter(Boolean));
+  allLogs ??= await selectAll<{ input: string; source_lang: string | null; resolved_to: string | null; resolved_by: string }>("name_resolution_logs", "select=input,source_lang,resolved_to,resolved_by");
+  const logs = allLogs.filter((l) => l.resolved_to && targets.has(normalizeName(l.resolved_to)));
   for (const l of logs) add(l.input, l.source_lang, "user_log");
 
   out.delete(canonN);
   return [...out.values()];
 }
+
+let allLogs: Array<{ input: string; source_lang: string | null; resolved_to: string | null; resolved_by: string }> | null = null;
 
 /** Non-AI filters, then homonym detection through Wikidata, then the AI judge. */
 export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ aliases: AliasRecord[]; costUsd: number; calls: number }> {
