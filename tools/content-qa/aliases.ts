@@ -129,7 +129,7 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
     for (const a of toJudge) {
       const v = byAlias.get(a.aliasNormalized);
       if (v?.same_place && v.confidence >= 0.8) { a.accepted = true; a.reason = a.reason ?? null; if (v.ambiguous) { a.ambiguous = true; a.reason = `ambiguous (city-qualified only): ${v.reason ?? ""}`.slice(0, 200); } }
-      else { a.accepted = false; a.reason = `judge: ${v?.reason ?? "no verdict"}`; }
+      else { a.accepted = false; const unsure = !!v?.same_place && v.confidence >= 0.6; a.reason = `${unsure ? "UNSURE " + v.confidence.toFixed(2) + " — curator to tie via local wiki: " : "judge: "}${v?.reason ?? "no verdict"}`; }
     }
   }
   // Non-AI tie for anything the judge accepted that did not come from Wikidata/our DB: the alias must
@@ -154,7 +154,7 @@ export async function writeAliases(unit: Unit, aliases: AliasRecord[]): Promise<
 
   // 1. Records.
   await db.upsert("qa_aliases", aliases.map((a) => ({ unit_key: unit.unitKey, qid: unit.qid, alias: a.alias, alias_normalized: a.aliasNormalized, language: a.language, source: a.source, accepted: a.accepted, ambiguous: a.ambiguous, reason: a.reason })), "unit_key,alias_normalized");
-  if (unit.qid) await db.insertIgnore("target_guide_aliases", accepted.map((a) => ({ qid: unit.qid, alias: a.alias, alias_normalized: a.aliasNormalized })), "qid,alias_normalized");
+  if (unit.qid) await db.insertIgnore("target_guide_aliases", accepted.filter((a) => !a.ambiguous).map((a) => ({ qid: unit.qid, alias: a.alias, alias_normalized: a.aliasNormalized })), "qid,alias_normalized");
 
   // 2. Search: cached_classifications, insert-only; a row pointing elsewhere is a collision → REVIEW.
   const existing = await db.select<{ query_normalized: string; name: string; city: string | null }>("cached_classifications", `select=query_normalized,name,city&query_normalized=${inList(accepted.map((a) => a.aliasNormalized))}`);
