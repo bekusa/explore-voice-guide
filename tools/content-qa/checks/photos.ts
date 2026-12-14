@@ -9,6 +9,7 @@
  *
  * Writes need AZURE_SAS (Read+Write, no delete). Without it the check records candidates and stops.
  */
+import { createHash } from "node:crypto";
 import { normalizeName } from "@/lib/cacheKey";
 import { blobNameForUrl } from "@/lib/azureBlob.server";
 import { classifyImage } from "../vision";
@@ -127,15 +128,39 @@ async function candidates(unit: Unit): Promise<Map<string, CommonsInfo>> {
 }
 
 /** 10. Size: HEAD every blob; shrink over-threshold Wikimedia-sourced blobs with the 1280 rendition. */
+/** JPEG/PNG pixel width from the file header (no image library needed). */
+function imageWidth(b: Buffer): number | null {
+  if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) return b.readUInt32BE(16);
+  if (b[0] !== 0xff || b[1] !== 0xd8) return null;
+  let i = 2;
+  while (i + 9 < b.length) {
+    if (b[i] !== 0xff) { i++; continue; }
+    const m = b[i + 1];
+    if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return b.readUInt16BE(i + 7);
+    i += 2 + b.readUInt16BE(i + 2);
+  }
+  return null;
+}
+
 async function sizeCheck(slides: Slide[], sas: string | null, findings: Finding[]) {
+  const byMd5 = new Map<string, Slide>();
   for (const s of slides) {
     if (!s.blob || s.verdict === "remove" || s.verdict === "rejected") continue;
-    const h = await head(s.blob);
-    if (!h.ok) { s.verdict = "remove"; s.reason = `broken url (${h.type || "no response"})`; continue; }
+    // Full GET: liveness, byte size, content md5 (pilot 2026-12-14: distinct blob names held
+    // byte-identical files, which the name-based dedupe missed) and the blob's real width.
+    let buf: Buffer | null = null, type = "";
+    try { const r = await fetch(s.blob, { headers: { "User-Agent": QA_CONFIG.userAgent } }); type = r.headers.get("content-type") ?? ""; if (r.ok && type.startsWith("image/")) buf = Buffer.from(await r.arrayBuffer()); } catch { /* broken */ }
+    if (!buf) { s.verdict = "remove"; s.reason = `broken url (${type || "no response"})`; continue; }
+    const h = { ok: true, bytes: buf.length, type };
+    const hash = createHash("md5").update(buf).digest("hex");
+    const twin = byMd5.get(hash);
+    if (twin) { s.verdict = "remove"; s.reason = `byte-identical duplicate of ${twin.blob}`; continue; }
+    byMd5.set(hash, s);
+    const blobWidth = imageWidth(buf);
     s.bytes = h.bytes;
     const isGoogle = (s.source ?? "").includes("googleusercontent") || (s.source ?? "").includes("googleapis");
     if (isGoogle || !s.file) { if (h.bytes > QA_CONFIG.photos.shrink.minBytes && !s.file) { s.verdict = "unresolved"; s.reason = `>${QA_CONFIG.photos.shrink.minBytes} bytes, no Wikimedia source`; } continue; }
-    const tooWide = (s.info?.width ?? 0) > QA_CONFIG.photos.shrink.targetWidth;
+    const tooWide = (blobWidth ?? 0) > QA_CONFIG.photos.shrink.targetWidth; // the stored blob, not the Commons original
     if (h.bytes <= QA_CONFIG.photos.shrink.minBytes && !tooWide) continue;
     const rendition = await filePathRendition(s.file, QA_CONFIG.photos.shrink.targetWidth);
     if (!rendition) { s.verdict = "unresolved"; s.reason = "no 1280 rendition"; continue; }
