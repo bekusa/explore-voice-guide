@@ -41,10 +41,14 @@ async function nominatim(url: string): Promise<any[]> {
   const wait = lastNominatim + 1100 - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   lastNominatim = Date.now();
-  try {
-    const res = await fetch(url, { headers: { "User-Agent": "Lokali-content-qa/1.0 (contact@lokali.travel)" }, signal: AbortSignal.timeout(30_000) });
-    return res.ok ? ((await res.json()) as any[]) : [];
-  } catch { return []; }
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { "User-Agent": "Lokali-content-qa/1.0 (contact@lokali.travel)" }, signal: AbortSignal.timeout(30_000) });
+      if (res.ok) return (await res.json()) as any[];
+    } catch { /* retry */ }
+    await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+  }
+  return [];
 }
 const toHit = (r: any): OsmHit => {
   const bb = (r.boundingbox ?? []).map(Number);
@@ -186,13 +190,23 @@ export async function runGeo(u: Unit): Promise<GeoResult> {
     else ok.push(r.cache_key);
   }
   const osmOpeningHours = osmBest?.tags?.opening_hours ?? null;
+  // cached_place_details.name holds OUR query, not Google's place name, so name similarity cannot catch a
+  // neighbouring business (pilot: Pergamonmuseum closed since 2023-10-23, Google row OPERATIONAL = the
+  // separate "Panorama" building). OSM saying closed while Google says open → hours conflict → REVIEW.
+  const osmClosed = !!osmOpeningHours && /^(off|closed)$/i.test(osmOpeningHours.trim()) || /^(yes|temporary)/i.test(osmBest?.tags?.["disused"] ?? "");
+  for (const k of ok.slice()) {
+    const r = (u.placeDetails as PlaceDetailsRow[]).find((x) => x.cache_key === k);
+    if (osmClosed && r?.business_status === "OPERATIONAL") {
+      findings.push({ check: "hours", severity: "hard", detail: `${k}: Google says OPERATIONAL but OSM opening_hours="${osmOpeningHours}" (closed) — wrong match or the place itself is closed → REVIEW` });
+    }
+  }
   if (!u.placeDetails.length) findings.push({ check: "hours", severity: "info", detail: `no place-details row${osmOpeningHours ? `; OSM opening_hours "${osmOpeningHours}"` : ""}` });
 
   return {
     findings,
     costUsd: 0,
     calls: 0,
-    verdictHint: action === "review" ? "REVIEW" : undefined,
+    verdictHint: action === "review" || findings.some((f) => f.check === "hours" && f.detail.includes("→ REVIEW")) ? "REVIEW" : undefined,
     coords: { before, after, sources, sourcesAgreeing: agreeing, movedKm: Number(movedKm.toFixed(2)), level, action, thresholdM: T * 1000, osmBoundsUsed: !!osmBest?.bounds, osmVia: osm.length ? osmVia : "none", wikidataPrecisionKm: Number(precKm.toFixed(2)), listItemsOff } as any,
     hours: { rows: u.placeDetails.length, wrong, ok, osmOpeningHours },
     mapsQuery: cityDisp ? `${u.name}, ${cityDisp}` : u.name,

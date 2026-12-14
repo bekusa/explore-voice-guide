@@ -1,0 +1,57 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "hours",
+   "severity": "hard",
+   "detail": "pergamon museum|: Google says OPERATIONAL but OSM opening_hours=\"off\" (closed) — wrong match or the place itself is closed → REVIEW"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "verdictHint": "REVIEW",
+ "coords": {
+  "before": {
+   "lat": 52.521,
+   "lng": 13.396
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 52.521,
+    "lng": 13.396
+   },
+   "osm": {
+    "lat": 52.5209336,
+    "lng": 13.3956302
+   },
+   "enwiki": {
+    "lat": 52.521,
+    "lng": 13.396
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 1,
+  "wrong": [],
+  "ok": [
+   "pergamon museum|"
+  ],
+  "osmOpeningHours": "off"
+ },
+ "mapsQuery": "Pergamon Museum"
+}
