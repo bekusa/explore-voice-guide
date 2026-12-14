@@ -1,0 +1,8 @@
+{"n":12,"unit_key":"abanotubani sulphur baths|","name":"Abanotubani Sulphur Baths","city":"Tbilisi","qid":"Q36985","verdict":"FIXED (dry run)","reviewer":"confirm (2 added claims unverified: leather workers in Leghvtakhevi, 'medical spa')",
+"qid":"unresolved at first; fallback now strips trailing type words → 'Abanotubani' district; curator confirmed (no item for the baths as a whole)",
+"city":"seed key had no city; code now derives Tbilisi (P131 climbed Krtsanisi District → Tbilisi)",
+"text":{"patched":true,"level":2,"words":[792,940],"gate1":"ok (soft paragraph_length_off:10)","examples":["Chreli Abano facade 'two tall arches' → pointed-arch facade with side minarets","'matchmakers studied brides' → future mothers-in-law (kawiki)"]},
+"duplicates":{"keys":["abanotubani|","abanotubani (sulphur baths district)|","abanotubani (sulphur baths)|","sulfur baths|"],"choice":"all under 900 words; replace with the patched payload; one contains a price tip"},
+"geo":{"coords":"missing → fill from wikidata+osm+enwiki (L1)","hours":"none"},
+"photos":{"slides_before":1,"final":5,"added":["Chreli Abano facade","3 Abanotubani 2025 photos (CC0)"],"would_shrink":1},
+"aliases":{"accepted":13,"overruled":["4 generic Russian 'Tbilisi baths' phrases"]}}
