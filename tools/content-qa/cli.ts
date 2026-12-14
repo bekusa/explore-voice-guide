@@ -97,9 +97,9 @@ switch (cmd) {
   case "photos": {
     const u = await unitFromArgs();
     const overrides = opt("--overrides") ? JSON.parse(readFileSync(opt("--overrides")!, "utf8")) : null;
-    if (overrides) (u as any).photoOverrides = overrides; // honoured by checks/photos.ts when present (TODO wire)
-    const r = await runPhotos(u, { sas: process.env.AZURE_SAS ?? null, write: flag("--write") });
-    out("photos.json", { slides: r.audit.slides.map((s) => ({ ...s, info: s.info ? { file: s.info.file, width: s.info.width, height: s.info.height, date: s.info.date, author: s.info.author, licence: s.info.licence, categories: s.info.categories.slice(0, 8) } : undefined })), findings: r.findings, written: r.audit.written, shortage: r.audit.shortage, costUsd: r.costUsd });
+    // overrides.json: {"remove":[{"key":"<blob url or Commons file>","reason":"…"}],"keep":["…"],"order":["hero key","…"]}
+    const r = await runPhotos(u, { sas: process.env.AZURE_SAS ?? null, write: flag("--write"), overrides });
+    out(overrides ? "photos.final.json" : "photos.json", { final: r.audit.slides.filter((s) => ["keep", "add", "shrink"].includes(s.verdict)).map((s) => s.blob ?? s.source), slides: r.audit.slides.map((s) => ({ ...s, info: s.info ? { file: s.info.file, width: s.info.width, height: s.info.height, date: s.info.date, author: s.info.author, licence: s.info.licence, categories: s.info.categories.slice(0, 8) } : undefined })), findings: r.findings, written: r.audit.written, shortage: r.audit.shortage, costUsd: r.costUsd });
     break;
   }
   case "evidence": { const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); out("evidence.json", await evidenceFor(u)); break; }

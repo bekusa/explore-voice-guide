@@ -193,7 +193,9 @@ async function sizeCheck(slides: Slide[], sas: string | null, findings: Finding[
   }
 }
 
-export async function runPhotos(unit: Unit, opts: { sas: string | null; write: boolean }): Promise<CheckResult & { audit: PhotoAudit }> {
+export type PhotoOverrides = { remove?: Array<{ key: string; reason: string }>; keep?: string[]; order?: string[] };
+
+export async function runPhotos(unit: Unit, opts: { sas: string | null; write: boolean; overrides?: PhotoOverrides | null }): Promise<CheckResult & { audit: PhotoAudit }> {
   const findings: Finding[] = [];
   let costUsd = 0, calls = 0;
   if (isArtworkScope(unit)) {
@@ -244,6 +246,18 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
   if (shortage) findings.push({ check: "photos", severity: "soft", detail: `photo_shortage: ${kept.length} good photo(s) after Wikimedia ladder${QA_CONFIG.photos.externalSources.length ? ` — external sources (${QA_CONFIG.photos.externalSources.join(",")}) not yet implemented` : ""}` });
 
   // 10: size.
+  // Curator overrides (pilot 2026-12-14: hand-assembled slide lists mismatched URLs and labels, so the
+  // curator's verdicts go through here). Keys match a blob URL or a Commons file name (spaces/underscores).
+  if (opts.overrides) {
+    const nk = (k: string | null | undefined) => (k ?? "").replace(/_/g, " ").trim().toLowerCase();
+    const hit = (s: Slide, k: string) => nk(s.blob) === nk(k) || nk(s.file) === nk(k) || nk(s.source) === nk(k);
+    for (const r of opts.overrides.remove ?? []) for (const s of slides) if (hit(s, r.key)) { s.verdict = "remove"; s.reason = `curator: ${r.reason}`; }
+    for (const k of opts.overrides.keep ?? []) for (const s of slides) if (hit(s, k) && (s.verdict === "remove" || s.verdict === "candidate")) { s.verdict = s.blob ? "keep" : "add"; s.reason = "curator: kept after viewing"; }
+    if (opts.overrides.order?.length) {
+      const pos = (s: Slide) => { const i = opts.overrides!.order!.findIndex((k) => hit(s, k)); return i < 0 ? 999 : i; };
+      slides.sort((a, b) => pos(a) - pos(b));
+    }
+  }
   await sizeCheck(slides, opts.sas, findings);
 
   // Write: upload new candidates, rebuild single + gallery rows for every key, photo alias keys.
