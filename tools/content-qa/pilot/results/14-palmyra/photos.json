@@ -1,0 +1,215 @@
+{
+ "final": [
+  "https://upload.wikimedia.org/wikipedia/commons/0/01/Ru%C3%ADnas_de_Palmyra_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/3/33/Palmyra_theater02%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/1/1e/Temple_of_Bel%2C_Palmyra_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ ],
+ "slides": [
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ru%C3%ADnas_de_Palmyra_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Ruínas de Palmyra 3.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Ruínas de Palmyra 3.jpg",
+    "width": 1199,
+    "height": 805,
+    "date": "2026-09-13",
+    "author": "Fábio Alecrim",
+    "licence": "CC BY 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Palmyra_theater02%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Palmyra theater02(js).jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Palmyra theater02(js).jpg",
+    "width": 1920,
+    "height": 1258,
+    "date": "2007-12-26 11:48:04",
+    "author": "Jerzy Strzelecki",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "Ancient Roman theater (Palmyra)",
+     "CC-BY-SA-3.0",
+     "Files with coordinates missing SDC location of creation",
+     "GFDL",
+     "License migration redundant",
+     "Self-published work",
+     "Valued images missing SDC creator",
+     "Valued images missing SDC depicts"
+    ]
+   },
+   "verdict": "add",
+   "year": 2007,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Temple_of_Bel%2C_Palmyra_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Temple of Bel, Palmyra 02.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Temple of Bel, Palmyra 02.jpg",
+    "width": 3278,
+    "height": 2384,
+    "date": "2010-04-06",
+    "author": "Bernard Gagnon",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "2010 in Tadmur",
+     "April 2010 in Syria",
+     "CC-BY-SA-3.0,2.5,2.0,1.0",
+     "Files with coordinates missing SDC location of creation",
+     "GFDL",
+     "License migration redundant",
+     "Quality images",
+     "Quality images missing SDC depicts"
+    ]
+   },
+   "verdict": "add",
+   "year": 2010,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Road_sign_Palmyra_Irak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Road sign Palmyra Irak.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Road sign Palmyra Irak.jpg",
+    "width": 3296,
+    "height": 2243,
+    "date": "2010-04-07",
+    "author": "Bernard Gagnon",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0,2.5,2.0,1.0",
+     "Files with coordinates missing SDC location of creation",
+     "GFDL",
+     "Gantry (road sign)",
+     "Homs",
+     "License migration redundant",
+     "Palmyra",
+     "Quality images"
+    ]
+   },
+   "verdict": "remove",
+   "year": 2010,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: road sign, not the site"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/Road_sign_Homs-Palmyra-Baghdad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Road sign Homs-Palmyra-Baghdad.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Road sign Homs-Palmyra-Baghdad.jpg",
+    "width": 3007,
+    "height": 2416,
+    "date": "2010-06-07",
+    "author": "Bernard Gagnon",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "2010 in Tadmur",
+     "CC-BY-SA-3.0,2.5,2.0,1.0",
+     "Files with coordinates missing SDC location of creation",
+     "GFDL",
+     "Homs",
+     "June 2010 in Syria",
+     "License migration redundant",
+     "Palmyra"
+    ]
+   },
+   "verdict": "remove",
+   "year": 2010,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: road sign, not the site"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/ZENOBIE_ORIENTAL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "ZENOBIE ORIENTAL.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "ZENOBIE ORIENTAL.jpg",
+    "width": 4032,
+    "height": 3024,
+    "date": "2026-09-26 20:01:24",
+    "author": "Mo alkebeer",
+    "licence": "CC0",
+    "categories": []
+   },
+   "verdict": "remove",
+   "year": 2026,
+   "vision": "other_place",
+   "reason": "curator: other place"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 2,
+   "detail": "add: Ruínas de Palmyra 3.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Ru%C3%ADnas%20de%20Palmyra%203.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Palmyra theater02(js).jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Palmyra%20theater02(js).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Temple of Bel, Palmyra 02.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Temple%20of%20Bel%2C%20Palmyra%2002.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Road sign Palmyra Irak.jpg — curator: road sign, not the site",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Road%20sign%20Palmyra%20Irak.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Road sign Homs-Palmyra-Baghdad.jpg — curator: road sign, not the site",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Road%20sign%20Homs-Palmyra-Baghdad.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: ZENOBIE ORIENTAL.jpg — curator: other place",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:ZENOBIE%20ORIENTAL.jpg",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.073021
+}

@@ -1,0 +1,62 @@
+{
+ "action": "filled",
+ "level": 1,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "soft",
+   "level": 1,
+   "detail": "missing coordinates; fill from wikidata+osm+enwiki",
+   "after": "34.550381,38.269791",
+   "evidenceUrl": "https://www.wikidata.org/wiki/Q5747"
+  },
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "no place-details row"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": null,
+  "after": {
+   "lat": 34.550381,
+   "lng": 38.269791
+  },
+  "sources": {
+   "wikidata": {
+    "lat": 34.550381,
+    "lng": 38.269791
+   },
+   "osm": {
+    "lat": 34.5526608,
+    "lng": 38.259261
+   },
+   "enwiki": {
+    "lat": 34.55138889,
+    "lng": 38.26805556
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 1,
+  "action": "filled",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 0,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Palmyra, Tadmur"
+}
