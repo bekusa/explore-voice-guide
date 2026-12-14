@@ -126,7 +126,11 @@ export async function runGeo(u: Unit): Promise<GeoResult> {
   let after: LL | null = null;
   let movedKm = 0;
   let level: Level = 0;
-  const okForStored = (p: LL) => (truth ? close(p, truth) : names.some((k) => close(p, sources[k]!)));
+  // Items with several P625 values (groups such as Upper/Lower Düden Falls, pilot 2026-12-14): a pin
+  // at ANY listed point is correct, and a pin at none of them is a REVIEW, never an automatic move.
+  const wdAll: LL[] = ent ? claimValues(ent, "P625").filter((v: any) => Number.isFinite(v?.latitude)).map((v: any) => ({ lat: v.latitude, lng: v.longitude })) : [];
+  const nearAnyWd = (p: LL) => wdAll.some((w) => kmBetween(p, w) <= T + precKm);
+  const okForStored = (p: LL) => nearAnyWd(p) || (truth ? close(p, truth) : names.some((k) => close(p, sources[k]!)));
 
   if (!truth) {
     if (names.length >= 2) { action = "review"; findings.push({ check: "coords", severity: "hard", detail: `sources disagree: ${names.map((k) => `${k} ${sources[k]!.lat.toFixed(4)},${sources[k]!.lng.toFixed(4)}`).join(" · ")}` }); }
@@ -135,6 +139,9 @@ export async function runGeo(u: Unit): Promise<GeoResult> {
   } else if (!before) {
     action = "filled"; after = truth; level = 1;
     findings.push({ check: "coords", severity: "soft", level: 1, detail: `missing coordinates; fill from ${agreeing.join("+")}`, after: `${truth.lat},${truth.lng}`, evidenceUrl: `https://www.wikidata.org/wiki/${u.qid}` });
+  } else if (!okForStored(before) && wdAll.length > 1) {
+    action = "review";
+    findings.push({ check: "coords", severity: "hard", detail: `stored pin matches none of the ${wdAll.length} Wikidata points of a multi-point item — which part the guide covers decides the pin`, before: `${before.lat},${before.lng}` });
   } else if (!okForStored(before)) {
     movedKm = kmBetween(before, truth);
     action = "moved"; after = truth; level = movedKm > 50 ? 3 : 2;

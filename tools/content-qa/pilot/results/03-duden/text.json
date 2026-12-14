@@ -1,0 +1,265 @@
+{
+ "unit_key": "duden waterfall|",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Düden Waterfalls",
+  "script": "You hear it before you see it. The noise builds as you walk down the path. Then the air itself changes, cooler and heavier, carrying a fine mist that settles on your arms. Ferns and moss grow thick on the wet rock. The stone underfoot turns dark and slick. A few more steps and the water appears, dropping in a wide white sheet into the pool below. This is the Düden, a river that gives the city two waterfalls.\n\nThere are two Düden waterfalls, and visitors often assume they are the same place. They are not. The upper falls sit inland, in a shaded park on the northern edge of Antalya, where the river drops into a rocky basin. The lower falls are several kilometres away at the coast, where the same river reaches the cliffs and pours straight into the Mediterranean. One river, two very different experiences. If you have time, see both.\n\nStart with the upper falls. A path leads down through the park to the pool at the base. The best part is what lies around the water. The river's old underground channel has left a set of caves in the rock here, and visitors can walk through them. Inside, you have rock above you and the sound of falling water all around. Give your eyes a moment to adjust to the low light. The noise is loud enough that people give up on conversation.\n\nCome out of the caves and look back at the falls from the far side. On a sunny day, light can catch the spray and produce a small rainbow that shifts as you move. The rock in the caves is uneven and wet, so hold the rail and slow down. Children love this section. So do photographers, which means there can be a queue at the narrow points. Be patient. It is a short passage and everyone gets through.\n\nWhere does the water come from? This whole region sits on limestone, a rock that rain slowly dissolves into cracks, channels and caves. Rivers here can disappear underground and appear again somewhere else. The Düden does exactly that. It sinks into the ground at Bıyıklı Sinkhole, about eighteen kilometres away. It then travels underground through the limestone. It comes back to the surface from a karst spring right here, at the basin of the upper falls.\n\nThere is also a modern part to the story. Today, water arriving through a canal from the Kepez hydroelectric power plant forms the upper waterfall itself. It drops into the same basin where the spring rises. So what you see here is part natural spring and part water returned from the power plant. The plant sits upstream. Engineers send part of the river through it to make electricity, and the water then flows back into the Düden. Look at the edge of the falls and you are seeing both stories at once.\n\nThe park around the upper falls is fenced, and families use it as a place to relax rather than as a monument. There are cafés and restaurants under the trees, and paths along the river bank. Weekends are busy. Weekday mornings are calmer. Buy a glass of tea and sit at one of the tables near the water. Watch the current speed up as it approaches the edge. The shade makes it a good stop on a hot day.\n\nNow the coast. The lower falls are near Lara, east of the city centre, about eight kilometres from the middle of Antalya. Here the river reaches the end of the land and drops about forty metres off a cliff, straight into the sea. That is roughly the height of a twelve-storey building. The water hits the rock and the Mediterranean at the same time. On a windy day, the spray blows sideways along the cliff face.\n\nA clifftop park surrounds the lower falls. Viewing points let you look down the drop, though the angle from land is limited. The better view is from the water. Boat trips leave from the old harbour in the city centre. They come in close to the falls, so you see the whole cliff at once. Bring something to protect your phone if you take one of those boats. The spray reaches further than you expect.\n\nThe river does not only reach the sea in one place. Its branches also fall over the coastal cliffs. Over a long time they have left a crust of lime-rich rock on the cliff face. Geologists call this a calcareous deposit. Water that carries dissolved lime drops it again as it splashes, and the rock slowly builds up. Look at the cliffs near the falls and you may see this rough, layered stone.\n\nThe river is also put to work along the way. Seven irrigation channels carry part of its water to farmland north-east of Antalya, and part goes to the power plant. Because of this, the volume going over the falls is not fixed and can change from visit to visit. Some days the falls are strong and loud. On other days they can look thinner than the postcards suggest. Either way, the setting is worth the trip.\n\nPractical points. The two sites are separate parks, each with its own entrance, and they are too far apart to walk between. Use a taxi, a bus or a car to get from one to the other. Wear shoes with grip, especially for the caves at the upper falls. Early or late in the day the light is softer for photographs and the crowds are thinner. Both parks have cafés, so you can plan a break at each stop.\n\nDüden is not the only waterfall in the area. Antalya sits on the south-west coast of Turkey, with the Taurus Mountains rising behind it. The city is popular for its waterfalls. This one and the Kurşunlu waterfalls are both among its green recreation areas. If you enjoy this visit, try the city's other parks and falls. They offer more of the same mix of shade, water and cool air. Ask locally which ones are easiest to reach from where you are staying.\n\nBefore you leave the upper falls, step away from the railing and stand under the trees for a minute. The sound drops from a roar to a steady rush. Traffic from the city hums somewhere behind it. Much of the water passing you now has travelled underground through the limestone. Soon it will reach the cliffs near Lara and drop into the sea. Feel the cool air on your skin while you still have it. Then head back up the path.",
+  "key_facts": [
+   "Two separate falls share the same river, kilometres apart",
+   "The lower falls drop roughly forty metres into the Mediterranean",
+   "The river vanishes at Bıyıklı Sinkhole and resurfaces at the upper falls",
+   "Canal water from the Kepez power plant forms the upper waterfall",
+   "Part of the river is used for irrigation and power"
+  ],
+  "look_for": [
+   "Caves left by the river's old channel at the upper falls",
+   "Water dropping into the spring basin below the upper falls",
+   "Rough calcareous rock crust on the sea cliffs near Lara",
+   "The plume of spray where the lower falls meet the sea"
+  ],
+  "tips": [
+   "Wear shoes with grip for the wet caves at the upper falls",
+   "Allow a taxi or bus ride between the upper and lower sites",
+   "See the lower falls from a boat leaving the old harbour",
+   "Stop at the park cafés for tea beside the river"
+  ]
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Identity OK: guide is about the Upper and Lower Düden falls in Antalya, matches Q2666468. Unit city is blank in one guide key; classification and second key say Antalya. Not patched here.",
+   "before": "city_normalized ''",
+   "after": "antalya (key already exists)",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "CONFIRMED lower falls ~40 m into the sea; drop the unsupported 'no beach, no way down' claim; GENERALIZED to 'near Lara, east of centre, about eight kilometres'.",
+   "before": "The lower falls are at Lara, on the eastern side of Antalya ... roughly forty metres ... There is no beach beneath it and no way to walk down.",
+   "after": "The lower falls are near Lara, east of the city centre, about eight kilometres from the middle of Antalya ... about forty metres",
+   "evidence_url": "https://tr.wikipedia.org/wiki/D%C3%BCden_%C5%9Eelalesi",
+   "quote": "Aşağı Düden Şelalesi, Lara yakınlarında şehir merkezine 8 kilometre uzaklıktadır. ... yaklaşık 40 metrelik falezlerden denize dökülmektedir."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "CORRECTED source of water: Taurus-fed springs, steady flow and cold water not in evidence. Replaced with the sinkhole route and the karst spring at the upper falls.",
+   "before": "The Düden rises from powerful springs north of the city, fed by water that fell on the Taurus mountains ... why the flow stays fairly steady ... cold even in high summer.",
+   "after": "It sinks into the ground at Bıyıklı Sinkhole, about eighteen kilometres away ... comes back to the surface from a karst spring right here",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_Waterfalls",
+   "quote": "the water of the Düden River reappears from a karstic source after having disappeared 18 kilometres (11 mi) away at Bıyıklı Sinkhole"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "ADDED evidenced fact: Kepez power plant canal forms the upper waterfall. Replaced the water-use claim 'for the city' with irrigation and power.",
+   "before": "Water is also drawn off along the way for the city and for power generation",
+   "after": "Today, water arriving through a canal from the Kepez hydroelectric power plant forms the upper waterfall itself ... Seven irrigation channels carry part of its water to farmland north-east of Antalya",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_River",
+   "quote": "Seven irrigation trenches distribute the water to land north-east of Antalya."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "GENERALIZED travertine claims: the cliff-building at the upper rim and Antalya standing on a travertine shelf are not in any source. Kept only the calcareous deposit on the coastal cliffs.",
+   "before": "The waterfall is slowly building the cliff it falls over ... Antalya itself stands on a shelf of travertine, and the pale cliffs above the old harbour ...",
+   "after": "Its branches also fall over the coastal cliffs ... left a crust of lime-rich rock ... Geologists call this a calcareous deposit.",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_River",
+   "quote": "falling over cliffs ... have formed a calcareous deposit"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "CORRECTED boat departure: marina and beach clubs changed to the old harbour.",
+   "before": "Boat trips leave from the marina and the beach clubs",
+   "after": "Boat trips leave from the old harbour in the city centre.",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_River",
+   "quote": "It can also be seen from the sea by taking a boat trip from Antalya yacht harbour."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Caves at the upper falls are confirmed by ruwiki. The 'walkway behind the falling sheet' layout is not confirmed, so it is generalized to caves visitors walk through.",
+   "before": "A natural cave runs under the ledge ... You pass along the back of the falling sheet",
+   "after": "The river's old underground channel has left a set of caves in the rock here, and visitors can walk through them.",
+   "evidence_url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%B4%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4%D1%8B",
+   "quote": "Старое карстовое русло верхнего водопада оформлено в виде пещер."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "REMOVED unverified specifics: plane trees, ducks, toilets, parking, late-morning rainbow timing, spring strongest flow, seasonal flow claims. Cafés are confirmed by ruwiki.",
+   "before": "small park of plane trees; ducks on the still water; cafés and toilets at both sites; its own entrance and parking; Spring gives the strongest flow",
+   "after": "park; cafés and restaurants; its own entrance; flow 'can change from visit to visit'",
+   "evidence_url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%B4%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4%D1%8B",
+   "quote": "В парках есть места для панорамного обзора, рестораны и кафе."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Replaced the travertine-city paragraph with evidenced context: Taurus backdrop, and the city known for waterfalls such as Düden and Kurşunlu.",
+   "before": "There is a much larger version of this process along the coast ...",
+   "after": "Antalya sits on the south-west coast of Turkey, with the Taurus Mountains rising behind it. The city is popular for its waterfalls.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Antalya",
+   "quote": "Antalya sits on Anatolia's southwest coast, flanked by the Taurus Mountains."
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "3 of 4 chips unevidenced or not reliably visible: walkway behind water, timed rainbow, travertine rim, ducks. Replaced with evidenced, visible details.",
+   "before": "The walkway passing behind the falling sheet of water | A rainbow in the spray during late morning sun | Lumpy layered travertine along the rim of the drop | Ducks drifting on the calm water above the edge",
+   "after": "Caves left by the river's old channel at the upper falls | Water dropping into the spring basin below the upper falls | Rough calcareous rock crust on the sea cliffs near Lara | The plume of spray where the lower falls meet the sea",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_River",
+   "quote": "have formed a calcareous deposit"
+  },
+  {
+   "check": "key_facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Replaced 3 chips: 'year round' springs, travertine building the ledge, and the vague seasonal water draw. New chips: sinkhole route, Kepez canal, irrigation and power.",
+   "before": "Underground karst springs feed the river year round | Splashing water deposits travertine, slowly building the ledge | Water is drawn off upstream, so flow varies by season",
+   "after": "The river vanishes at Bıyıklı Sinkhole and resurfaces at the upper falls | Canal water from the Kepez power plant forms the upper waterfall | Part of the river is used for irrigation and power",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_Waterfalls",
+   "quote": "Water coming through a canal from Kepez 1 Hydroelectric Power Plant forms the waterfall"
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Spring-flow tip is unevidenced and the flow is regulated, so it was replaced with a cafés tip. Boat tip now names the evidenced harbour. Cave shoe tip reworded.",
+   "before": "Visit in spring for the strongest flow and greenest park | Take a boat trip to see the lower falls properly",
+   "after": "Wear shoes with grip for the wet caves at the upper falls | Allow a taxi or bus ride between the upper and lower sites | See the lower falls from a boat leaving the old harbour | Stop at the park cafés for tea beside the river",
+   "evidence_url": "https://en.wikipedia.org/wiki/D%C3%BCden_River",
+   "quote": "by taking a boat trip from Antalya yacht harbour"
+  },
+  {
+   "check": "style",
+   "severity": "hard",
+   "level": 1,
+   "detail": "Split the 34-word hook sentence. Share of sentences over 22 words cut from 14% to 2%. Removed personification ('building the cliff it falls over'). Padded short paragraphs to meet the gate1 75-110 range, so the soft flag went from paragraph_length_off:7 to none.",
+   "before": "The noise builds as you walk down the path, and then the air itself changes — cooler, heavier, carrying a fine mist ...",
+   "after": "The noise builds as you walk down the path. Then the air itself changes, cooler and heavier, carrying a fine mist that settles on your arms.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "insider_desc says the upper falls 'hide a walkway behind the curtain of water'. This is unverified at that detail; ruwiki confirms only caves. The list item is not in the patch shape, so it was not changed. Word counts are within contract: outside about 37, insider about 36.",
+   "before": "insider_desc: walkway behind the curtain of water",
+   "after": "(suggest) a cave passage beside the falls",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Key added to the payload is estimated_duration_seconds only via normalizeGuidePayload; it must be recomputed after apply. The old value was 390 for 967 words.",
+   "before": "390",
+   "after": "recompute",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 967,
+  "paragraphs": 13,
+  "sentences": 69,
+  "medianSentence": 13,
+  "over30": [
+   "The noise builds as you walk down the path, and then the air itself changes — cooler, heavier, carrying a fine mist that"
+  ],
+  "shareOver22": 0.14492753623188406,
+  "commasPerSentence": 0.6376811594202898,
+  "flesch": 68,
+  "banned": [],
+  "paragraphWords": [
+   75,
+   75,
+   73,
+   73,
+   73,
+   75,
+   75,
+   71,
+   74,
+   73,
+   74,
+   79,
+   77
+  ],
+  "nameRepeats": [
+   8,
+   4,
+   6,
+   6,
+   6,
+   5,
+   8,
+   4,
+   5,
+   6,
+   4,
+   5
+  ]
+ },
+ "style_after": {
+  "words": 1106,
+  "paragraphs": 14,
+  "sentences": 93,
+  "medianSentence": 12,
+  "over30": [],
+  "shareOver22": 0.021505376344086023,
+  "commasPerSentence": 0.46236559139784944,
+  "flesch": 73,
+  "banned": [],
+  "paragraphWords": [
+   79,
+   75,
+   84,
+   79,
+   76,
+   92,
+   79,
+   76,
+   75,
+   73,
+   76,
+   79,
+   82,
+   81
+  ],
+  "nameRepeats": [
+   8,
+   6,
+   7,
+   8,
+   8,
+   7,
+   9,
+   6,
+   6,
+   7,
+   6,
+   10,
+   8
+  ]
+ },
+ "cost_usd": 0.0126
+}

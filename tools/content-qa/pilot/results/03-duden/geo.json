@@ -1,0 +1,53 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "no place-details row"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 36.8567,
+   "lng": 30.7847
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 36.9638,
+    "lng": 30.7269
+   },
+   "osm": {
+    "lat": 36.9638177,
+    "lng": 30.7269123
+   },
+   "enwiki": {
+    "lat": 36.8486,
+    "lng": 30.7806
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 10000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 1.11,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 0,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Düden Waterfalls, Antalya"
+}

@@ -6,7 +6,7 @@
  *   npx tsx tools/content-qa/cli.ts photos <unit_key> [--write] [--overrides f.json] → photos.json
  *   npx tsx tools/content-qa/cli.ts evidence <unit_key>             → evidence.json (factory evidence.ts)
  *   npx tsx tools/content-qa/cli.ts factcheck <unit_key>            → factcheck.json (factory gate3)
- *   npx tsx tools/content-qa/cli.ts style <unit_key>                → style.json (metrics only)
+ *   npx tsx tools/content-qa/cli.ts style <unit_key> [--payload f]  → style.json / style.patch.json (metrics only)
  *   npx tsx tools/content-qa/cli.ts gate1 <payload.json> [name]     → gate1 result
  *   npx tsx tools/content-qa/cli.ts coords|hours|geo <unit_key>      → geo.json (checks/geo.ts, sections G+F, detection only)
  *
@@ -79,8 +79,15 @@ switch (cmd) {
     break;
   }
   case "evidence": { const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); out("evidence.json", await getEvidence(u.qid, u.wiki.enTitle ?? u.name)); break; }
-  case "factcheck": { const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await getEvidence(u.qid, u.wiki.enTitle ?? u.name); if (!ev) throw new Error("no evidence"); out("factcheck.json", await factCheck(u.name, u.city, u.enPayload, ev)); break; }
-  case "style": { const u = await unitFromArgs(); out("style.json", styleMetrics(u.enPayload.script)); break; }
+  case "factcheck": {
+    // The factory's gate3 shows the model only CONFIG.evidenceChars (25k) of the pack; long articles
+    // (Hagia Sophia ~300k, Louvre) then yield false NOT_IN_EVIDENCE. QA raises it in-process only.
+    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await getEvidence(u.qid, u.wiki.enTitle ?? u.name); if (!ev) throw new Error("no evidence"); out("factcheck.json", await factCheck(u.name, u.city, u.enPayload, ev)); break; }
+  case "style": { // style <unit_key> [--payload patch.json]  → metrics of the stored script, or of a draft patch
+    const pf = opt("--payload");
+    if (pf) { const p = JSON.parse(readFileSync(pf, "utf8")); out("style.patch.json", styleMetrics(p.script ?? p.patch?.script ?? "")); break; }
+    const u = await unitFromArgs(); out("style.json", styleMetrics(u.enPayload.script)); break;
+  }
   case "gate1": { const payload = JSON.parse(readFileSync(key, "utf8")); console.log(JSON.stringify(gate1Guide(payload, rest[0] ?? payload.title ?? ""), null, 1)); break; }
   case "coords": case "hours": case "geo": { const u = await unitFromArgs(); const { runGeo } = await import("./checks/geo"); const r = await runGeo(u); out("geo.json", { action: r.coords.action, level: r.coords.level, ...r }); break; }
   default: console.log("commands: unit | aliases | photos [--write] [--overrides f] | evidence | factcheck | style | gate1 <payload.json> [name] | coords | hours");
