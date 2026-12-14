@@ -1,0 +1,46 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "info",
+   "detail": "only 1 source available; stored pin kept"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 39.1319,
+   "lng": 27.1844
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 39.13216,
+    "lng": 27.18421
+   },
+   "osm": null,
+   "enwiki": null
+  },
+  "sourcesAgreeing": [],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": false,
+  "osmVia": "none",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 2,
+  "wrong": [],
+  "ok": [
+   "pergamon acropolis|"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Pergamon Acropolis, Bergama"
+}
