@@ -115,10 +115,14 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
     // places whose names share this place's distinctive words.
     const distinct = properWords(unit.name).filter((w) => w.length >= 5).slice(0, 2);
     const namesakes: string[] = [];
+    const namesakeNames = new Set<string>();
     for (const w of distinct) {
       const rows = await db.select<{ name: string; city: string }>("qa_units", `select=name,city&name=ilike.*${encodeURIComponent(w)}*&unit_key=neq.${encodeURIComponent(unit.unitKey)}&limit=12`).catch(() => []);
-      for (const r of rows) namesakes.push(r.city ? `${r.name} (${r.city})` : r.name);
+      for (const r of rows) { namesakes.push(r.city ? `${r.name} (${r.city})` : r.name); namesakeNames.add(normalizeName(stripThe(r.name))); }
     }
+    // Deterministic: an alias that IS another unit's name (e.g. "Valley of the Kings" for both Luxor and
+    // Qonggyai County) is ambiguous whatever the judge says.
+    for (const a of toJudge) if (namesakeNames.has(normalizeName(stripThe(a.alias)))) { a.ambiguous = true; a.reason = (a.reason ? a.reason + "; " : "") + "same name as another place in the app"; }
     // Parent / location items (P361 part of, P131 located in, P276 location) with their labels in
     // several languages (pilot: "Hradschin", "Hradcany" — the Hradčany district — passed for Prague Castle).
     const parents: string[] = [];
@@ -189,7 +193,12 @@ export async function writeAliases(unit: Unit, aliases: AliasRecord[]): Promise<
       if (normalizeName(e.name) !== normalizeName(unit.name)) findings.push({ check: "aliases", severity: "soft", detail: `classification collision: "${a.alias}" → ${e.name} (${e.city ?? ""}), not ${unit.name}`, applied: false });
       continue;
     }
-    if (a.ambiguous) continue; // ambiguous names are never routed bare
+    // Ambiguous names are never routed bare; they get the city-qualified search form "<alias> <city>"
+    // (PROMPT ALIASES §1/§3), insert-only like every classification row.
+    if (a.ambiguous) {
+      if (unit.city) clsRows.push({ query_normalized: normalizeName(`${a.alias} ${unit.city}`), kind: "attraction", name: unit.name, city: unit.city, country: unit.country, slug: slugify(unit.name), updated_at: now });
+      continue;
+    }
     clsRows.push({ query_normalized: a.aliasNormalized, kind: "attraction", name: unit.name, city: unit.city || null, country: unit.country, slug: slugify(unit.name), updated_at: now });
   }
   await db.insertIgnore("cached_classifications", clsRows, "query_normalized");
