@@ -82,12 +82,17 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
     if (GENERIC.has(a.aliasNormalized) || properWords(a.alias).length === 0) { a.ambiguous = true; a.reason = "generic type words only"; }
   }
   // Homonyms: does another real place carry this label/alias? One SPARQL for all English-script candidates.
-  const latin = cands.filter((a) => !a.reason && /^[a-z0-9 ,.'-]+$/i.test(a.alias));
+  // Latin script incl. diacritics ("Düden Şelalesi" was skipped by the old ASCII-only filter), each
+  // label in its own language tag (+@en), in chunks so the SPARQL stays small.
+  const latin = cands.filter((a) => !a.reason && /^[\p{Script=Latin}0-9 ,.'’-]+$/u.test(a.alias));
   if (latin.length && unit.qid) {
-    const values = latin.map((a) => `"${a.alias.replace(/"/g, '\\"')}"@en`).join(" ");
-    const rows = await sparql<{ name: string; item: string }>(
-      `SELECT ?name ?item WHERE { VALUES ?name { ${values} } ?item rdfs:label|skos:altLabel ?name . ?item wdt:P625 ?c . FILTER(?item != wd:${unit.qid}) } LIMIT 500`,
-    );
+    const rows: Array<{ name: string; item: string }> = [];
+    for (let i = 0; i < latin.length; i += 60) {
+      const values = latin.slice(i, i + 60).flatMap((a) => { const esc = a.alias.replace(/"/g, '\\"'); const langs = new Set(["en", (a.language ?? "en").replace(/[^a-z-]/g, "") || "en"]); return [...langs].map((l) => `"${esc}"@${l}`); }).join(" ");
+      rows.push(...(await sparql<{ name: string; item: string }>(
+        `SELECT ?name ?item WHERE { VALUES ?name { ${values} } ?item rdfs:label|skos:altLabel ?name . ?item wdt:P625 ?c . FILTER(?item != wd:${unit.qid}) } LIMIT 500`,
+      )));
+    }
     const taken = new Set(rows.map((r) => normalizeName(r.name)));
     for (const a of latin) if (taken.has(a.aliasNormalized)) { a.ambiguous = true; a.reason = (a.reason ? a.reason + "; " : "") + "also names another place"; }
   }

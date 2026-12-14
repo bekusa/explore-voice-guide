@@ -1,0 +1,291 @@
+{
+ "unit_key": "duden waterfall|",
+ "qid": "Q2666468",
+ "unit": "Düden Waterfalls, Antalya",
+ "mode": "CF_DRY_RUN=1 (no DB writes)",
+ "cost_usd": 0.016905,
+ "counts": {
+  "accepted": 28,
+  "bare": 27,
+  "city_only": 1,
+  "rejected": 1
+ },
+ "collisions": [],
+ "duplicate_guides": [],
+ "rows": [
+  {
+   "alias": "Katarraktes",
+   "aliasNormalized": "katarraktes",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": true,
+   "reason": "Overruled: Greek generic noun for cataracts/waterfalls, not a name of this place; the judge marked it ambiguous but a generic type word must not be routed even city-qualified.",
+   "judge_overruled": true
+  },
+  {
+   "alias": "Düden Şelalesi",
+   "aliasNormalized": "duden selalesi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Дюденские водопады",
+   "aliasNormalized": "дюденские водопады",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Дюденский водопад",
+   "aliasNormalized": "дюденскии водопад",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Cascadas Düden",
+   "aliasNormalized": "cascadas duden",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "cascate del Düden",
+   "aliasNormalized": "cascate del duden",
+   "language": "it",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Cataratas de Düden",
+   "aliasNormalized": "cataratas de duden",
+   "language": "pt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "شلالات دودين",
+   "aliasNormalized": "شلالات دودين",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Водоспад Дюден",
+   "aliasNormalized": "водоспад дюден",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "מפלי דודן",
+   "aliasNormalized": "מפלי דודן",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "آبشار دودن",
+   "aliasNormalized": "آبشار دودن",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Düdən şəlaləsi",
+   "aliasNormalized": "dudən səlaləsi",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Düdenfossane",
+   "aliasNormalized": "dudenfossane",
+   "language": "nn",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Slap Düden",
+   "aliasNormalized": "slap duden",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Дюденски водопади",
+   "aliasNormalized": "дюденски водопади",
+   "language": "bg",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Dyuden sharsharasi",
+   "aliasNormalized": "dyuden sharsharasi",
+   "language": "uz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Dyuden sarqıraması",
+   "aliasNormalized": "dyuden sarqiramasi",
+   "language": "kaa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Дуден водопади",
+   "aliasNormalized": "дуден водопади",
+   "language": "sr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Cascades de Düden",
+   "aliasNormalized": "cascades de duden",
+   "language": "ca",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Vodopády Düden",
+   "aliasNormalized": "vodopady duden",
+   "language": "cs",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Düden-vízesés",
+   "aliasNormalized": "duden-vizeses",
+   "language": "hu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Air terjun Düden",
+   "aliasNormalized": "air terjun duden",
+   "language": "id",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Düden Waterfall Karstic System (Antalya)",
+   "aliasNormalized": "duden waterfall karstic system (antalya)",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Düden Waterfall",
+   "aliasNormalized": "duden waterfall",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Duden Falls",
+   "aliasNormalized": "duden falls",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Wikipedia redirect using anglicized spelling without diacritic. While it refers to this specific place in this context, 'Falls' is a generic term used globally for wat"
+  },
+  {
+   "alias": "Dueden Waterfall",
+   "aliasNormalized": "dueden waterfall",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Dueden Waterfall Karstic System (Antalya)",
+   "aliasNormalized": "dueden waterfall karstic system (antalya)",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Dueden Waterfalls",
+   "aliasNormalized": "dueden waterfalls",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Водопад Дюден",
+   "aliasNormalized": "водопад дюден",
+   "language": "ru",
+   "source": "user_log",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  }
+ ],
+ "rejected_by_code": [],
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 29 accepted (0 rejected); 25 classification rows, 14 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "notes": [
+  "ru Wikipedia REST check of user_log name Водопад Дюден returned wikibase_item Q2666468 (tie passed)."
+ ]
+}
