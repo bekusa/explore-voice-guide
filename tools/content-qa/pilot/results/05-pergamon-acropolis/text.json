@@ -1,0 +1,202 @@
+{
+ "unit_key": "pergamon acropolis|bergama",
+ "also_keys": [
+  "pergamon acropolis|"
+ ],
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Pergamon Acropolis",
+  "script": "You are standing on the acropolis of Pergamon, the fortified upper city of an ancient Greek kingdom. The hill rises about 335 metres above sea level, high over the plain and the modern town of Bergama. On the summit behind you, white marble columns catch the light. In every direction the land falls away to fields, reservoir water and distant hills. The steep sides of this hill made it easy to defend, and its height still shapes every visit.\n\nPergamon's rise began with a fortress and a treasury. After Alexander the Great died, his generals fought over his empire. One of them, Lysimachus, kept a large treasury in this hilltop fortress and made an officer named Philetaerus its commander. Philetaerus later deserted Lysimachus. In 281 BC, when Lysimachus's kingdom collapsed, he became an independent ruler and founded the Attalid dynasty. During the third and second centuries BC, his successors turned a garrison town into one of the major cultural centres of the Greek world. Sculptors, scholars and engineers all worked on this hill.\n\nLearning was the dynasty's favourite weapon. The Attalids built a library that ancient writers ranked second only to Alexandria's. Plutarch, writing centuries later, said it held about 200,000 scrolls, a figure to take as an ancient report rather than an inventory. The rivalry with Egypt produced a famous story. Legend has it that when Egypt stopped selling papyrus, Pergamon invented writing on specially treated animal skin. In fact, parchment was used in Anatolia long before Pergamon rose to power. But the city became a busy centre of parchment making, and the material took its name. Pergamenum in Latin became parchment in English, and the word is yours today.\n\nThe library is usually placed beside the sanctuary of Athena, in an annex of its northern colonnade, although its exact location is not certain. Its main reading room was lined with shelves. A gap of about fifty centimetres was left between the shelves and the outer wall, so that air could move and the scrolls stayed dry. The books had a dramatic ending too. According to a legend that Plutarch passed on, Mark Antony gave the entire collection to Cleopatra, perhaps to restock Alexandria's library. True or not, the story shows what these scrolls were worth. Whole kingdoms flattered each other with books.\n\nNow find the theatre, and approach it slowly. It is cut into the hillside below the terraces and dates from the Hellenistic period. Its 78 rows of seats held around ten thousand people, and they rise about 36 metres from bottom to top. That makes it the steepest of all ancient theatres. Narrow stairways, less than a metre wide, divide the seats into sections. Descend carefully if you try them, and hold the rail where there is one. From the stage area far below, the top rows look almost vertical.\n\nOne terrace held the Great Altar of Pergamon. It was built in the second century BC, during the reign of Eumenes the Second. A marble frieze of gods battling giants ran around it, carved with a force and movement that still startle visitors. You will not see the frieze here. The German engineer Carl Humann began excavating the altar in 1878, and the sculptures went to Berlin. There they went on display in the Pergamon Museum. On the hill itself, most of the altar's foundation remains in place. Stand on the platform and picture the rest.\n\nThe white columns on the summit belong to the Temple of Trajan, added when Rome ruled here. Both Zeus and the emperor Trajan were worshipped inside it. The temple stands on a high podium on top of a vast artificial terrace. Vaulted chambers and a retaining wall about seventy metres long hold that terrace up. It is a piece of engineering as impressive as the marble above it. Several of the temple's columns stand upright again today. From its platform you get one of the best views on the acropolis, with the theatre falling away at your feet.\n\nRome acquired all of this without a battle. In 133 BC the last king, Attalus the Third, died without an heir and left his kingdom to Rome in his will. Historians still debate why he did it. Most of the kingdom became the Roman province of Asia. Pergamon stayed rich for centuries. By the middle of the second century AD it was one of the largest cities in the province, with around 200,000 inhabitants. Few kingdoms have ever changed hands through a will. This one did.\n\nPergamon's most famous son came later. Galen was born here in 129 AD and became one of the most famous physicians of antiquity. He received his early training at the Asclepieion, the healing sanctuary on the plain below. There, patients bathed in a sacred spring and hoped the god Asclepius would show them a cure in their dreams. In 157, Galen came home as doctor to the gladiators of the High Priest of Asia. He later served Emperor Marcus Aurelius in Rome. His ideas shaped Western medicine for more than 1,300 years. The Asclepieion's colonnaded remains can be visited separately after you descend.\n\nThe hilltop had a water problem, and its builders solved it in a clever way. In the Hellenistic period, a ceramic pipeline brought water from a source more than forty kilometres away in the Madradağ mountains. Its final stretch was a single sealed lead pipe under high pressure. The water ran down across a valley and then rose up to the citadel on its own. No pumps were needed, only gravity and pressure. As you walk, remember that much of the water up here arrived through that hidden line.\n\nIn 2014, UNESCO added Pergamon and its layered landscape to the World Heritage list. The layers are easy to read from up here. About one kilometre south of the acropolis stands the Red Basilica, a vast brick temple built for Egyptian gods in Roman times. It was later converted into a church. Ottoman minarets rise among the modern roofs of Bergama. A cable car runs up the slope you may have climbed. From this one spot you can see more than two thousand years of city.\n\nFind a quiet block of marble and sit for a moment before you leave. The wind crossed this ridge when the library was full and when the last king signed his unusual will. Below, tractors move on the plain, and the town of Bergama goes on with its day. The kingdom of the Attalids lasted less than a century and a half. The hill, the light and the wide view over the plain are still here.",
+  "key_facts": [
+   "Attalus the Third bequeathed the kingdom to Rome in 133 BC",
+   "Plutarch claimed the library once held 200,000 scrolls",
+   "The physician Galen was born in Pergamon in 129 AD",
+   "Carl Humann began excavating the Great Altar in 1878",
+   "The word parchment derives from the city's name"
+  ],
+  "look_for": [
+   "The foundation platform of the Great Altar on its terrace",
+   "Standing marble columns of the Temple of Trajan on the summit",
+   "Theatre rows dropping steeply toward the plain",
+   "Vaulted chambers supporting the Temple of Trajan's terrace"
+  ],
+  "tips": [
+   "Take the cable car up to skip the steep road",
+   "Step carefully on the theatre's steep narrow stairs",
+   "Visit the Asclepieion healing sanctuary on the plain afterwards",
+   "Carry water because the upper city has little shade"
+  ]
+ },
+ "desc_patch": null,
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Guide is about the Acropolis of Pergamon above Bergama, exists today, no wrong-town or correction paragraph. Q69567912 has no Wikipedia article; parent Q18986 enwiki 'Pergamon' used as tier 1 evidence via a scratch copy with qid Q18986.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "It is located 26 kilometres (16 mi) from the modern coastline of the Aegean Sea ... northwest of the modern city of Bergama, Turkey."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Parchment invention story stated as ancient report only; enwiki says it is not true. Reframed as legend and added the correction.",
+   "before": "When papyrus exports were cut off, ancient authors say, Pergamon perfected writing on specially treated animal skin.",
+   "after": "Legend has it that when Egypt stopped selling papyrus, Pergamon invented writing on specially treated animal skin. In fact, parchment was used in Anatolia long before Pergamon rose to power.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "the story that it was invented by the Pergamenes, to circumvent the Ptolemies' monopoly on papyrus production, is not true."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'He quietly made the money his own' not supported: Philetaerus deserted Lysimachus offering the fortress and treasury to Seleucus; became independent in 281 BC.",
+   "before": "He quietly made the money his own, founded a dynasty, and his successors, the Attalids, turned a garrison into one of the most brilliant capitals...",
+   "after": "Philetaerus later deserted Lysimachus. In 281 BC, when Lysimachus's kingdom collapsed, he became an independent ruler and founded the Attalid dynasty.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "In 281 BC the kingdom of Thrace collapsed and Philetaerus became an independent ruler, founding the Attalid dynasty."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Library location stated as fact and 'rows of holes and niches that may have anchored shelving' unevidenced; location hedged, niches replaced by evidenced shelf/air-gap detail.",
+   "before": "The library stood beside the sanctuary of Athena, and you can walk through its foundations. Look for the rows of holes and niches in the surviving wall, which may have anchored wooden shelving.",
+   "after": "The library is usually placed beside the sanctuary of Athena ... although its exact location is not certain. Its main reading room was lined with shelves. A gap of about fifty centimetres was left between the shelves and the outer wall...",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Pergamum",
+   "quote": "An empty space of approximately 50 cm (20 in) was left between the outer walls and the shelves to allow for air circulation"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Galen: 'the most influential physician of antiquity' and 'European and Middle Eastern medicine for well over a thousand years' narrowed to evidenced wording; gladiator post dated and attributed.",
+   "before": "became the most influential physician of antiquity, doctor to gladiators in his hometown and later to emperors in Rome. His writings dominated European and Middle Eastern medicine for well over a thousand years.",
+   "after": "became one of the most famous physicians of antiquity ... In 157, Galen came home as doctor to the gladiators of the High Priest of Asia. He later served Emperor Marcus Aurelius in Rome. His ideas shaped Western medicine for more than 1,300 years.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Galen",
+   "quote": "Galen's views dominated and influenced Western medical science for more than 1,300 years."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Temple of Trajan: 'dedicated to emperors worshipped as gods' made specific; 're-erected in the twentieth century' unevidenced, generalized to columns standing today; vaulted terrace and 70 m retaining wall evidenced.",
+   "before": "dedicated to emperors worshipped as gods ... Archaeologists re-erected part of the colonnade in the twentieth century.",
+   "after": "Both Zeus and the emperor Trajan were worshipped inside it ... Vaulted chambers and a retaining wall about seventy metres long hold that terrace up ... Several of the temple's columns stand upright again today.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "both Zeus and Trajan were worshiped in the Temple ... The temple sits on a 2.9-metre-high (9.5 ft) podium on top of a vaulted terrace."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Aqueduct: 'second-century BC mathematics' and 'mountains to the north' unevidenced; replaced by Hellenistic period, 40+ km Madradağ source, pressurised lead pipe.",
+   "before": "Hellenistic builders ran a pipeline from mountains many kilometres to the north ... managed with second-century BC mathematics.",
+   "after": "In the Hellenistic period, a ceramic pipeline brought water from a source more than forty kilometres away in the Madradağ mountains. Its final stretch was a single sealed lead pipe under high pressure.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "brought water to the citadel from a source over 40 kilometres away in the Madradağ mountains at 1174 m above sea level in the Hellenistic period."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Altar: unevidenced pine tree and 'stepped' foundation removed; dated to Eumenes II; 'museum named after them' replaced by Pergamon Museum display. Also removed unevidenced 'bequest astonished contemporaries'; added evidenced 2nd-century AD population.",
+   "before": "the altar's wide stepped foundation remains, with a pine growing beside it",
+   "after": "most of the altar's foundation remains in place",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+   "quote": "Today, most of the altar foundation as well as several wall remnants are at the original location."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Red Hall named Red Basilica and described as a brick temple for Egyptian gods about 1 km south, later a church (confirmed).",
+   "before": "Below the acropolis stands the Red Hall, a vast brick temple complex from Roman times, later converted to a church.",
+   "after": "About one kilometre south of the acropolis stands the Red Basilica, a vast brick temple built for Egyptian gods in Roman times. It was later converted into a church.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Red_Basilica",
+   "quote": "The temple was converted by the Romans into a Christian church dedicated to St John but was subsequently destroyed"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Chip 'Niches in the library walls that may have held shelves' unevidenced and doubtful as visible; replaced with the Trajaneum vaults.",
+   "before": "Niches in the library walls that may have held shelves",
+   "after": "Vaulted chambers supporting the Temple of Trajan's terrace",
+   "evidence_url": "https://de.wikipedia.org/wiki/Trajaneum",
+   "quote": "Mit Gewölbekonstruktionen, die zum südlich gelegenen Tal hin gegen eine 70 Meter lange Stützmauer stoßen"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Re-erected' and 'stepped' not evidenced; chips reworded to what is visible.",
+   "before": "The stepped foundation platform of the Great Altar | Re-erected marble columns of the Trajan temple",
+   "after": "The foundation platform of the Great Altar on its terrace | Standing marble columns of the Temple of Trajan on the summit",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+   "quote": "Today, most of the altar foundation as well as several wall remnants are at the original location."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Asclepieion is on the plain, not in the lower town; spelling aligned with enwiki. Other tips place-specific, no prices/hours; cable car evidenced (Bergama Acropolis Gondola), theatre stairs 0.75 m.",
+   "before": "Visit the Asclepion in the lower town afterwards",
+   "after": "Visit the Asclepieion healing sanctuary on the plain afterwards",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "The site is today easily accessible by the Bergama Acropolis Gondola from the base station in northeastern Bergama."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Hook and closing were atmospheric/personified ('Height is the whole idea', 'the wind ... the permanent collection'); rewritten plainly, paragraph 1 now says what the place is. 3 sentences over 30 words split. Theatre paragraph given evidenced facts (78 rows, 36 m, stairways).",
+   "before": "Height is the whole idea here. ... The height, the light, and the wind were the permanent collection all along.",
+   "after": "You are standing on the acropolis of Pergamon, the fortified upper city of an ancient Greek kingdom. ... The hill, the light and the wide view over the plain are still here.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Pergamon",
+   "quote": "At a height of 36 metres, it is the steepest of all ancient theatres."
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Title matches list item name 'Pergamon Acropolis'; city bergama in both keys; both keys (bergama and '') carry the identical payload and must get the patch together; outside_desc 38 words and insider_desc 35 words within contract and consistent; no desc change needed. estimated_duration_seconds to be recomputed by normalizeGuidePayload.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 947,
+  "paragraphs": 12,
+  "sentences": 65,
+  "medianSentence": 12,
+  "over30": 3,
+  "shareOver22": 0.185,
+  "commasPerSentence": 1.2,
+  "flesch": 52,
+  "banned": []
+ },
+ "style_after": {
+  "words": 1108,
+  "paragraphs": 12,
+  "sentences": 83,
+  "medianSentence": 13,
+  "over30": 0,
+  "shareOver22": 0.036,
+  "commasPerSentence": 0.66,
+  "flesch": 57,
+  "banned": []
+ },
+ "gate1": {
+  "hard": [],
+  "soft": []
+ },
+ "fact_recheck": "gate3 on patched text vs enwiki Pergamon: 0 CONTRADICTED; 8 NOT_IN_EVIDENCE all covered by tier 2 (enwiki Philetaerus, Library of Pergamum, Pergamon Altar, Galen) or on-site observation.",
+ "cost_usd": 0.154
+}

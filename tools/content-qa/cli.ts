@@ -43,7 +43,7 @@ async function loadUnit(): Promise<Unit> {
 }
 
 // Sentence metrics (section C) — pure code, no model.
-export function styleMetrics(script: string) {
+export function styleMetrics(script: string, placeName = "") {
   const paragraphs = script.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
   const sentences = script.replace(/\n+/g, " ").split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
   const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
@@ -61,11 +61,35 @@ export function styleMetrics(script: string) {
     commasPerSentence: (script.match(/,/g) ?? []).length / Math.max(sentences.length, 1),
     flesch: Math.round(flesch), banned,
     paragraphWords: paragraphs.map(words),
-    nameRepeats: paragraphs.slice(1).map((p) => (p.match(/\b[A-Z][a-z]+\b/g) ?? []).length),
+    // Occurrences of the place's proper name per paragraph after the first (rule: at most 1).
+    nameRepeats: (() => {
+      const core = placeName.replace(/^the\s+/i, "").split(/\s+/).filter((w) => /^\p{Lu}/u.test(w) && w.length > 2);
+      if (!core.length) return [];
+      const re = new RegExp(`\\b${core.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+")}\\b`, "g");
+      return paragraphs.slice(1).map((p) => (p.match(re) ?? []).length);
+    })(),
   };
 }
 
 const unitFromArgs = async () => loadUnit();
+
+/** Evidence for the unit. A QID without an enwiki article used to return empty text silently and gate3
+ *  then marked every claim NOT_IN_EVIDENCE (pilot 2026-12-14, Acropolis of Pergamon). Now: the item's
+ *  enwiki title, else the parent's (P361 part-of) article, flagged as such; empty → fail loudly. */
+async function evidenceFor(u: Unit) {
+  let ev = u.wiki.enTitle ? await getEvidence(u.qid!, u.wiki.enTitle) : null;
+  if (!ev?.text) {
+    const { wdEntity, wdItemIds } = await import("./wiki");
+    const e = await wdEntity(u.qid!);
+    for (const parent of e ? wdItemIds(e, "P361").slice(0, 2) : []) {
+      const pe = await wdEntity(parent);
+      const title = pe?.sitelinks?.enwiki;
+      if (title) { ev = await getEvidence(parent, title); if (ev?.text) { (ev as any).note = `no enwiki article for ${u.qid}; evidence from parent ${parent} "${title}" — facts about other parts of the parent do not belong to this place`; break; } }
+    }
+  }
+  if (!ev?.text) throw new Error(`no evidence text for ${u.qid} (no enwiki article for the item or its parent)`);
+  return ev;
+}
 
 switch (cmd) {
   case "unit": out("unit.json", await unitFromArgs()); break;
@@ -78,15 +102,15 @@ switch (cmd) {
     out("photos.json", { slides: r.audit.slides.map((s) => ({ ...s, info: s.info ? { file: s.info.file, width: s.info.width, height: s.info.height, date: s.info.date, author: s.info.author, licence: s.info.licence, categories: s.info.categories.slice(0, 8) } : undefined })), findings: r.findings, written: r.audit.written, shortage: r.audit.shortage, costUsd: r.costUsd });
     break;
   }
-  case "evidence": { const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); out("evidence.json", await getEvidence(u.qid, u.wiki.enTitle ?? u.name)); break; }
+  case "evidence": { const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); out("evidence.json", await evidenceFor(u)); break; }
   case "factcheck": {
     // The factory's gate3 shows the model only CONFIG.evidenceChars (25k) of the pack; long articles
     // (Hagia Sophia ~300k, Louvre) then yield false NOT_IN_EVIDENCE. QA raises it in-process only.
-    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await getEvidence(u.qid, u.wiki.enTitle ?? u.name); if (!ev) throw new Error("no evidence"); out("factcheck.json", await factCheck(u.name, u.city, u.enPayload, ev)); break; }
+    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await evidenceFor(u); out("factcheck.json", await factCheck(u.name, u.city, u.enPayload, ev)); break; }
   case "style": { // style <unit_key> [--payload patch.json]  → metrics of the stored script, or of a draft patch
     const pf = opt("--payload");
-    if (pf) { const p = JSON.parse(readFileSync(pf, "utf8")); out("style.patch.json", styleMetrics(p.script ?? p.patch?.script ?? "")); break; }
-    const u = await unitFromArgs(); out("style.json", styleMetrics(u.enPayload.script)); break;
+    if (pf) { const p = JSON.parse(readFileSync(pf, "utf8")); out(`style.patch.${pf.split("/").pop()!.replace(/\W+/g, "_")}.json`, styleMetrics(p.script ?? p.patch?.script ?? "", opt("--name") ?? p.title ?? "")); break; }
+    const u = await unitFromArgs(); out("style.json", styleMetrics(u.enPayload.script, u.name)); break;
   }
   case "gate1": { const payload = JSON.parse(readFileSync(key, "utf8")); console.log(JSON.stringify(gate1Guide(payload, rest[0] ?? payload.title ?? ""), null, 1)); break; }
   case "coords": case "hours": case "geo": { const u = await unitFromArgs(); const { runGeo } = await import("./checks/geo"); const r = await runGeo(u); out("geo.json", { action: r.coords.action, level: r.coords.level, ...r }); break; }
