@@ -15,7 +15,7 @@ import { gate1Guide } from "../content-factory/gate1";
 import { normalizeGuidePayload } from "@/lib/guidePostprocess";
 import { latestLimits, runClaude, type UsageLimits } from "../content-factory/transport";
 import { QA_CONFIG } from "./config";
-import { backupTable, db, DRY_RUN, deleteWhere, inList, payloadMd5, selectAll } from "./db";
+import { backupTable, countRows, db, DRY_RUN, deleteWhere, inList, payloadMd5, selectAll } from "./db";
 import { buildUnit, seedUnits, type Seed } from "./unit";
 import { runAliases } from "./aliases";
 import { runPhotos } from "./checks/photos";
@@ -153,7 +153,7 @@ async function factoryIdle(): Promise<boolean> {
 
 // ── commands ──────────────────────────────────────────────────────────────────
 async function measure() {
-  const q = async (table: string, filter = "") => Number((await db.select<{ count: number }>(table, `select=count${filter ? "&" + filter : ""}`))[0]?.count ?? 0);
+  const q = (table: string, filter = "") => countRows(table, filter);
   const out = {
     en_rows: await q("cached_guides", "language=eq.en&interest=eq.editors"),
     translated_rows: await q("cached_guides", "language=neq.en"),
