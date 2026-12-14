@@ -1,0 +1,163 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/4773d06c641931cfed223336252bcbef0f6cea32.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/3/35/Tbilisi_-_Abanotubani_-_2025-10_-_p03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/2/26/Tbilisi_-_Abanotubani_-_2025-10_-_p05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/5/54/Tbilisi_-_Abanotubani_-_2025-10_-_p07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/3/37/Architecture_of_Tbilisi%2C_Part_II_-_TbilisiArchitecture8034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/4773d06c641931cfed223336252bcbef0f6cea32.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/2014_Tbilisi%2C_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_%2804%29.jpg/3840px-2014_Tbilisi%2C_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_%2804%29.jpg",
+   "file": "2014_Tbilisi,_Łaźnie_siarkowe_w_Abanotubani_(04).jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "shrink",
+   "info": {
+    "file": "2014 Tbilisi, Łaźnie siarkowe w Abanotubani (04).jpg",
+    "width": 4551,
+    "height": 3034,
+    "date": "Taken on 26 June 2014, 12:47",
+    "author": "Marcin Konsek",
+    "licence": "CC BY-SA 4.0",
+    "categories": [
+     "2014 in Tbilisi",
+     "Abanotubani, Tbilisi",
+     "CC-BY-SA-4.0",
+     "Files with coordinates missing SDC location of creation",
+     "Georgia (country) photographs taken on 2014-06-26",
+     "Images by Hons084 (Halavar)",
+     "Images by User:Hons084 (Halavar) taken in 2014",
+     "Images of Georgia by Hons084 (Halavar)"
+    ]
+   },
+   "year": 2014,
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 543020,
+   "reason": "would shrink 543020 B"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tbilisi_-_Abanotubani_-_2025-10_-_p03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Tbilisi - Abanotubani - 2025-10 - p03.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Tbilisi - Abanotubani - 2025-10 - p03.jpg",
+    "width": 6000,
+    "height": 4000,
+    "date": "Taken on 25 October 2025, 13:10:20",
+    "author": "Александр Сигачёв",
+    "licence": "CC0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2025,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tbilisi_-_Abanotubani_-_2025-10_-_p05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Tbilisi - Abanotubani - 2025-10 - p05.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Tbilisi - Abanotubani - 2025-10 - p05.jpg",
+    "width": 6000,
+    "height": 4000,
+    "date": "Taken on 25 October 2025, 14:56:24",
+    "author": "Александр Сигачёв",
+    "licence": "CC0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2025,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/Tbilisi_-_Abanotubani_-_2025-10_-_p07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Tbilisi - Abanotubani - 2025-10 - p07.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Tbilisi - Abanotubani - 2025-10 - p07.jpg",
+    "width": 6000,
+    "height": 4000,
+    "date": "Taken on 25 October 2025, 14:56:58",
+    "author": "Александр Сигачёв",
+    "licence": "CC0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2025,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Architecture_of_Tbilisi%2C_Part_II_-_TbilisiArchitecture8034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Architecture of Tbilisi, Part II - TbilisiArchitecture8034.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Architecture of Tbilisi, Part II - TbilisiArchitecture8034.jpg",
+    "width": 3734,
+    "height": 4292,
+    "date": "26 April 2026 (original upload date)",
+    "author": "lumoplank",
+    "licence": "CC0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 0,
+   "detail": "shrink: 2014_Tbilisi,_Łaźnie_siarkowe_w_Abanotubani_(04).jpg — would shrink 543020 B",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:2014_Tbilisi%2C_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_(04).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Tbilisi - Abanotubani - 2025-10 - p03.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Tbilisi%20-%20Abanotubani%20-%202025-10%20-%20p03.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Tbilisi - Abanotubani - 2025-10 - p05.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Tbilisi%20-%20Abanotubani%20-%202025-10%20-%20p05.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Tbilisi - Abanotubani - 2025-10 - p07.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Tbilisi%20-%20Abanotubani%20-%202025-10%20-%20p07.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Architecture of Tbilisi, Part II - TbilisiArchitecture8034.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Architecture%20of%20Tbilisi%2C%20Part%20II%20-%20TbilisiArchitecture8034.jpg",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.041511
+}

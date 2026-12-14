@@ -257,7 +257,13 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
   // Curator overrides (pilot 2026-12-14: hand-assembled slide lists mismatched URLs and labels, so the
   // curator's verdicts go through here). Keys match a blob URL or a Commons file name (spaces/underscores).
   if (opts.overrides) {
-    const nk = (k: string | null | undefined) => (k ?? "").replace(/_/g, " ").trim().toLowerCase();
+    // Normalise keys: "File:" prefix, Commons/Special:FilePath URLs → file name, %-escapes, _ vs space.
+    const nk = (k: string | null | undefined) => {
+      let x = (k ?? "").trim();
+      if (/^https?:\/\//.test(x) && !/lokaliphotos/.test(x)) x = commonsFileFromUrl(x) ?? decodeURIComponent(x.split("/").pop()!.split("?")[0]);
+      try { x = decodeURIComponent(x); } catch { /* keep */ }
+      return x.replace(/^file:/i, "").replace(/_/g, " ").trim().toLowerCase();
+    };
     const hit = (s: Slide, k: string) => nk(s.blob) === nk(k) || nk(s.file) === nk(k) || nk(s.source) === nk(k);
     for (const r of opts.overrides.remove ?? []) for (const s of slides) if (hit(s, r.key)) { s.verdict = "remove"; s.reason = `curator: ${r.reason}`; }
     for (const k of opts.overrides.keep ?? []) for (const s of slides) if (hit(s, k) && (s.verdict === "remove" || s.verdict === "candidate")) { s.verdict = s.blob ? "keep" : "add"; s.reason = "curator: kept after viewing"; }
@@ -274,7 +280,7 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
     // "unresolved" = kept but could not be shrunk/verified; it stays visible (never dropped silently).
     const final = slides.filter((s) => ["keep", "add", "shrink"].includes(s.verdict) || (s.verdict === "unresolved" && !!s.blob && (s.reason ?? "").includes("bytes")));
     // Order: exterior/overall first — approximated by P18 first, then proven Commons, then Google.
-    final.sort((a, b) => Number(b.file === unit.wiki.p18) - Number(a.file === unit.wiki.p18) || Number(b.proven) - Number(a.proven));
+    if (!opts.overrides?.order?.length) final.sort((a, b) => Number(b.file === unit.wiki.p18) - Number(a.file === unit.wiki.p18) || Number(b.proven) - Number(a.proven));
     for (const s of final.filter((x) => !x.blob)) {
       const rendition = (await filePathRendition(s.file!, QA_CONFIG.photos.shrink.targetWidth)) ?? s.source!;
       const src = await wget(rendition);
