@@ -1,0 +1,1261 @@
+{
+  "unit_key": "florence cathedral|",
+  "qid": "Q191739",
+  "unit_text": "Florence Cathedral, Florence",
+  "dry_run": true,
+  "counts": {
+    "candidates": 134,
+    "accepted": 120,
+    "bare": 118,
+    "city_only": 2,
+    "rejected": 15
+  },
+  "accepted": [
+    {
+      "alias": "Cathedral of Our Lady of the Flower, Duomo in Florence",
+      "alias_normalized": "cathedral of our lady of the flower, duomo in florence",
+      "language": "en",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Duomo di Firenze",
+      "alias_normalized": "duomo di firenze",
+      "language": "en",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "ფლორენციის საკათედრო ტაძარი",
+      "alias_normalized": "ფლორენციის საკათედრო ტაძარი",
+      "language": "ka",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Floransa Katedrali",
+      "alias_normalized": "floransa katedrali",
+      "language": "tr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта-Мария-дель-Фьоре",
+      "alias_normalized": "санта-мария-дель-фьоре",
+      "language": "ru",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта-Мариа-дель-Фиоре",
+      "alias_normalized": "санта-мариа-дель-фиоре",
+      "language": "ru",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта Мария дель Фьоре",
+      "alias_normalized": "санта мария дель фьоре",
+      "language": "ru",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта-Мария дель Фьоре",
+      "alias_normalized": "санта-мария дель фьоре",
+      "language": "ru",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Kathedrale von Florenz",
+      "alias_normalized": "kathedrale von florenz",
+      "language": "de",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Dom von Florenz",
+      "alias_normalized": "dom von florenz",
+      "language": "de",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Florentiner Dom",
+      "alias_normalized": "florentiner dom",
+      "language": "de",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Dom Santa Maria del Fiore",
+      "alias_normalized": "dom santa maria del fiore",
+      "language": "de",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "cathédrale Santa Maria del Fiore",
+      "alias_normalized": "cathedrale santa maria del fiore",
+      "language": "fr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cathédrale de Florence",
+      "alias_normalized": "cathedrale de florence",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Sainte Marie de la Fleur",
+      "alias_normalized": "sainte marie de la fleur",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Basilica Santa Maria del Fiore",
+      "alias_normalized": "basilica santa maria del fiore",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Santa María del Fiore",
+      "alias_normalized": "santa maria del fiore",
+      "language": "es",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Catedral de Florencia",
+      "alias_normalized": "catedral de florencia",
+      "language": "es",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Duomo de Florencia",
+      "alias_normalized": "duomo de florencia",
+      "language": "es",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cattedrale di Santa Maria del Fiore",
+      "alias_normalized": "cattedrale di santa maria del fiore",
+      "language": "it",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "duomo di Santa Maria del Fiore",
+      "alias_normalized": "duomo di santa maria del fiore",
+      "language": "it",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "cattedrale di Firenze",
+      "alias_normalized": "cattedrale di firenze",
+      "language": "it",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "S. Maria del Fiore",
+      "alias_normalized": "s. maria del fiore",
+      "language": "it",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Catedral de Santa Maria del Fiore",
+      "alias_normalized": "catedral de santa maria del fiore",
+      "language": "pt",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Catedral de Florença",
+      "alias_normalized": "catedral de florenca",
+      "language": "pt",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Basílica de santa maria del fiore",
+      "alias_normalized": "basilica de santa maria del fiore",
+      "language": "pt",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Catedral de Firenze",
+      "alias_normalized": "catedral de firenze",
+      "language": "pt",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "كاتدرائية فلورنسا",
+      "alias_normalized": "كاتدرائية فلورنسا",
+      "language": "ar",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "كاتدرائية سانتا ماريا دل فيوري",
+      "alias_normalized": "كاتدرائية سانتا ماريا دل فيوري",
+      "language": "ar",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "كاتدرائية فلورنس",
+      "alias_normalized": "كاتدرائية فلورنس",
+      "language": "ar",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "سانتا ماريا دل فيوري",
+      "alias_normalized": "سانتا ماريا دل فيوري",
+      "language": "ar",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "聖母百花聖殿",
+      "alias_normalized": "聖母百花聖殿",
+      "language": "zh",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "百花大教堂",
+      "alias_normalized": "百花大教堂",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "聖母百花大教堂",
+      "alias_normalized": "聖母百花大教堂",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "圣母百花大教堂",
+      "alias_normalized": "圣母百花大教堂",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "サンタ・マリア・デル・フィオーレ大聖堂",
+      "alias_normalized": "サンタ・マリア・デル・フィオーレ大聖堂",
+      "language": "ja",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "サンタ・マリア・デル・フィオーレ教会",
+      "alias_normalized": "サンタ・マリア・デル・フィオーレ教会",
+      "language": "ja",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "フィレンツェ大聖堂",
+      "alias_normalized": "フィレンツェ大聖堂",
+      "language": "ja",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "サンタ・マリア・デル・フィオーレ聖堂",
+      "alias_normalized": "サンタ・マリア・デル・フィオーレ聖堂",
+      "language": "ja",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "피렌체 대성당",
+      "alias_normalized": "피렌체 대성당",
+      "language": "ko",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "산타 마리아 델 피오레 성당",
+      "alias_normalized": "산타 마리아 델 피오레 성당",
+      "language": "ko",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "산타 마리아 델 피오레 대성당",
+      "alias_normalized": "산타 마리아 델 피오레 대성당",
+      "language": "ko",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedra Santa Maria del Fiore",
+      "alias_normalized": "katedra santa maria del fiore",
+      "language": "pl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта-Марія-дель-Фйоре",
+      "alias_normalized": "санта-марія-дель-фиоре",
+      "language": "uk",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта-Марія-дель-Фьоре",
+      "alias_normalized": "санта-марія-дель-фьоре",
+      "language": "uk",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "סנטה מריה דל פיורה",
+      "alias_normalized": "סנטה מריה דל פיורה",
+      "language": "he",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "כנסיית סנטה מריה דל פיורה",
+      "alias_normalized": "כנסיית סנטה מריה דל פיורה",
+      "language": "he",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "קתדרלת פירנצה",
+      "alias_normalized": "קתדרלת פירנצה",
+      "language": "he",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "קתדרלת סנטה מריה דל פיורה",
+      "alias_normalized": "קתדרלת סנטה מריה דל פיורה",
+      "language": "he",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "کلیسای جامع فلورانس",
+      "alias_normalized": "کلیسای جامع فلورانس",
+      "language": "fa",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Florensiya kafedralı",
+      "alias_normalized": "florensiya kafedrali",
+      "language": "az",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Kathedraal van Florence",
+      "alias_normalized": "kathedraal van florence",
+      "language": "nl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Dom van Florence",
+      "alias_normalized": "dom van florence",
+      "language": "nl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Basilica di Santa Maria del Fiore",
+      "alias_normalized": "basilica di santa maria del fiore",
+      "language": "sv",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Domkyrkan i Florens",
+      "alias_normalized": "domkyrkan i florens",
+      "language": "sv",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedralen i Florens",
+      "alias_normalized": "katedralen i florens",
+      "language": "sv",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Firenzei dóm",
+      "alias_normalized": "firenzei dom",
+      "language": "hu",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Liliomos Szűz Mária-székesegyház",
+      "alias_normalized": "liliomos szuz maria-szekesegyhaz",
+      "language": "hu",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Firenzen tuomiokirkko",
+      "alias_normalized": "firenzen tuomiokirkko",
+      "language": "fi",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Nhà thờ chính tòa Firenze",
+      "alias_normalized": "nha tho chinh toa firenze",
+      "language": "vi",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Santa Maria dei Fiori",
+      "alias_normalized": "santa maria dei fiori",
+      "language": "ca",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "dóm Santa Maria del Fiore ve Florencii",
+      "alias_normalized": "dom santa maria del fiore ve florencii",
+      "language": "cs",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "katedrála Santa Maria del Fiore",
+      "alias_normalized": "katedrala santa maria del fiore",
+      "language": "cs",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Фирентинска катедрала",
+      "alias_normalized": "фирентинска катедрала",
+      "language": "sr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Катедрала у Фиренци",
+      "alias_normalized": "катедрала у фиренци",
+      "language": "sr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта Марија дел Фјоре",
+      "alias_normalized": "санта марија дел фјоре",
+      "language": "sr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта Марија дел Фиоре",
+      "alias_normalized": "санта марија дел фиоре",
+      "language": "sr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Domul Santa Maria del Fiore",
+      "alias_normalized": "domul santa maria del fiore",
+      "language": "ro",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Domkirken i Firenze",
+      "alias_normalized": "domkirken i firenze",
+      "language": "da",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Санта Мария дел Фиоре",
+      "alias_normalized": "санта мария дел фиоре",
+      "language": "bg",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedralo Santa Maria del Fiore",
+      "alias_normalized": "katedralo santa maria del fiore",
+      "language": "eo",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Santa Maria del Fiore katedraal",
+      "alias_normalized": "santa maria del fiore katedraal",
+      "language": "et",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Firenze toomkirik",
+      "alias_normalized": "firenze toomkirik",
+      "language": "et",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Firenze katedraal",
+      "alias_normalized": "firenze katedraal",
+      "language": "et",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Firentinska katedrala",
+      "alias_normalized": "firentinska katedrala",
+      "language": "hr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Սանտա Մարիա դել Ֆիորե",
+      "alias_normalized": "սանտա մարիա դել ֆիորե",
+      "language": "hy",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Dómkirkjan í Flórens",
+      "alias_normalized": "domkirkjan i florens",
+      "language": "is",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Florencijos katedra",
+      "alias_normalized": "florencijos katedra",
+      "language": "lt",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Švč. Mergelės Marijos Gėlių katedra",
+      "alias_normalized": "svc. mergeles marijos geliu katedra",
+      "language": "lt",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Florences katedrāle",
+      "alias_normalized": "florences katedrale",
+      "language": "lv",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Dòm ëd Santa Marìa dla Fior",
+      "alias_normalized": "dom ed santa maria dla fior",
+      "language": "pms",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "புளோரன்ஸ் பேராலயம்",
+      "alias_normalized": "புளோரன்ஸ் பேராலயம்",
+      "language": "ta",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "มหาวิหารฟลอเรนซ์",
+      "alias_normalized": "มหาวิหารฟลอเรนซ์",
+      "language": "th",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "โบสถ์ฟลอเรนซ์",
+      "alias_normalized": "โบสถ์ฟลอเรนซ์",
+      "language": "th",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "บาซิลิกาซานตามาเรียเดลฟิโอเร",
+      "alias_normalized": "บาซิลิกาซานตามาเรียเดลฟิโอเร",
+      "language": "th",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "มหาวิหารฟีเรนเซ",
+      "alias_normalized": "มหาวิหารฟีเรนเซ",
+      "language": "th",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "โบสถ์ซานตามาเรียเดลฟิโอเร",
+      "alias_normalized": "โบสถ์ซานตามาเรียเดลฟิโอเร",
+      "language": "th",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedral han Florensya",
+      "alias_normalized": "katedral han florensya",
+      "language": "war",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "فلورانسا کافدرالی",
+      "alias_normalized": "فلورانسا کافدرالی",
+      "language": "azb",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Ardeaglais Flórans",
+      "alias_normalized": "ardeaglais florans",
+      "language": "ga",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Domtsjerke fan Florâns",
+      "alias_normalized": "domtsjerke fan florans",
+      "language": "fy",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Καθεδρικός Ναός της Φλωρεντίας",
+      "alias_normalized": "καθεδρικος ναος της φλωρεντιας",
+      "language": "el",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Σάντα Μαρία ντελ Φιόρε",
+      "alias_normalized": "σαντα μαρια ντελ φιορε",
+      "language": "el",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Ντουόμο της Φλωρεντίας",
+      "alias_normalized": "ντουομο της φλωρεντιας",
+      "language": "el",
+      "source": "wikidata_alias",
+      "ambiguous": true,
+      "bucket": "city-only",
+      "reason": "ambiguous (city-qualified only): Greek for 'Duomo of Florence' - commonly used for this cathedral but 'duomo' is a generic term for Italian cathedrals"
+    },
+    {
+      "alias": "Katedraal van Florence",
+      "alias_normalized": "katedraal van florence",
+      "language": "af",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedral Firenze",
+      "alias_normalized": "katedral firenze",
+      "language": "ms",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "圣母百花圣殿",
+      "alias_normalized": "圣母百花圣殿",
+      "language": "wuu",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "كاتدرائيه فلورنسا",
+      "alias_normalized": "كاتدرائيه فلورنسا",
+      "language": "arz",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedral ng Florencia",
+      "alias_normalized": "katedral ng florencia",
+      "language": "tl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cathedralis Florentiae",
+      "alias_normalized": "cathedralis florentiae",
+      "language": "la",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Katedrala Firenzeyê",
+      "alias_normalized": "katedrala firenzeye",
+      "language": "ku",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "कॅतेद्राले दि सांता मारिया देल फियोरे",
+      "alias_normalized": "कॅतेद्राले दि सांता मारिया देल फियोरे",
+      "language": "mr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "فلورنس کیتھیڈرل",
+      "alias_normalized": "فلورنس کیتھیڈرل",
+      "language": "ur",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "ఫ్లోరెన్స్ కేథడ్రల్",
+      "alias_normalized": "ఫ్లోరెన్స్ కేథడ్రల్",
+      "language": "te",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "firenška stolnica",
+      "alias_normalized": "firenska stolnica",
+      "language": "sl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "firenška katedrala",
+      "alias_normalized": "firenska katedrala",
+      "language": "sl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "stolnica v Firencah",
+      "alias_normalized": "stolnica v firencah",
+      "language": "sl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "katedrala v Firencah",
+      "alias_normalized": "katedrala v firencah",
+      "language": "sl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "stolnica Santa Maria del Fiore",
+      "alias_normalized": "stolnica santa maria del fiore",
+      "language": "sl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Florence Duomo",
+      "alias_normalized": "florence duomo",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cathedral of Florence",
+      "alias_normalized": "cathedral of florence",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Santa Maria di Fiore",
+      "alias_normalized": "santa maria di fiore",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Duomo of Florence",
+      "alias_normalized": "duomo of florence",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cathedral of Santa Maria del Fiore, Florence",
+      "alias_normalized": "cathedral of santa maria del fiore, florence",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Santa Maria del Fiore, Florence",
+      "alias_normalized": "santa maria del fiore, florence",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cathedral of Santa Maria del Fiore",
+      "alias_normalized": "cathedral of santa maria del fiore",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Il Duomo di Firenze",
+      "alias_normalized": "il duomo di firenze",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Cathedral of Saint Mary of the Flower",
+      "alias_normalized": "cathedral of saint mary of the flower",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "judge (Haiku + second opinion where unsure), same QID"
+    },
+    {
+      "alias": "Duomo, Florence",
+      "alias_normalized": "duomo, florence",
+      "language": "en",
+      "source": "curator_city_form",
+      "ambiguous": true,
+      "bucket": "city-only",
+      "reason": "'Duomo' + city: the Duomo of Florence is Q191739 (enwiki redirect 'Duomo (Florence)' ties the same name); city bucket only, never bare"
+    },
+    {
+      "alias": "Санта-Марыя-дэль-Ф’ёрэ",
+      "alias_normalized": "санта-марыя-дэль-ф’ерэ",
+      "language": "be",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "bucket": "bare",
+      "reason": "Wikidata label of Q191739 itself (the judge returned no verdict; the QID tie holds)"
+    }
+  ],
+  "rejected": [
+    {
+      "alias": "Дуомо",
+      "language": "ru",
+      "source": "wikidata_alias",
+      "reason": "UNSURE 0.60 — curator to tie via local wiki: 'Дуомо' (Duomo) is a generic Italian word for cathedral used for many cathedrals across Italy (Milan Cathedral, Siena Cathedral, etc.). While it most famously refers to Florence Cathedral in common usage, a traveller using this name alone could plausibly mean another cathedral entirely."
+    },
+    {
+      "alias": "Dôme de Florence",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "reason": "'Dôme de Florence' most often names the cupola (a part), not the whole cathedral; parts are not aliases"
+    },
+    {
+      "alias": "Duomo",
+      "language": "hr",
+      "source": "wikidata_alias",
+      "reason": "bare generic word; en.wikipedia 'Duomo' and ru.wikipedia 'Дуомо' both resolve to Q16966 (the generic term for a main church), not Q191739; city-qualified only"
+    },
+    {
+      "alias": "Brunelleschi's Dome",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: Brunelleschi's Dome (the cupola) is a specific architectural element of Florence Cathedral, not the cathedral itself. It is a distinct part of the structure and could be considered a separate landmark, not the same Wikidata item as the whole cathedral."
+    },
+    {
+      "alias": "Duomo (Florence)",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "Wikipedia title with parenthesised disambiguator; the comma form 'Duomo, Florence' is stored instead"
+    },
+    {
+      "alias": "Santa Maria del Fiore (Florence)",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "Wikipedia title with parenthesised disambiguator; 'Santa Maria del Fiore, Florence' is stored instead"
+    },
+    {
+      "alias": "Brunelleschi’s Dome",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: no verdict"
+    },
+    {
+      "alias": "Florence Church",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: This is a vague, generic description that does not specifically identify Florence Cathedral. Florence has many churches, and 'Florence Church' could refer to numerous places or even unrelated churches named after Florence elsewhere."
+    },
+    {
+      "alias": "Santa Reparata di Firenze",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: Santa Reparata was the earlier medieval cathedral that stood on the same site before Florence Cathedral was built. It is a predecessor structure, not the same place/Wikidata item as the current Florence Cathedral."
+    },
+    {
+      "alias": "Dome of Brunelleschi",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: Same reasoning as 'Brunelleschi's Dome' — this refers specifically to the dome/cupola, which is a part of Florence Cathedral, not the whole cathedral (not the same Wikidata item)."
+    },
+    {
+      "alias": "Cantoria di Luca della Robbia",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: The Cantoria by Luca della Robbia is a specific artwork/choir loft originally in the cathedral, now housed in the Museo dell'Opera del Duomo. It is a distinct object, not the same place as Florence Cathedral."
+    },
+    {
+      "alias": "Cantoria di Donatello",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: The Cantoria by Donatello is likewise a specific artwork originally in the cathedral, now in the Museo dell'Opera del Duomo. It is a distinct object, not the same place as Florence Cathedral."
+    },
+    {
+      "alias": "Cupola of Santa Maria del Fiore",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: This specifically refers to the dome/cupola of Florence Cathedral — a part of the building (and arguably a distinct Wikidata item from the cathedral itself), not the entire cathedral."
+    },
+    {
+      "alias": "Florence",
+      "language": "en",
+      "source": "form_variant",
+      "reason": "judge: 'Florence' is the name of the city in Italy, not the cathedral. It is the primary name of a well-known and entirely different place (the city), making it highly ambiguous and not referring to the cathedral."
+    },
+    {
+      "alias": "duomo itally",
+      "language": null,
+      "source": "db_classification",
+      "reason": "judge: 'Duomo' is a generic term for a cathedral in Italian, used for many cathedrals across Italy. Even with the misspelled 'itally', this does not specifically identify Florence Cathedral over other famous Italian duomi (Milan, Siena, Orvieto, etc.)."
+    }
+  ],
+  "collisions": [
+    {
+      "alias": "Duomo",
+      "alias_normalized": "duomo",
+      "points_to": "cached_classifications row 'duomo' → name 'Duomo', city 'Florence' (not Florence Cathedral); existing bare routing to a non-canonical name; REVIEW, not changed"
+    },
+    {
+      "alias": "Brunelleschi's Dome",
+      "alias_normalized": "brunelleschi's dome",
+      "points_to": "cached_classifications row 'brunelleschi's dome' → name 'Brunelleschi's dome', city 'Florence' (a part of the cathedral, routed as its own item); not changed"
+    }
+  ],
+  "duplicate_guides": [
+    {
+      "key": "duomo|florence",
+      "language": "en",
+      "interest": "editors",
+      "note": "different payload (title 'Duomo', md5 f4d1486703145fdaeb5768b4acfd12c2) than Florence Cathedral EN (md5 fcd283ab9e531753a54fb419bad3278f): hard duplicate, audit both, keep the better one; not changed"
+    },
+    {
+      "key": "duomo|florence",
+      "language": "tr",
+      "interest": "editors",
+      "note": "translation of the duplicate above; dependent, not changed"
+    },
+    {
+      "key": "brunelleschi's dome|",
+      "language": "en",
+      "interest": "editors",
+      "note": "part guide (cupola), not the same payload; dependent, not changed"
+    },
+    {
+      "key": "brunelleschi's dome|florence",
+      "language": "en",
+      "interest": "editors",
+      "note": "same part payload as the key above; dependent, not changed"
+    }
+  ],
+  "typo_classification": {
+    "query": "duomo itally",
+    "name": "Florence Cathedral",
+    "city": "Florence",
+    "note": "correct target, typo key; left as is"
+  },
+  "wikipedia_checks": [
+    {
+      "title": "Duomo (en)",
+      "wikibase_item": "Q16966",
+      "verdict": "generic term, not this item"
+    },
+    {
+      "title": "Дуомо (ru)",
+      "wikibase_item": "Q16966",
+      "verdict": "generic term, not this item"
+    },
+    {
+      "title": "Santa Maria del Fiore (en)",
+      "wikibase_item": "Q191739",
+      "verdict": "tied"
+    }
+  ],
+  "code_bugs": [
+    "aliases.ts writeAliases: the cached_classifications select puts every accepted alias in one in.(…) URL. At 134 aliases the URL is ~10k chars and fetch fails (HeadersOverflowError, 'fetch failed'); the run stops before writing. Fix: chunk inList calls (25 per request), same for the cached_guides select.",
+    "aliases.ts writeAliases: alias names with parentheses from Wikipedia redirects ('Duomo (Florence)') pass as aliases; normalizeName keeps the parentheses ('duomo (florence)'), so junk keys are written. Filter titles containing '(' before judging.",
+    "aliases.ts: unit.city is empty for florence cathedral| (the tr guide sits under city florence), so writeAliases cannot write the city-only bucket (alias, florence) for \"Duomo, Florence\"; the unit city must come from content_jobs or the QID label."
+  ],
+  "cost_usd": 0.19,
+  "cost_note": "two judge runs (first crashed run + debug run) at about 0.096 each; Wikipedia REST free; no lokali.travel calls; no DB writes (CF_DRY_RUN=1)",
+  "judge_errors_corrected": [
+    "Dôme de Florence accepted by judge; part (cupola) rejected",
+    "Duomo (hr, city-only accepted by judge); generic term, rejected bare and city-only reflected only in Duomo, Florence",
+    "Duomo (Florence) redirect accepted by judge; parenthesised title, rejected"
+  ],
+  "status": "dry run complete; DB writes not executed (writeAliases crashed on the classification select before writing; no rows changed)"
+}

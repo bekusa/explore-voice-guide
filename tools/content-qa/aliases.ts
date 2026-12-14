@@ -28,7 +28,8 @@ export async function collectAliases(unit: Unit): Promise<AliasRecord[]> {
   const out = new Map<string, AliasRecord>();
   const add = (alias: string, language: string | null, source: string) => {
     const a = alias.trim();
-    if (!a) return;
+    // Wikipedia disambiguation-style titles ("Duomo (Florence)") are not names people type.
+    if (!a || /[()]/.test(a)) return;
     const n = normalizeName(a);
     if (!n || out.has(n)) return;
     out.set(n, { alias: a, aliasNormalized: n, language, source, accepted: false, ambiguous: false, reason: null });
@@ -157,7 +158,9 @@ export async function writeAliases(unit: Unit, aliases: AliasRecord[]): Promise<
   if (unit.qid) await db.insertIgnore("target_guide_aliases", accepted.filter((a) => !a.ambiguous).map((a) => ({ qid: unit.qid, alias: a.alias, alias_normalized: a.aliasNormalized })), "qid,alias_normalized");
 
   // 2. Search: cached_classifications, insert-only; a row pointing elsewhere is a collision → REVIEW.
-  const existing = await db.select<{ query_normalized: string; name: string; city: string | null }>("cached_classifications", `select=query_normalized,name,city&query_normalized=${inList(accepted.map((a) => a.aliasNormalized))}`);
+  // Chunked: one in.(…) with 100+ aliases overflowed the request URL (pilot, Florence Cathedral).
+  const existing: Array<{ query_normalized: string; name: string; city: string | null }> = [];
+  for (let i = 0; i < accepted.length; i += 25) existing.push(...(await db.select<{ query_normalized: string; name: string; city: string | null }>("cached_classifications", `select=query_normalized,name,city&query_normalized=${inList(accepted.slice(i, i + 25).map((a) => a.aliasNormalized))}`)));
   const existingMap = new Map(existing.map((e) => [e.query_normalized, e]));
   const clsRows = [];
   for (const a of accepted) {
@@ -180,7 +183,9 @@ export async function writeAliases(unit: Unit, aliases: AliasRecord[]): Promise<
     if (!a.ambiguous) keyRows.push({ name_normalized: a.aliasNormalized, city_normalized: "" });
   }
   if (keyRows.length) {
-    const have = await db.select<{ name_normalized: string; city_normalized: string; payload: unknown }>("cached_guides", `select=name_normalized,city_normalized,payload&language=eq.en&interest=eq.editors&name_normalized=${inList([...new Set(keyRows.map((k) => k.name_normalized))])}`);
+    const names = [...new Set(keyRows.map((k) => k.name_normalized))];
+    const have: Array<{ name_normalized: string; city_normalized: string; payload: unknown }> = [];
+    for (let i = 0; i < names.length; i += 25) have.push(...(await db.select<{ name_normalized: string; city_normalized: string; payload: unknown }>("cached_guides", `select=name_normalized,city_normalized,payload&language=eq.en&interest=eq.editors&name_normalized=${inList(names.slice(i, i + 25))}`)));
     const haveSet = new Set(have.map((h) => `${h.name_normalized}|${h.city_normalized}`));
     for (const h of have) if (JSON.stringify(h.payload) !== JSON.stringify(unit.enPayload)) findings.push({ check: "aliases", severity: "hard", detail: `duplicate guide under alias key ${h.name_normalized}|${h.city_normalized}: different payload — audit both, keep the better one (ALIASES §2)`, applied: false });
     const fresh = keyRows.filter((k) => !haveSet.has(`${k.name_normalized}|${k.city_normalized}`)).map((k) => ({ ...k, language: normalizeLang("en"), interest: "editors", payload: unit.enPayload, updated_at: now }));
