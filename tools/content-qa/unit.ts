@@ -45,7 +45,10 @@ async function resolveQid(seed: Seed, enTitleGuess: string): Promise<{ qid: stri
     if (bySite.length === 1) return { qid: bySite[0].item.split("/").pop()!, enTitle: enTitleGuess };
     // Also the "<Type> of <Proper>" form: "Pergamon Acropolis" is labelled "Acropolis of Pergamon".
     const w = enTitleGuess.trim().split(/\s+/);
-    const variants = [enTitleGuess, ...(w.length >= 2 ? [`${w[w.length - 1]} of ${w.slice(0, -1).join(" ")}`] : [])].map((v) => `${JSON.stringify(v)}@en`).join(" ");
+    // …and the name without trailing type words: "Abanotubani Sulphur Baths" → "Abanotubani".
+    const TYPE = /^(sulphur|sulfur|baths?|church|cathedral|museum|fortress|castle|palace|park|square|street|avenue|beach|bridge|tower|gate|monastery|temple|mosque|district|quarter|village|market|bazaar|waterfalls?|lake|national|ruins)$/i;
+    const core = [...w]; while (core.length > 1 && TYPE.test(core[core.length - 1])) core.pop();
+    const variants = [...new Set([enTitleGuess, ...(w.length >= 2 ? [`${w[w.length - 1]} of ${w.slice(0, -1).join(" ")}`] : []), ...(core.length < w.length ? [core.join(" ")] : [])])].map((v) => `${JSON.stringify(v)}@en`).join(" ");
     const byLabel = await sparql<{ item: string }>(`SELECT DISTINCT ?item WHERE { VALUES ?l { ${variants} } ?item rdfs:label|skos:altLabel ?l ; wdt:P625 ?c . } LIMIT 3`);
     if (byLabel.length === 1) return { qid: byLabel[0].item.split("/").pop()!, enTitle: null };
   } catch { /* unresolved → REVIEW */ }
