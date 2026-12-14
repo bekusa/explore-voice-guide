@@ -1,0 +1,281 @@
+{
+ "unit_key": "prague castle|",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Prague Castle",
+  "script": "Climb the hill above the river, and the castle appears all at once. It is not one single building. It is a small city of palaces, churches, and courtyards. Towers rise behind high stone walls. Spires reach up into the sky. Guards stand still at the gates. This is Prague Castle, the official seat of the Czech president. It has stood above the city for more than a thousand years. Pause a moment before you go in.\n\nMany people expect a single fortress. Instead you find a long ridge covered in buildings. There are grand palaces and quiet gardens. There are chapels, halls, and narrow lanes. The Guinness Book of Records calls it the largest ancient castle in the world. It covers almost seventy thousand square meters. It is about five hundred and seventy meters long and about one hundred and thirty meters wide. You could spend a whole day here and still not see it all. Wear comfortable shoes for the uneven stone paths.\n\nThe story begins in the late ninth century. Prince Bořivoj of the Přemyslid family built a church on this hill. It was dedicated to the Virgin Mary, and it was the first walled building of the castle. The site was well chosen. The hill rises high above the Vltava River. From here a ruler could watch the valley and defend it. In the first half of the tenth century, Duke Vratislaus and his son Wenceslaus founded two more churches here. One was the Basilica of Saint George. The other was the first church of Saint Vitus.\n\nOver the centuries the castle grew and changed. Each ruler added something of his own. In the twelfth century a Romanesque palace was built here. In the fourteenth century Charles the Fourth rebuilt the royal palace in the Gothic style. He also made the walls stronger. Later rulers added Renaissance buildings and Baroque fronts. The last major rebuilding came under Empress Maria Theresa, in the second half of the eighteenth century. As you walk, you pass from one period to the next.\n\nFor most of its long life this was a seat of power. Bohemian princes and kings lived here. Holy Roman emperors held their court here. Emperor Rudolph the Second made it his main residence. He showed his precious art collections in the Spanish Hall. In 1918 the castle became the seat of the president of the new Czechoslovak Republic, Tomáš Masaryk. The Slovenian architect Jože Plečnik then renovated the New Royal Palace and the gardens. Since 1993 the castle has been the seat of the head of state of the Czech Republic. The president still works here today.\n\nEnter through the courtyards. Each one opens into the next. Guards in uniform stand watch at the gates. They belong to the Prague Castle Guard. At set times they change places in a slow and careful routine. The ceremony of the changing of the guard draws many visitors. Find a good spot a little early if you want to see it well. The guards have a summer and a winter version of their dress uniform. The artist Theodor Pištěk designed these uniforms.\n\nAt the heart of the castle stands Saint Vitus Cathedral. You will probably notice it before anything else. Its Gothic towers rise high above the walls around it. Charles the Fourth laid its foundation stone in 1344. The architects Matthias of Arras and Peter Parler led the early work. Yet the cathedral was finished only on 28 September 1929, almost six centuries later. Inside are royal tombs, side chapels, and colored windows. Step back for a moment and take in its height.\n\nClose by stands the Old Royal Palace. Step inside its great hall, called Vladislav Hall. Benedikt Rejt built it between 1493 and 1502, during the reign of King Vladislaus the Second. It was the largest hall outside a church in medieval Prague. Look up at the complex stone vault. It spans sixteen meters from wall to wall. The hall was large enough for knights to hold tournaments indoors. The Knight's Stairway was built wide enough for horses. The hall also hosted banquets, receptions, and coronations of the Bohemian court.\n\nDo not miss the small street called Golden Lane. Its tiny houses were built in the sixteenth century for the castle guards of Emperor Rudolph the Second. Goldsmiths lived here in the seventeenth century and gave the lane its name. The houses were painted in bright colors in the 1950s. Writers came here too. In 1916 Franz Kafka's sister rented house number 22. Kafka used it as a place to write for about a year. The poet Jaroslav Seifert, who later won the Nobel Prize in Literature, lived on the lane in 1929. Watch your head in some of the low doorways.\n\nThe castle has known many hard times. During the Hussite Wars and the decades after them, nobody lived here. In 1485 King Vladislaus the Second began to rebuild it. In 1541 a large fire destroyed large parts of the castle. In 1618 the Third Defenestration of Prague took place here. The word defenestration means throwing someone out of a window. This event started the Bohemian Revolt. In 1648 Swedish troops looted many works from the collection of Rudolph the Second. During the Second World War, the castle was the headquarters of the Nazi official Reinhard Heydrich. Each time, the castle survived and was later renewed.\n\nMake your way to the gardens on the south side of the castle. Jože Plečnik redesigned the castle gardens in the twentieth century. From the gardens you can see across the whole city. Red rooftops stretch toward the horizon. The river curves through the center. Bridges cross it one after another. From up here, it is easy to see why a ruler would choose this hill. Late afternoon light is especially good for photos.\n\nThere is more to find beyond the main sights. The Basilica of Saint George is the oldest surviving church building in the castle. The first convent in Bohemia was founded beside it. On the north side of the castle lies the Royal Garden, founded by Ferdinand the First in 1534. Ferdinand also built the Belvedere, a summer palace for his wife Anne. The castle holds several museums and a picture gallery based on the collection of Rudolph the Second. The Bohemian Crown Jewels are kept here too, in a hidden room. Take your time and explore at your own pace.\n\nPrague Castle is not a single moment in time. It holds more than a thousand years of history in one place. Princes, kings, emperors, and presidents have all ruled from here. As you walk back out through the gate, turn and look once more at the towers and walls you have explored. Then carry the story of this hill with you into the city below.",
+  "key_facts": [
+   "Founded in the late ninth century by Prince Bořivoj.",
+   "Largest ancient castle, almost seventy thousand square meters.",
+   "Seat of the Czechoslovak and then Czech president since 1918.",
+   "Saint Vitus Cathedral was begun in 1344 and finished in 1929.",
+   "Combines Romanesque, Gothic, Renaissance, and Baroque building styles."
+  ],
+  "look_for": [
+   "The complex stone vault spanning the great Vladislav Hall.",
+   "The wide Knight's Stairway, built for horses to enter the hall.",
+   "Tiny brightly painted houses along narrow Golden Lane.",
+   "House number 22 on Golden Lane, where Franz Kafka wrote.",
+   "The Basilica of Saint George, the castle's oldest surviving church."
+  ],
+  "tips": [
+   "Check the official castle website for tickets and guard ceremony details.",
+   "Allow at least three hours to see the main buildings.",
+   "Visit the southern gardens for views across Prague.",
+   "Walk through the Royal Garden to see the Belvedere summer palace."
+  ]
+ },
+ "desc_patch": {
+  "outside_desc": "The largest ancient castle in the world covers almost seventy thousand square meters of courtyards, palaces, churches, and gardens. Bohemian kings, Holy Roman emperors, and presidents have ruled from here since the ninth century, on a hill above the Vltava River.",
+  "insider_desc": "Step into Vladislav Hall, where knights once held tournaments indoors. On Golden Lane, the tiny houses first sheltered castle guards, and Franz Kafka wrote at number 22."
+ },
+ "duplicate_choice": {
+  "keep": "prague castle|",
+  "duplicate": "castillo de praga|",
+  "reason": "The duplicate EN row 040b33f9 (plus an es row, hits 1 each) has a Spanish title, 759 words in 9 paragraphs (fails the contract), purple prose ('stone beneath your feet... air smells'), 'Kafka lived at number 22', and an unhedged 880 date. Keep 'prague castle|' (hits 7, patched). Recommend pointing the 'castillo de praga|' keys to the patched payload or regenerating them. Nothing written."
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Identity OK: Prague Castle, Prague, Q193369; city bucket is '' but the place and city are correct; no wrong-town sentence.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "contract",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Script was 774 words, below the 900-word minimum. Expanded to 1140 words with evidenced facts only, still 13 paragraphs.",
+   "before": "774 words",
+   "after": "1140 words",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Founding date: gate3 flagged 880 against enwiki 870; cswiki says Bořivoj built the first church after 885. Sources disagree, so the date is generalized. This is a partial false positive: 880 is the usual figure, but it is not verifiable here.",
+   "before": "The story begins around the year 880. A prince named Borivoj moved his seat to this hill.",
+   "after": "The story begins in the late ninth century. Prince Bořivoj of the Přemyslid family built a church on this hill.",
+   "evidence_url": "https://cs.wikipedia.org/wiki/Pražský_hrad",
+   "quote": "postavený přemyslovským knížetem Bořivojem někdy po roce 885"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "key_facts founding chip generalized for the same reason.",
+   "before": "Founded around the year 880 by Prince Borivoj.",
+   "after": "Founded in the late ninth century by Prince Bořivoj.",
+   "evidence_url": "https://cs.wikipedia.org/wiki/Pražský_hrad",
+   "quote": "postavený přemyslovským knížetem Bořivojem někdy po roce 885"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Romanesque dated to the wrong century. The evidence gives a twelfth-century Romanesque palace.",
+   "before": "There are Romanesque stones from the tenth century.",
+   "after": "In the twelfth century a Romanesque palace was built here.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Prague_Castle",
+   "quote": "A Romanesque palace was erected here during the 12th century."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Unverified claim removed from the script and from look_for: the flag flies when the president is inside. No source found (enwiki Standard of the president is silent; hrad.cz unreachable). 'Home of the president' changed to 'seat', because the castle is his workplace.",
+   "before": "Look up at the main palace. When the flag is flying above it, the president is inside. / A flag flying when the president is in residence.",
+   "after": "Since 1993 the castle has been the seat of the head of state of the Czech Republic. The president still works here today.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Prague_Castle",
+   "quote": "serving as the official residence and workplace of the president of the Czech Republic"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Guard schedule (hourly, a big midday ceremony) and uniform colours were unverified, so they are generalized. A verified fact about the uniform designer was added.",
+   "before": "On the hour they change places... A larger ceremony takes place at midday... lighter uniforms in summer and darker ones in the colder months.",
+   "after": "At set times they change places... The guards have a summer and a winter version of their dress uniform. The artist Theodor Pištěk designed these uniforms.",
+   "evidence_url": "https://cs.wikipedia.org/wiki/Hradní_stráž",
+   "quote": "které pro ni navrhl výtvarník Theodor Pištěk"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Golden Lane residents were wrong. The first residents were Rudolf II's guards and the goldsmiths came later; the evidence does not mention archers or craftsmen. 'Soft colors' contradicted 'brightly painted'. Kafka and Seifert added.",
+   "before": "Craftsmen, archers, and guards once lived in them. In later years, writers took rooms here too.",
+   "after": "Its tiny houses were built in the sixteenth century for the castle guards of Emperor Rudolph the Second. Goldsmiths lived here in the seventeenth century... In 1916 Franz Kafka's sister rented house number 22.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Golden_Lane",
+   "quote": "A sister of writer Franz Kafka rented the house number 22 in the summer of 1916"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Knights' tournaments and coronations in Vladislav Hall are confirmed in tier 2. Hall dates, architect and 16 m vault added.",
+   "before": "Long ago, knights rode horses up a wide staircase into this very room.",
+   "after": "The hall was large enough for knights to hold tournaments indoors. The Knight's Stairway was built wide enough for horses.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Vladislav_Hall",
+   "quote": "the 'Knight's Stairway' was built wide enough to accommodate horses"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "key_facts UNESCO chip is unverifiable in this session: enwiki does not state that the castle is inside the property and whc.unesco.org is unreachable. It is very likely true, but it is replaced with an evidenced cathedral chip.",
+   "before": "A UNESCO World Heritage site above the Vltava River.",
+   "after": "Saint Vitus Cathedral was begun in 1344 and finished in 1929.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Prague_Castle",
+   "quote": "In this period the St. Vitus Cathedral was finished on 28 September 1929."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Removed the reference to the app's own cathedral guide, which is not verifiable and could mislead. The cathedral paragraph is now concrete: 1344 foundation stone, Matthias of Arras, Peter Parler, 1929.",
+   "before": "We will explore it more fully in its own guide.",
+   "after": "Charles the Fourth laid its foundation stone in 1344.",
+   "evidence_url": "https://cs.wikipedia.org/wiki/Pražský_hrad",
+   "quote": "Roku 1344 Karel IV. ... základní kámen katedrály sv. Víta"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Purple or empty paragraphs rewritten plainly with facts: P4 ('read the building styles like layers in rock', 'Somehow the castle holds all these ages'), P10 (vague 'hard times'; now 1541 fire, 1618 defenestration, 1648 looting, Heydrich), P12 (no facts, 'watch the light move across the stone', 'The castle rewards...'; now St George, Royal Garden, Belvedere, Crown Jewels), P13 (two images). P1 personification 'watched over' changed to 'stood above'.",
+   "before": "It has watched over the city... You can read the building styles like layers in rock... The castle rewards those who slow down...",
+   "after": "plain factual sentences",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Chips replaced: the vague 'Spires of the great cathedral' and the unverified flag chip. 'Stone ribs' became an evidenced 'stone vault'. Added Knight's Stairway, Kafka's number 22 and Basilica of Saint George, all evidenced and visible today.",
+   "before": "Stone ribs spreading across the Old Royal Palace ceiling. / Spires of the great cathedral above the walls. / A flag flying when the president is in residence.",
+   "after": "The complex stone vault spanning the great Vladislav Hall. / The wide Knight's Stairway... / House number 22 on Golden Lane, where Franz Kafka wrote. / The Basilica of Saint George, the castle's oldest surviving church.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Vladislav_Hall",
+   "quote": "the construction of the complex stone vaulting system spanning 16m was a refined engineering feat"
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Buy tickets online to skip the longest entry lines' is an unverified entry rule (hrad.cz unreachable). 'Arrive near midday to watch the guard change' is an unverified schedule. Both are generalized into one official-site tip; a Royal Garden and Belvedere tip was added.",
+   "before": "Buy tickets online to skip the longest entry lines. / Arrive near midday to watch the guard change.",
+   "after": "Check the official castle website for tickets and guard ceremony details. / Walk through the Royal Garden to see the Belvedere summer palace.",
+   "evidence_url": "https://cs.wikipedia.org/wiki/Pražský_hrad",
+   "quote": "Ferdinand založil roku 1534 na severním předpolí hradu Královskou zahradu"
+  },
+  {
+   "check": "desc",
+   "severity": "hard",
+   "level": 2,
+   "detail": "insider_desc says Kafka 'lived' at number 22, but his sister rented it and he wrote there. 'Enter ... at dawn' is an unverified access-time tip. outside_desc says 'nine centuries', but the castle dates from the ninth century, so it is about eleven centuries; 'anchors the skyline' is a metaphor.",
+   "before": "insider: Enter through the third courtyard at dawn ... Franz Kafka briefly lived at number 22. / outside: spans nine centuries of architecture ... anchors the city's skyline",
+   "after": "see desc_patch",
+   "evidence_url": "https://en.wikipedia.org/wiki/Golden_Lane",
+   "quote": "Kafka used this house to write for approximately one year."
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Title matches the list item 'Prague Castle'. Chips: 5/5/4. estimated_duration_seconds (310) is stale; normalizeGuidePayload must recompute it, about 1140 words. The EN 'history' interest row has a similar Kafka 'rented' wording; it is listed, not changed. Translations el/fr/ru repeat the old text, so they need the level-2 rule.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 774,
+  "paragraphs": 13,
+  "sentences": 87,
+  "medianSentence": 9,
+  "over30": [],
+  "shareOver22": 0,
+  "commasPerSentence": 0.27586206896551724,
+  "flesch": 69,
+  "banned": [],
+  "paragraphWords": [
+   70,
+   70,
+   59,
+   59,
+   54,
+   71,
+   57,
+   55,
+   56,
+   53,
+   64,
+   45,
+   61
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "style_after": {
+  "words": 1140,
+  "paragraphs": 13,
+  "sentences": 110,
+  "medianSentence": 10,
+  "over30": [],
+  "shareOver22": 0,
+  "commasPerSentence": 0.2818181818181818,
+  "flesch": 65,
+  "banned": [],
+  "paragraphWords": [
+   77,
+   88,
+   96,
+   82,
+   98,
+   82,
+   82,
+   89,
+   102,
+   105,
+   74,
+   100,
+   65
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "cost_usd": 0.055
+}

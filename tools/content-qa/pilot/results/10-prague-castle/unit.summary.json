@@ -1,0 +1,6 @@
+{"n":10,"unit_key":"prague castle|","name":"Prague Castle","city":"Prague","qid":"Q193369","verdict":"FIXED (dry run)","reviewer":"confirm (minor: Royal Garden founder not in quoted evidence)",
+"text":{"patched":true,"level":2,"words":[774,1140],"gate1":"ok","examples":["founding 880 vs enwiki 870 vs cswiki 'after 885' → 'late ninth century'","Golden Lane 'craftsmen, archers' → built for Rudolf II's guards","insider_desc: Kafka 'lived' at No. 22 → his sister rented it, he wrote there","UNESCO/ticket/guard-schedule claims removed because hrad.cz and whc.unesco.org are unreachable from this environment (tier 3 blocked)"]},
+"duplicate":{"other_key":"castillo de praga|","choice":"keep prague castle|; point castillo de praga| to the patched payload"},
+"geo":{"coords":"kept — the old '190 km south' error is no longer present; stored pin within 1 km of wikidata/osm/enwiki","hours":"3 Google rows plausible"},
+"photos":{"slides_before":7,"final":2,"removed":["2 byte-identical hero duplicates","engraving","historical photo","historical print"],"shortage":"yes (2 < 3) — Commons 429 blocked the ladder; code bug fixed: shortage now judged on the final list"},
+"aliases":{"accepted":71,"overruled":["Hradschin / Hradcany / Hradchin / Χρατσάνι (Hradčany district)"],"fix":"judge now sees parent/location items as non-aliases"}}

@@ -305,5 +305,10 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
 
   const heroChanged = slides[0]?.verdict !== "keep";
   for (const s of slides.filter((x) => x.verdict !== "keep")) findings.push({ check: "photos", severity: s.verdict === "remove" ? "hard" : "info", level: s.verdict === "shrink" ? 0 : heroChanged && slides.indexOf(s) === 0 ? 2 : 1, detail: `${s.verdict}: ${s.file ?? s.blob} — ${s.reason ?? s.vision ?? ""}`, evidenceUrl: s.file ? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(s.file)}` : undefined, applied: written });
-  return { findings, costUsd, calls, audit: { slides, findings, costUsd, calls, written, shortage } };
+  // Shortage is judged on the FINAL list (after curator overrides, dedupe and size checks), not on the
+  // pre-override count (pilot: Prague Castle ended with 2 slides but shortage=false).
+  const finalCount = slides.filter((s) => ["keep", "add", "shrink"].includes(s.verdict) || (s.verdict === "unresolved" && !!s.blob && (s.reason ?? "").includes("bytes"))).length;
+  const finalShortage = finalCount < QA_CONFIG.photos.targetCount.min;
+  if (finalShortage && !shortage) findings.push({ check: "photos", severity: "soft", detail: `photo_shortage: ${finalCount} slide(s) in the final list` });
+  return { findings, costUsd, calls, audit: { slides, findings, costUsd, calls, written, shortage: finalShortage } };
 }
