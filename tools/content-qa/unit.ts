@@ -125,11 +125,34 @@ export async function buildUnit(seed: Seed): Promise<Unit> {
     else if (scope === "gallery") photos.gallery.push(p);
   }
 
+  // City for units whose seed key has none (the '' bucket — many app guides): an empty city broke
+  // city-qualified alias routes, the maps query and wrong-town checks (pilot 2026-12-14). Derive it from
+  // our own data first (classification rows, other key buckets), then Wikidata P131 (located in).
+  let city = seed.city;
+  if (!city) {
+    const fromCls = (clsRows as Array<{ city: string | null }>).map((c) => c.city).find((c) => !!c);
+    const keyCities = keys.map((k) => k.city).filter(Boolean);
+    const topKey = keyCities.sort((a, b) => keyCities.filter((x) => x === b).length - keyCities.filter((x) => x === a).length)[0];
+    city = fromCls || (topKey ? topKey.replace(/(^|[\s-])(\p{Ll})/gu, (_m: string, a: string, b: string) => a + b.toUpperCase()) : "");
+    if (!city && qid) {
+      // Climb "located in" until a city/town item (Abanotubani → Krtsanisi District → Tbilisi).
+      const CITYISH = new Set(["Q515", "Q1549591", "Q5119", "Q3957", "Q532", "Q1637706", "Q200250", "Q486972", "Q7930989", "Q15284"]);
+      let cur = await wdEntity(qid).catch(() => null);
+      for (let hop = 0; hop < 4 && cur && !city; hop++) {
+        const up = wdItemIds(cur, "P131")[0];
+        const ue = up ? await wdEntity(up).catch(() => null) : null;
+        if (!ue) break;
+        if (wdItemIds(ue, "P31").some((q) => CITYISH.has(q))) city = ue.labels?.en ?? "";
+        cur = ue;
+      }
+    }
+  }
+
   return {
     unitKey: seed.unit_key,
     qid,
     name: enPayload.title || seed.name,
-    city: seed.city,
+    city,
     country: seed.country,
     source: seed.source,
     priority: seed.priority,

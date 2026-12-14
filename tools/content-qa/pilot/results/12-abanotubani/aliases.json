@@ -1,0 +1,356 @@
+{
+ "unit_key": "abanotubani sulphur baths|",
+ "unit_text": "Abanotubani Sulphur Baths, Tbilisi",
+ "qid": "Q36985",
+ "qid_verdict": "KEEP Q36985 (Abanotubani, neighbourhood/district). Guide script covers the bath quarter as a whole. enwiki REST summary: wikibase_item Q36985, 'District in Tbilisi, Georgia'. No Wikidata item found for 'Tbilisi sulphur baths' as a whole. Q42618271 'Colorful Bath' (ka ჭრელი აბანო, Chreli Abano) is a single heritage bath inside the district (coords ~41.6875, 44.8107): a part, so not an alias.",
+ "dry_run": true,
+ "accepted": [
+  {
+   "alias": "Abanotubani",
+   "language": "en",
+   "source": "wikidata_label",
+   "alias_normalized": "abanotubani",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "აბანოთუბანი",
+   "language": "ka",
+   "source": "wikidata_label",
+   "alias_normalized": "აბანოთუბანი",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "Абанотубани",
+   "language": "ru",
+   "source": "wikidata_label",
+   "alias_normalized": "абанотубани",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "アバノツバニ",
+   "language": "ja",
+   "source": "wikidata_label",
+   "alias_normalized": "アバノツバニ",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "Абанотубані",
+   "language": "uk",
+   "source": "wikidata_label",
+   "alias_normalized": "абанотубані",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "אבאנותובני",
+   "language": "he",
+   "source": "wikidata_label",
+   "alias_normalized": "אבאנותובני",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "אבאנותובאני",
+   "language": "he",
+   "source": "wikidata_alias",
+   "alias_normalized": "אבאנותובאני",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "אבאנוטובני",
+   "language": "he",
+   "source": "wikidata_alias",
+   "alias_normalized": "אבאנוטובני",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "אבאנוטובאני",
+   "language": "he",
+   "source": "wikidata_alias",
+   "alias_normalized": "אבאנוטובאני",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "אבנוטובאני",
+   "language": "he",
+   "source": "wikidata_alias",
+   "alias_normalized": "אבנוטובאני",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "آبانوتوبانی",
+   "language": "fa",
+   "source": "wikidata_label",
+   "alias_normalized": "آبانوتوبانی",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "Абанатубані",
+   "language": "be",
+   "source": "wikidata_label",
+   "alias_normalized": "абанатубані",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  },
+  {
+   "alias": "Աբանոթուբանի",
+   "language": "hy",
+   "source": "wikidata_label",
+   "alias_normalized": "աբանոթուբանի",
+   "qid": "Q36985",
+   "bucket": "bare",
+   "curator_note": "cli flagged ambiguous (district vs baths); overridden: a label/alias of Q36985 itself, no other real place carries it, not generic"
+  }
+ ],
+ "city_only": [
+  {
+   "alias": "Тбилисские серные бани",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "alias_normalized": "тбилисские серные бани",
+   "qid": "Q36985",
+   "bucket": "city_only",
+   "curator_note": "generic description (type word + Tbilisi / bath quarter): never bare; city-qualified form needs unit city, which is empty"
+  },
+  {
+   "alias": "Тбилисская баня",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "alias_normalized": "тбилисская баня",
+   "qid": "Q36985",
+   "bucket": "city_only",
+   "curator_note": "generic description (type word + Tbilisi / bath quarter): never bare; city-qualified form needs unit city, which is empty"
+  },
+  {
+   "alias": "Бани Тбилиси",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "alias_normalized": "бани тбилиси",
+   "qid": "Q36985",
+   "bucket": "city_only",
+   "curator_note": "generic description (type word + Tbilisi / bath quarter): never bare; city-qualified form needs unit city, which is empty"
+  },
+  {
+   "alias": "Тбилисские бани",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "alias_normalized": "тбилисские бани",
+   "qid": "Q36985",
+   "bucket": "city_only",
+   "curator_note": "generic description (type word + Tbilisi / bath quarter): never bare; city-qualified form needs unit city, which is empty"
+  },
+  {
+   "alias": "Банный квартал",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "alias_normalized": "банныи квартал",
+   "qid": "Q36985",
+   "bucket": "city_only",
+   "curator_note": "generic description (type word + Tbilisi / bath quarter): never bare; city-qualified form needs unit city, which is empty"
+  }
+ ],
+ "rejected": [],
+ "counts": {
+  "accepted": 13,
+  "bare": 13,
+  "city_only": 5,
+  "rejected": 0
+ },
+ "collisions": [],
+ "duplicate_guides": [
+  "Abanotubani (Sulphur Baths District)|",
+  "Abanotubani (Sulphur Baths)|",
+  "Sulfur Baths|"
+ ],
+ "cli_output": {
+  "accepted": [
+   {
+    "alias": "Abanotubani",
+    "aliasNormalized": "abanotubani",
+    "language": "en",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Direct English label for the place, but 'Abanotubani' alone is generic and could refer to the broader district or neighborhood rather than specifically the baths"
+   },
+   {
+    "alias": "აბანოთუბანი",
+    "aliasNormalized": "აბანოთუბანი",
+    "language": "ka",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Georgian label for the place, but could ambiguously refer to the district/neighborhood as well"
+   },
+   {
+    "alias": "Абанотубани",
+    "aliasNormalized": "абанотубани",
+    "language": "ru",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Russian transliteration of the name, but similarly ambiguous between the baths and the broader area"
+   },
+   {
+    "alias": "Тбилисские серные бани",
+    "aliasNormalized": "тбилисские серные бани",
+    "language": "ru",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": false,
+    "reason": null
+   },
+   {
+    "alias": "Тбилисская баня",
+    "aliasNormalized": "тбилисская баня",
+    "language": "ru",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": false,
+    "reason": null
+   },
+   {
+    "alias": "Бани Тбилиси",
+    "aliasNormalized": "бани тбилиси",
+    "language": "ru",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": false,
+    "reason": null
+   },
+   {
+    "alias": "Тбилисские бани",
+    "aliasNormalized": "тбилисские бани",
+    "language": "ru",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": false,
+    "reason": null
+   },
+   {
+    "alias": "Банный квартал",
+    "aliasNormalized": "банныи квартал",
+    "language": "ru",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Russian: 'Bath Quarter' - refers to the area, could ambiguously mean the district/neighborhood rather than the specific baths"
+   },
+   {
+    "alias": "アバノツバニ",
+    "aliasNormalized": "アバノツバニ",
+    "language": "ja",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Japanese katakana transliteration of Abanotubani, with same ambiguity as the base name"
+   },
+   {
+    "alias": "Абанотубані",
+    "aliasNormalized": "абанотубані",
+    "language": "uk",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Ukrainian transliteration of the name, ambiguous like other generic forms"
+   },
+   {
+    "alias": "אבאנותובני",
+    "aliasNormalized": "אבאנותובני",
+    "language": "he",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Hebrew transliteration of Abanotubani, ambiguous like other generic forms"
+   },
+   {
+    "alias": "אבאנותובאני",
+    "aliasNormalized": "אבאנותובאני",
+    "language": "he",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Hebrew variant transliteration, same ambiguity as other generic forms"
+   },
+   {
+    "alias": "אבאנוטובני",
+    "aliasNormalized": "אבאנוטובני",
+    "language": "he",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Hebrew variant transliteration, same ambiguity"
+   },
+   {
+    "alias": "אבאנוטובאני",
+    "aliasNormalized": "אבאנוטובאני",
+    "language": "he",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Hebrew variant transliteration, same ambiguity"
+   },
+   {
+    "alias": "אבנוטובאני",
+    "aliasNormalized": "אבנוטובאני",
+    "language": "he",
+    "source": "wikidata_alias",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Hebrew variant with slightly different transliteration, may be less standard but refers to same place with same ambiguity"
+   },
+   {
+    "alias": "آبانوتوبانی",
+    "aliasNormalized": "آبانوتوبانی",
+    "language": "fa",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Persian transliteration of Abanotubani, ambiguous like other generic forms"
+   },
+   {
+    "alias": "Абанатубані",
+    "aliasNormalized": "абанатубані",
+    "language": "be",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Belarusian transliteration of Abanotubani, ambiguous like other forms"
+   },
+   {
+    "alias": "Աբանոթուբանի",
+    "aliasNormalized": "աբանոթուբանի",
+    "language": "hy",
+    "source": "wikidata_label",
+    "accepted": true,
+    "ambiguous": true,
+    "reason": "ambiguous (city-qualified only): Armenian transliteration of Abanotubani, ambiguous like other generic forms"
+   }
+  ],
+  "rejected": [],
+  "findings": [],
+  "costUsd": 0.00981
+ },
+ "cost_usd": 0.00981
+}
