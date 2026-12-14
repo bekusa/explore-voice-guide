@@ -1,0 +1,47 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 41.03416667,
+   "lng": 28.97888889
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 41.03416667,
+    "lng": 28.97888889
+   },
+   "osm": null,
+   "enwiki": {
+    "lat": 41.03416667,
+    "lng": 28.97888889
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 250,
+  "osmBoundsUsed": false,
+  "osmVia": "none",
+  "wikidataPrecisionKm": 0.03,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 2,
+  "wrong": [],
+  "ok": [
+   "istiklal street|",
+   "istiklal street|turkey"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Istiklal Street, istanbul"
+}

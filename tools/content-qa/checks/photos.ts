@@ -154,9 +154,14 @@ async function sizeCheck(slides: Slide[], sas: string | null, findings: Finding[
     const h = { ok: true, bytes: buf.length, type };
     const hash = createHash("md5").update(buf).digest("hex");
     const twin = byMd5.get(hash);
-    if (twin) { s.verdict = "remove"; s.reason = `byte-identical duplicate of ${twin.blob}`; continue; }
+    if (twin) { s.verdict = "remove"; s.reason = twin.blob === s.blob ? "same blob listed twice (single + gallery)" : `byte-identical duplicate of ${twin.blob}`; continue; }
     byMd5.set(hash, s);
     const blobWidth = imageWidth(buf);
+    // Near-identical re-encodes (pilot: 593,551 B vs 593,499 B, same picture, different md5): same
+    // width and byte size within 0.1% → duplicate. A cheap stand-in for a perceptual hash.
+    const near = slides.find((o) => o !== s && o.bytes && (o as any).blobWidth === blobWidth && Math.abs(o.bytes - buf!.length) / o.bytes < 0.001 && o.verdict !== "remove");
+    if (near && blobWidth) { s.verdict = "remove"; s.reason = `near-identical copy of ${near.blob} (same width, bytes within 0.1%)`; continue; }
+    (s as any).blobWidth = blobWidth;
     s.bytes = h.bytes;
     const isGoogle = (s.source ?? "").includes("googleusercontent") || (s.source ?? "").includes("googleapis");
     if (isGoogle || !s.file) { if (h.bytes > QA_CONFIG.photos.shrink.minBytes && !s.file) { s.verdict = "unresolved"; s.reason = `>${QA_CONFIG.photos.shrink.minBytes} bytes, no Wikimedia source`; } continue; }
