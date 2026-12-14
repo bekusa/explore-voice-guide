@@ -8,7 +8,7 @@
  *   npx tsx tools/content-qa/cli.ts factcheck <unit_key>            → factcheck.json (factory gate3)
  *   npx tsx tools/content-qa/cli.ts style <unit_key>                → style.json (metrics only)
  *   npx tsx tools/content-qa/cli.ts gate1 <payload.json> [name]     → gate1 result
- *   npx tsx tools/content-qa/cli.ts coords <unit_key> | hours <unit_key>   → TODO (checks/index.ts stubs)
+ *   npx tsx tools/content-qa/cli.ts coords|hours|geo <unit_key>      → geo.json (checks/geo.ts, sections G+F, detection only)
  *
  * Output files land in $QA_SCRATCH (default ./.qa-scratch/<unit_key>/) and are also printed as JSON.
  */
@@ -82,6 +82,6 @@ switch (cmd) {
   case "factcheck": { const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await getEvidence(u.qid, u.wiki.enTitle ?? u.name); if (!ev) throw new Error("no evidence"); out("factcheck.json", await factCheck(u.name, u.city, u.enPayload, ev)); break; }
   case "style": { const u = await unitFromArgs(); out("style.json", styleMetrics(u.enPayload.script)); break; }
   case "gate1": { const payload = JSON.parse(readFileSync(key, "utf8")); console.log(JSON.stringify(gate1Guide(payload, rest[0] ?? payload.title ?? ""), null, 1)); break; }
-  case "coords": case "hours": console.log(JSON.stringify({ todo: `${cmd}: implement checks/${cmd}.ts per prompt section ${cmd === "coords" ? "G" : "F"}; see checks/index.ts` })); break;
+  case "coords": case "hours": case "geo": { const u = await unitFromArgs(); const { runGeo } = await import("./checks/geo"); const r = await runGeo(u); out("geo.json", { action: r.coords.action, level: r.coords.level, ...r }); break; }
   default: console.log("commands: unit | aliases | photos [--write] [--overrides f] | evidence | factcheck | style | gate1 <payload.json> [name] | coords | hours");
 }

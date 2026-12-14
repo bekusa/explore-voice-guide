@@ -26,8 +26,9 @@ export const identity: Check = notImplemented("identity");
 export const facts: Check = notImplemented("facts");
 export const style: Check = notImplemented("style");
 export const chips: Check = notImplemented("look_for");
-export const hours: Check = notImplemented("hours");
-export const coords: Check = notImplemented("coords");
+import { runGeo } from "./geo";
+export const coords: Check = async (u) => { const r = await runGeo(u); return { findings: r.findings.filter((f) => f.check === "coords"), verdictHint: r.verdictHint, costUsd: 0, calls: 0 }; };
+export const hours: Check = async (u) => { const r = await runGeo(u); return { findings: r.findings.filter((f) => f.check === "hours"), costUsd: 0, calls: 0 }; };
 export const consistency: Check = notImplemented("consistency");
 
 /** Text checks run in order; each may depend on the previous patch. */

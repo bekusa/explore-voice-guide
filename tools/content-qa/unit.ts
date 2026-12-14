@@ -24,7 +24,7 @@ export type Seed = { unit_key: string; qid: string | null; name: string; city: s
 /** Wikidata classes that imply a larger footprint (coordinate and hours thresholds). */
 const NATURE = new Set(["Q8502", "Q23397", "Q46831", "Q150784", "Q39816", "Q4421", "Q46169", "Q34763", "Q23442", "Q355304", "Q40080"]); // mountain, lake, mountain range, canyon, valley, forest, national park, peninsula, river, strait, beach
 const DISTRICT = new Set(["Q7444", "Q123705", "Q22698", "Q11315", "Q1549591", "Q1348006"]); // old town, neighbourhood, park, shopping mall, big city square, promenade
-const SITE = new Set(["Q839954", "Q16560", "Q44539", "Q24398318", "Q12280", "Q1081138", "Q1497364", "Q57821", "Q33506"]); // archaeological site, palace, temple complex, religious complex, bridge, historic site, building complex, fortification, museum(large)
+const SITE = new Set(["Q839954", "Q16560", "Q44539", "Q24398318", "Q12280", "Q1081138", "Q1497364", "Q57821", "Q33506", "Q23413", "Q42948", "Q1785071", "Q91122", "Q20034791", "Q44613", "Q15661340"]); // + castle, wall, fort, castle complex, citadel/fortress, monastery, ancient city // archaeological site, palace, temple complex, religious complex, bridge, historic site, building complex, fortification, museum(large)
 
 export function sizeClassOf(instanceOf: string[]): Unit["sizeClass"] {
   if (instanceOf.some((q) => NATURE.has(q))) return "nature";
