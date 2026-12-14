@@ -212,9 +212,12 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
   // 9: fill up to the target from the ladder, best first (QID-tied, wide, recent, quality cats).
   let kept = slides.filter((s) => s.verdict === "keep");
   if (kept.length < QA_CONFIG.photos.targetCount.min) {
-    const have = new Set(kept.map((s) => s.file));
+    // Normalised names of EVERY slide already seen (kept or not): "Upper_Duden_Falls.jpg" and
+    // "Upper Duden Falls.jpg" are one Commons file (pilot 2026-12-14 re-added the hero as a candidate).
+    const nf = (f: string | null | undefined) => (f ?? "").replace(/_/g, " ").trim().toLowerCase();
+    const have = new Set(slides.map((s) => nf(s.file)).filter(Boolean));
     const ranked = [...cands.values()]
-      .filter((i) => !have.has(i.file) && !metadataVerdict(i, false))
+      .filter((i) => !have.has(nf(i.file)) && !metadataVerdict(i, false))
       .sort((a, b) => Number(/Quality images|Featured pictures|Valued images/.test(b.categories.join())) - Number(/Quality images|Featured pictures|Valued images/.test(a.categories.join())) || (yearOf(b.date) ?? 0) - (yearOf(a.date) ?? 0) || b.width - a.width);
     for (const info of ranked) {
       if (kept.length >= QA_CONFIG.photos.targetCount.max) break;

@@ -1,0 +1,185 @@
+{
+ "unit_key": "duden waterfall|",
+ "slides_before": 1,
+ "slides_after_proposed": 4,
+ "hero_today": "Upper_Duden_Falls.jpg",
+ "hero_would_change": false,
+ "slides": [
+  {
+   "file": "Upper_Duden_Falls.jpg",
+   "verdict": "keep",
+   "reason": "hero; modern, clear, rainbow; Upper falls though guide is Lower; blob 1013913 B, 1280px wide, would shrink",
+   "viewed": true
+  },
+  {
+   "file": "Düden şelale denize dökülme.jpg",
+   "verdict": "add",
+   "reason": "Lower falls into sea (matches guide); 8840x3632 panorama; vision only, thumbnail fetch 429",
+   "viewed": false
+  },
+  {
+   "file": "Düden river, Antalya, Turkey, 2023.jpg",
+   "verdict": "add",
+   "reason": "modern photo per vision; thumbnail fetch 429",
+   "viewed": false
+  },
+  {
+   "file": "Yukarı düden şelalesi.jpg",
+   "verdict": "add",
+   "reason": "Upper falls, modern per vision; thumbnail fetch 429",
+   "viewed": false
+  },
+  {
+   "file": "Düden waterfall cycling road.jpg",
+   "verdict": "reject",
+   "reason": "vision other_place; not viewed",
+   "viewed": false
+  },
+  {
+   "file": "Upper Duden Falls.jpg (candidate)",
+   "verdict": "reject",
+   "reason": "duplicate of current hero (same file, name differs by _ vs space; code bug)",
+   "viewed": true
+  }
+ ],
+ "base": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/1fde857d6ce466c92eec640a6385e3ffcc45744c.jpg",
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Upper_Duden_Falls.jpg/1280px-Upper_Duden_Falls.jpg",
+   "file": "Upper_Duden_Falls.jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "shrink",
+   "info": {
+    "file": "Upper Duden Falls.jpg",
+    "width": 2669,
+    "height": 3737,
+    "date": "2011-12-04 21:33:27",
+    "author": "Saffron Blaze",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "Files with coordinates missing SDC location of creation",
+     "Quality images",
+     "Quality images by Saffron Blaze",
+     "Quality images missing SDC depicts",
+     "Quality images missing SDC inception",
+     "Self-published work",
+     "Taken with Nikon D700"
+    ]
+   },
+   "year": 2011,
+   "vision": "modern_photo_of_subject",
+   "bytes": 1013913,
+   "reason": "would shrink 1013913 B"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Upper_Duden_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Upper Duden Falls.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Upper Duden Falls.jpg",
+    "width": 2669,
+    "height": 3737,
+    "date": "2011-12-04 21:33:27",
+    "author": "Saffron Blaze",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "Files with coordinates missing SDC location of creation",
+     "Quality images",
+     "Quality images by Saffron Blaze"
+    ]
+   },
+   "verdict": "add",
+   "year": 2011,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/D%C3%BCden_river%2C_Antalya%2C_Turkey%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Düden river, Antalya, Turkey, 2023.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Düden river, Antalya, Turkey, 2023.jpg",
+    "width": 2596,
+    "height": 3854,
+    "date": "2026-08-27",
+    "author": "Zmaragdinae Caeruleum",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/D%C3%BCden_waterfall_cycling_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Düden waterfall cycling road.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Düden waterfall cycling road.jpg",
+    "width": 1530,
+    "height": 2040,
+    "date": "31.01.2026",
+    "author": "Süheylam",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "rejected",
+   "year": 2026,
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/D%C3%BCden_%C5%9Felale_denize_d%C3%B6k%C3%BClme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Düden şelale denize dökülme.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Düden şelale denize dökülme.jpg",
+    "width": 8840,
+    "height": 3632,
+    "date": "2023-04-22 16:52:38",
+    "author": "Mdemirci2507",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2023,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Yukar%C4%B1_d%C3%BCden_%C5%9Felalesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Yukarı düden şelalesi.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Yukarı düden şelalesi.jpg",
+    "width": 2713,
+    "height": 3616,
+    "date": "2022-09-12 14:17:50",
+    "author": "Hsandemr",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2022,
+   "vision": "modern_photo_of_subject"
+  }
+ ],
+ "would_shrink": 1,
+ "shortage": false,
+ "all_kept_viewed": false,
+ "cost_usd": 0.115319,
+ "unresolved": [
+  "3 candidates not viewed due to Commons 429; order: hero first, sea panorama second suggested"
+ ]
+}
