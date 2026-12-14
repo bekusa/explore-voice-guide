@@ -96,7 +96,8 @@ export async function runGeo(u: Unit): Promise<GeoResult> {
   const p625v = ent ? claimValues(ent, "P625")[0] : null;
   const precKm = p625v?.precision ? Number(p625v.precision) * 111 : 0; // 0.01° ≈ 1.1 km
   const p402 = ent ? (claimValues(ent, "P402")[0] as string | undefined) ?? null : null;
-  const cityDisp = u.city || u.keys.find((k) => k.city)?.city || u.classifications.find((c) => c.city)?.city || "";
+  const titleCase = (s: string) => s.replace(/(^|[\s-])(\p{Ll})/gu, (_m, a, b) => a + b.toUpperCase());
+  const cityDisp = u.city || u.classifications.find((c) => c.city)?.city || titleCase(u.keys.find((k) => k.city)?.city ?? "");
   let osm = u.qid ? await osmWithBounds(u.qid) : [];
   let osmVia = "overpass";
   if (u.qid && !osm.length) { osm = await osmViaNominatim(u.qid, p402, [u.wiki.enTitle ?? u.name, u.name], cityDisp); osmVia = "nominatim"; }

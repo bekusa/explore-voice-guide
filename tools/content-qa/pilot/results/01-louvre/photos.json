@@ -1,0 +1,290 @@
+{
+ "unit_key": "louvre|",
+ "slides_before": 11,
+ "slides_after_proposed": 6,
+ "written": false,
+ "hero_changed": true,
+ "removed": [
+  {
+   "file": "Sainte_Chapelle_-_Upper_level_1.jpg",
+   "reason": "vision: other_place"
+  },
+  {
+   "file": "Le_sacre_coeur.jpg",
+   "reason": "vision: other_place"
+  },
+  {
+   "file": "Arc_de_Triomphe,_Paris_21_October_2010.jpg",
+   "reason": "vision: other_place"
+  },
+  {
+   "file": "/e81451dc6408c67a8a75e3b45fe410a8d8d16015.jpg",
+   "reason": "duplicate of slide 3 (byte-identical md5 c243f55e, 63663 B)"
+  },
+  {
+   "file": "/b4738be6c17b492e7289e67fbb4dd7c5ef1e4414.jpg",
+   "reason": "duplicate of slide 3 (byte-identical md5 c243f55e, 63663 B)"
+  },
+  {
+   "file": "/f0ef8256c9567bc64dd97806bd08adf5f1c8bba4.jpg",
+   "reason": "duplicate of slide 3 (byte-identical md5 c243f55e, 63663 B)"
+  }
+ ],
+ "added": [],
+ "would_shrink": [
+  {
+   "file": "Galerie_d'Apollon_(Louvre).jpg",
+   "bytes_before": 519810
+  }
+ ],
+ "shortage": false,
+ "unresolved": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png (PNG 784772 B, Google source, cannot shrink; kept as proven)"
+ ],
+ "cost_usd": 0.15851699999999996,
+ "proposed_order": [
+  2,
+  5,
+  3,
+  9,
+  10,
+  4
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d8f6ff5f7764bfb551e9f071e1a9690bd99da625.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sainte_Chapelle_-_Upper_level_1.jpg",
+   "file": "Sainte_Chapelle_-_Upper_level_1.jpg",
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "info": {
+    "file": "Sainte Chapelle - Upper level 1.jpg",
+    "width": 989,
+    "height": 1961,
+    "date": "2005-10-14",
+    "author": "Didier B (Sam67fr)",
+    "licence": "CC BY-SA 2.5",
+    "categories": [
+     "CC-BY-SA-2.5",
+     "Curved structures",
+     "Sainte-Chapelle (Upper chapel)",
+     "Self-published work",
+     "Taken with Konica Minolta Dynax 5D"
+    ]
+   },
+   "year": 2005,
+   "vision": "other_place",
+   "reason": "vision: other_place",
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/d8f6ff5f7764bfb551e9f071e1a9690bd99da625.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/3ee7a6d916d53d5d519eba349665c54538b28d1b.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Le_sacre_coeur.jpg",
+   "file": "Le_sacre_coeur.jpg",
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "info": {
+    "file": "Le sacre coeur.jpg",
+    "width": 2304,
+    "height": 2598,
+    "date": "2011-10-23",
+    "author": "Tonchino",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "South facade of the Basilique du Sacré-Cœur de Montmartre",
+     "Taken with Pentax Optio M20"
+    ]
+   },
+   "year": 2011,
+   "vision": "other_place",
+   "reason": "vision: other_place",
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/3ee7a6d916d53d5d519eba349665c54538b28d1b.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/78c6f67576f4a680223862f53ce04994544748ef.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZPWU8xg9ILawhHvp8DssdamwEqJHAJgU98Qkp1ZinegK_jEGapngj-Pc4DpcKEUJmfvalgNvk9YBmQAGmp3nPbsHA6GRnS9eW3nfQ-FsW-pa8Zp2Y7wLG_cEH49aH_aGgNk3XGpt6I0a01zPH8=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "bytes": 63663,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/78c6f67576f4a680223862f53ce04994544748ef.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d715ed4d4840720e6b80818b4eb19c1af0965454.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Galerie_d%27Apollon_%28Louvre%29.jpg/3840px-Galerie_d%27Apollon_%28Louvre%29.jpg",
+   "file": "Galerie_d'Apollon_(Louvre).jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "shrink",
+   "info": {
+    "file": "Galerie d'Apollon (Louvre).jpg",
+    "width": 7507,
+    "height": 5504,
+    "date": "2024-01-29 09:54:00",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "categories": [
+     "CC-Zero",
+     "Galerie d'Apollon (Louvre)",
+     "Images from Paris Project",
+     "Media created with Nikon Z7ii provided by the Quebec WikiClub",
+     "Musée du Louvre by Wilfredor",
+     "Next FP Nominations by Wilfredor",
+     "Next VI Nominations by Wilfredor",
+     "Philibert Delorme"
+    ]
+   },
+   "year": 2024,
+   "vision": "modern_photo_of_subject",
+   "bytes": 519810,
+   "reason": "would shrink 519810 B",
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/d715ed4d4840720e6b80818b4eb19c1af0965454.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/f5d0a8e50aa7716e20d3d74af522ab2014523045.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Arc_de_Triomphe%2C_Paris_21_October_2010.jpg/3840px-Arc_de_Triomphe%2C_Paris_21_October_2010.jpg",
+   "file": "Arc_de_Triomphe,_Paris_21_October_2010.jpg",
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "info": {
+    "file": "Arc de Triomphe, Paris 21 October 2010.jpg",
+    "width": 4192,
+    "height": 3168,
+    "date": "2010-10-21 14:27:35",
+    "author": "Jiuguang Wang",
+    "licence": "CC BY-SA 2.0",
+    "categories": [
+     "2010 photographs of Paris",
+     "CC-BY-SA-2.0",
+     "Files with coordinates missing SDC location of creation (48° N, 2° E)",
+     "Flickr images uploaded by Flickr upload bot",
+     "Front left views of the Arc de Triomphe de l'Étoile in the 2010s",
+     "October 2010 in Paris",
+     "Quality images of Arc de Triomphe de l'Étoile",
+     "Taken with Canon EOS 500D"
+    ]
+   },
+   "year": 2010,
+   "vision": "other_place",
+   "reason": "vision: other_place",
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/f5d0a8e50aa7716e20d3d74af522ab2014523045.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZMelKMza4_5fXfgcW9X5MaepYkZWoN_izjZgfTFr7Olu7Ww_vgfhb95jcqz_DSDP71Ur6QUnduD9RWdsfni6XuLJa20Ze31N5AZi31SHyw3mZ6WW8MR_c2qNPoPRx5YuG_BL5aCBhgZp9oQKLE=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "unresolved",
+   "vision": "modern_photo_of_subject",
+   "bytes": 784772,
+   "reason": ">400000 bytes, no Wikimedia source",
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/e81451dc6408c67a8a75e3b45fe410a8d8d16015.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZNeBYHS06ZjKJqgRKUWPSVEEiduC615tu8Pjw0ebJrNnfkxWPpRnMh9lzHpEU2DDPI6pZTOwT9fxT8mwNAdiMId7WKCv8J-cjobEpuHmj87CfDjHaqSAcrMmT1Yiy-aUqrmCPTdxDXhS4jYjJk=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "bytes": 63663,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/e81451dc6408c67a8a75e3b45fe410a8d8d16015.jpg",
+   "reason": "duplicate of slide 3 (byte-identical md5 c243f55e, 63663 B)"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/b4738be6c17b492e7289e67fbb4dd7c5ef1e4414.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZOnW3ITp-1mF-VG3cGZevv0qjSOICkVQAuyaQ7pS2jEEugRlO-8njDPbg_qeGnBTxrFq5CITPYY8A88F5yM1yfyaoz-ekdZdKv8Wa2dpcAhX8BPII8zE0cOGA8KfZKffpiTgOarneCXS_jmC6Q=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "bytes": 63663,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/b4738be6c17b492e7289e67fbb4dd7c5ef1e4414.jpg",
+   "reason": "duplicate of slide 3 (byte-identical md5 c243f55e, 63663 B)"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/f0ef8256c9567bc64dd97806bd08adf5f1c8bba4.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZOeeYpiwfo6z1lgNDSz8iSWBa1080O6ZVthQqirbJCwV4n1KpHgIRhwKuNAMbur6abBUQaK1pkrNC3rfSgVRsNM_q7OkkjMdjCWyic-eD4SBxfSn9A0Tmoj3UzVQ96gqhvfywIG6f8PYaJEdZQ=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "bytes": 63663,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/f0ef8256c9567bc64dd97806bd08adf5f1c8bba4.jpg",
+   "reason": "duplicate of slide 3 (byte-identical md5 c243f55e, 63663 B)"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/5d2f8e6d9b3e803cbb47bbe08d7a9a837ad51b4c.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjDmhMAmMd5hxGNnR2HfrvQ2hNuV6eMNQmslrxL8_ct7Ca4UYSH9lmTOzq50Jge7Gq7vXNa5AnsA7essWVAS-1JSkiiG9D0NSf4RvKJ8Q8U4VBgTtPU_op07_hrO7YsiV9MpMVqUFz4Urq3wOLA=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "bytes": 63259,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/5d2f8e6d9b3e803cbb47bbe08d7a9a837ad51b4c.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d3a79c5cc1ca164d242001cfcd1e9f82b042c39c.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "bytes": 64053,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/d3a79c5cc1ca164d242001cfcd1e9f82b042c39c.jpg"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 2,
+   "detail": "remove: Sainte_Chapelle_-_Upper_level_1.jpg — vision: other_place",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Le_sacre_coeur.jpg — vision: other_place",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 0,
+   "detail": "shrink: Galerie_d'Apollon_(Louvre).jpg — would shrink 519810 B",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Galerie_d'Apollon_(Louvre).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Arc_de_Triomphe,_Paris_21_October_2010.jpg — vision: other_place",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe%2C_Paris_21_October_2010.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "unresolved: https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png — >400000 bytes, no Wikimedia source",
+   "applied": false
+  }
+ ]
+}

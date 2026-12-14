@@ -1,0 +1,6 @@
+{"unit_key":"louvre|","confirm":false,"flip_to":"REVIEW","problems":[
+{"kind":"photo","detail":"Kept slide https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png (listed 'unresolved, kept as proven') shows the Musee d'Orsay interior (former station hall with clock), not the Louvre. Remove it.","evidence_url":"https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay"},
+{"kind":"photo","detail":"Kept slides 78c6f676...jpg and 5d2f8e6d...jpg are the same night photo of the glass pyramid (different md5, same image); keep only one.","evidence_url":""},
+{"kind":"contract","detail":"Text passes gate1 (1184 words, 13 paragraphs, chips 5/4/4, no hard or soft flags) and style (median sentence 9, Flesch 68). No contract problem.","evidence_url":""},
+{"kind":"fact","detail":"All applied text changes are supported by their quotes (Charles V 14th century, Venus de Milo discovery and uncertain arm position, Hammurabi 'appears to show', Louvre naming sentence); no correct fact dropped. WWII Chambord/Valencay/1946 details were not re-opened.","evidence_url":"https://en.wikipedia.org/wiki/Louvre"}
+],"cost_usd":0.0}
