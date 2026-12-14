@@ -14,7 +14,7 @@ import { runClaude } from "../content-factory/transport";
 import { slugify } from "../content-factory/publish";
 import { QA_CONFIG } from "./config";
 import { db, DRY_RUN, inList, selectAll } from "./db";
-import { wdEntity, wpRedirectsTo, wpSummary, sparql } from "./wiki";
+import { wdEntity, wdItemIds, wpRedirectsTo, wpSummary, sparql } from "./wiki";
 import type { AliasRecord, CheckResult, Finding, Unit } from "./types";
 
 const GENERIC = new Set(["old town", "old city", "cathedral", "castle", "fortress", "church", "mosque", "museum", "palace", "bridge", "tower", "square", "park", "garden", "beach", "market", "bazaar", "monastery", "temple", "lighthouse", "harbour", "harbor", "port", "lake", "river", "waterfall", "mountain", "national park", "city hall", "town hall", "main square", "central park", "botanical garden", "zoo", "aquarium", "opera house", "theatre", "theater", "library", "university", "stadium", "grand bazaar", "sulphur baths", "baths"]);
@@ -104,7 +104,7 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
   // AI judge: same item? not a part/parent/other place? Haiku first, Sonnet on reject/unsure.
   const toJudge = cands.filter((a) => !a.reason || a.ambiguous);
   if (toJudge.length) {
-    const system = "You judge whether each candidate name refers to EXACTLY the same place as the reference (same Wikidata item): not a part of it, not its parent complex or city, not a namesake elsewhere. " +
+    const system = "You judge whether each candidate name refers to EXACTLY the same place as the reference (same Wikidata item): not a part of it, not its parent complex, district or city (reference.parent_or_location_items_NOT_aliases lists them in several languages — any form of those names is same_place=false), not a namesake elsewhere. " +
       "Also set ambiguous=true when a traveller typing this name alone could plausibly mean ANOTHER real place: generic dedications or descriptions shared by many sites (e.g. 'Church of Saint Sophia', 'Great Church', 'Old Town', 'Grand Mosque', a translated 'Saint Sophia Cathedral'), or a name that is the main name of a different well-known place, or a name a traveller could reasonably mean for one of reference.other_places_in_app_with_similar_names (e.g. a translated 'Pergamon Museum' that equally reads as a museum in Bergama). A name that only this place is known by is not ambiguous. Answer strictly in JSON.";
     const user = JSON.stringify({ reference: { qid: unit.qid, name: unit.name, city: unit.city, description: unit.wiki.description, enTitle: unit.wiki.enTitle }, candidates: toJudge.map((a) => ({ alias: a.alias, language: a.language, source: a.source })) });
     const schema = { type: "object", properties: { verdicts: { type: "array", items: { type: "object", properties: { alias: { type: "string" }, same_place: { type: "boolean" }, confidence: { type: "number" }, ambiguous: { type: "boolean" }, reason: { type: "string" } }, required: ["alias", "same_place", "confidence", "ambiguous"] } } }, required: ["verdicts"] };
@@ -119,7 +119,18 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
       const rows = await db.select<{ name: string; city: string }>("qa_units", `select=name,city&name=ilike.*${encodeURIComponent(w)}*&unit_key=neq.${encodeURIComponent(unit.unitKey)}&limit=12`).catch(() => []);
       for (const r of rows) namesakes.push(r.city ? `${r.name} (${r.city})` : r.name);
     }
-    const ref = { qid: unit.qid, name: unit.name, city: unit.city, description: unit.wiki.description, enTitle: unit.wiki.enTitle, other_places_in_app_with_similar_names: [...new Set(namesakes)].slice(0, 15) };
+    // Parent / location items (P361 part of, P131 located in, P276 location) with their labels in
+    // several languages (pilot: "Hradschin", "Hradcany" — the Hradčany district — passed for Prague Castle).
+    const parents: string[] = [];
+    if (unit.qid) {
+      const self = await wdEntity(unit.qid).catch(() => null);
+      const ids = self ? [...new Set(["P361", "P131", "P276"].flatMap((p) => wdItemIds(self, p)))].slice(0, 4) : [];
+      for (const id of ids) {
+        const pe = await wdEntity(id).catch(() => null);
+        if (pe) parents.push([...new Set(["en", "de", "es", "fr", "ru", "el", "tr", "ka"].map((l) => pe.labels[l]).filter(Boolean))].join(" / "));
+      }
+    }
+    const ref = { qid: unit.qid, name: unit.name, city: unit.city, description: unit.wiki.description, enTitle: unit.wiki.enTitle, other_places_in_app_with_similar_names: [...new Set(namesakes)].slice(0, 15), parent_or_location_items_NOT_aliases: parents };
     const judgeBatch = async (model: string, batch: AliasRecord[]) => {
       const r = await runClaude({ system, user: JSON.stringify({ reference: ref, candidates: batch.map((a) => ({ alias: a.alias, language: a.language, source: a.source })) }), model, jsonSchema: schema, maxBudgetUsd: QA_CONFIG.maxBudgetPerCallUsd, noCache: true, timeoutMs: 180_000 });
       costUsd += r.costUsd; calls++;
