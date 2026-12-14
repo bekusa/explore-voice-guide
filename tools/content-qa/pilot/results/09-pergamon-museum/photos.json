@@ -1,0 +1,190 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/af21446ef3dcdef899b3a120448564ddeaff4472.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/8/89/Berlin-Mitte_Pergamonmuseum_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Berlin_-_Pergamonmuseum_-_Altar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/af21446ef3dcdef899b3a120448564ddeaff4472.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Pergamonmuseum_Front.jpg",
+   "file": "Pergamonmuseum_Front.jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "info": {
+    "file": "Pergamonmuseum Front.jpg",
+    "width": 1024,
+    "height": 611,
+    "date": "24 March 2004",
+    "author": "Raimond Spekking",
+    "licence": "CC BY-SA 4.0",
+    "categories": [
+     "2004 in Berlin",
+     "CC-BY-SA-4.0",
+     "Exterior views of the Pergamonmuseum",
+     "Files by User:Raymond from de.wikipedia/Berlin",
+     "Files with coordinates missing SDC location of creation",
+     "Information field template with formatting",
+     "Self-published work"
+    ]
+   },
+   "year": 2004,
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1024,
+   "bytes": 230097
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/Berlin-Mitte_Pergamonmuseum_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Berlin-Mitte Pergamonmuseum 645.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Berlin-Mitte Pergamonmuseum 645.jpg",
+    "width": 7468,
+    "height": 4979,
+    "date": "2026-04-06",
+    "author": "GFreihalter",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Berlin_-_Pergamonmuseum_-_Altar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Berlin - Pergamonmuseum - Altar 01.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Berlin - Pergamonmuseum - Altar 01.jpg",
+    "width": 4483,
+    "height": 1367,
+    "date": "Taken on 9 September 2007",
+    "author": "Lestat (Jan Mehlich)",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-2.5",
+     "CC-BY-SA-3.0-migrated",
+     "Files with coordinates missing SDC location of creation",
+     "GFDL",
+     "License migration redundant",
+     "Mitte (district of Berlin) photographs taken on 2007-09-09",
+     "Pergamon Altar",
+     "Self-published work"
+    ]
+   },
+   "verdict": "add",
+   "year": 2007,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/%2820260607%29_Berlin_121712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "(20260607) Berlin 121712.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "(20260607) Berlin 121712.jpg",
+    "width": 6240,
+    "height": 3504,
+    "date": "2026-06-07 12:17:12",
+    "author": "Roy Zuo",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "remove",
+   "year": 2026,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: Asisi Pergamon Panorama pavilion, not the museum"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/%2820260607%29_Shipspotting_and_boatspotting_Berlin_Spree_cruise_ship_boat_tour_trip_125721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "(20260607) Shipspotting and boatspotting Berlin Spree cruise ship boat tour trip 125721.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "(20260607) Shipspotting and boatspotting Berlin Spree cruise ship boat tour trip 125721.jpg",
+    "width": 6240,
+    "height": 4160,
+    "date": "2026-06-07 12:57:21",
+    "author": "Roy Zuo",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "rejected",
+   "year": 2026,
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/b/be/%2820260607%29_Shipspotting_and_boatspotting_Berlin_Spree_cruise_ship_boat_tour_trip_125836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "(20260607) Shipspotting and boatspotting Berlin Spree cruise ship boat tour trip 125836.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "(20260607) Shipspotting and boatspotting Berlin Spree cruise ship boat tour trip 125836.jpg",
+    "width": 6240,
+    "height": 4160,
+    "date": "2026-06-07 12:58:36",
+    "author": "Roy Zuo",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "remove",
+   "year": 2026,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: river boat, museum barely visible"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Berlin-Mitte Pergamonmuseum 645.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Berlin-Mitte%20Pergamonmuseum%20645.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Berlin - Pergamonmuseum - Altar 01.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Berlin%20-%20Pergamonmuseum%20-%20Altar%2001.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: (20260607) Berlin 121712.jpg — curator: Asisi Pergamon Panorama pavilion, not the museum",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:(20260607)%20Berlin%20121712.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "rejected: (20260607) Shipspotting and boatspotting Berlin Spree cruise ship boat tour trip 125721.jpg — vision: other_place",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:(20260607)%20Shipspotting%20and%20boatspotting%20Berlin%20Spree%20cruise%20ship%20boat%20tour%20trip%20125721.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: (20260607) Shipspotting and boatspotting Berlin Spree cruise ship boat tour trip 125836.jpg — curator: river boat, museum barely visible",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:(20260607)%20Shipspotting%20and%20boatspotting%20Berlin%20Spree%20cruise%20ship%20boat%20tour%20trip%20125836.jpg",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.095104
+}
