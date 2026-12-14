@@ -21,7 +21,7 @@ const GENERIC = new Set(["old town", "old city", "cathedral", "castle", "fortres
 const TYPE_WORDS = new Set(["the", "church", "cathedral", "basilica", "mosque", "temple", "monastery", "abbey", "chapel", "synagogue", "castle", "fortress", "fort", "citadel", "palace", "museum", "gallery", "bridge", "tower", "square", "park", "garden", "gardens", "beach", "market", "bazaar", "lighthouse", "harbour", "harbor", "port", "lake", "river", "falls", "waterfall", "mountain", "mount", "hill", "island", "cave", "canyon", "valley", "national", "monument", "memorial", "ruins", "site", "complex", "hall", "house", "villa", "zoo", "aquarium", "theatre", "theater", "opera", "stadium", "station", "street", "avenue", "road", "gate", "wall", "walls", "old", "town", "city", "of", "and", "de", "la", "le", "del", "della", "di", "da", "du", "des", "san", "santa", "saint", "st"]);
 
 const stripThe = (s: string) => s.replace(/^the\s+/i, "");
-const properWords = (s: string) => normalizeName(stripThe(s)).split(/[^a-z0-9]+/).filter((w) => w && !TYPE_WORDS.has(w));
+const properWords = (s: string) => normalizeName(stripThe(s)).split(/[^\p{L}\p{N}]+/u).filter((w) => w && !TYPE_WORDS.has(w));
 
 /** Collect candidate aliases from every free source. */
 export async function collectAliases(unit: Unit): Promise<AliasRecord[]> {
@@ -94,20 +94,32 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
   // AI judge: same item? not a part/parent/other place? Haiku first, Sonnet on reject/unsure.
   const toJudge = cands.filter((a) => !a.reason || a.ambiguous);
   if (toJudge.length) {
-    const system = "You judge whether each candidate name refers to EXACTLY the same place as the reference (same Wikidata item): not a part of it, not its parent complex or city, not a namesake elsewhere. Answer strictly in JSON.";
+    const system = "You judge whether each candidate name refers to EXACTLY the same place as the reference (same Wikidata item): not a part of it, not its parent complex or city, not a namesake elsewhere. " +
+      "Also set ambiguous=true when a traveller typing this name alone could plausibly mean ANOTHER real place: generic dedications or descriptions shared by many sites (e.g. 'Church of Saint Sophia', 'Great Church', 'Old Town', 'Grand Mosque', a translated 'Saint Sophia Cathedral'), or a name that is the main name of a different well-known place. A name that only this place is known by is not ambiguous. Answer strictly in JSON.";
     const user = JSON.stringify({ reference: { qid: unit.qid, name: unit.name, city: unit.city, description: unit.wiki.description, enTitle: unit.wiki.enTitle }, candidates: toJudge.map((a) => ({ alias: a.alias, language: a.language, source: a.source })) });
-    const schema = { type: "object", properties: { verdicts: { type: "array", items: { type: "object", properties: { alias: { type: "string" }, same_place: { type: "boolean" }, confidence: { type: "number" }, reason: { type: "string" } }, required: ["alias", "same_place", "confidence"] } } }, required: ["verdicts"] };
-    const judge = async (model: string) => { const r = await runClaude({ system, user, model, jsonSchema: schema, maxBudgetUsd: QA_CONFIG.maxBudgetPerCallUsd, noCache: true, timeoutMs: 120_000 }); costUsd += r.costUsd; calls++; return (r.structured as any)?.verdicts ?? []; };
+    const schema = { type: "object", properties: { verdicts: { type: "array", items: { type: "object", properties: { alias: { type: "string" }, same_place: { type: "boolean" }, confidence: { type: "number" }, ambiguous: { type: "boolean" }, reason: { type: "string" } }, required: ["alias", "same_place", "confidence", "ambiguous"] } } }, required: ["verdicts"] };
+    // Batches of 25: one call with 100+ candidates ran out of turns/budget and returned no verdicts
+    // at all (pilot 2026-12-14, Hagia Sophia: 137 × "no verdict").
+    const ref = { qid: unit.qid, name: unit.name, city: unit.city, description: unit.wiki.description, enTitle: unit.wiki.enTitle };
+    const judgeBatch = async (model: string, batch: AliasRecord[]) => {
+      const r = await runClaude({ system, user: JSON.stringify({ reference: ref, candidates: batch.map((a) => ({ alias: a.alias, language: a.language, source: a.source })) }), model, jsonSchema: schema, maxBudgetUsd: QA_CONFIG.maxBudgetPerCallUsd, noCache: true, timeoutMs: 180_000 });
+      costUsd += r.costUsd; calls++;
+      const v = (r.structured as any)?.verdicts;
+      if (!Array.isArray(v)) console.error(`alias judge ${model}: no structured verdicts for a batch of ${batch.length} (${(r as any).error ?? (r as any).errorKind ?? "unknown"})`);
+      return Array.isArray(v) ? v : [];
+    };
+    const judge = async (model: string, list: AliasRecord[] = toJudge) => { const out: any[] = []; for (let i = 0; i < list.length; i += 25) out.push(...(await judgeBatch(model, list.slice(i, i + 25)))); return out; };
+    void user;
     const first: any[] = await judge(QA_CONFIG.aliases.judgeModel);
     const byAlias = new Map(first.map((v) => [normalizeName(v.alias), v]));
     const unsure = toJudge.filter((a) => { const v = byAlias.get(a.aliasNormalized); return !v || !v.same_place || v.confidence < 0.8; });
     if (unsure.length) {
-      const second: any[] = await judge(QA_CONFIG.aliases.judgeSecondOpinion);
+      const second: any[] = await judge(QA_CONFIG.aliases.judgeSecondOpinion, unsure);
       for (const v of second) byAlias.set(normalizeName(v.alias), v);
     }
     for (const a of toJudge) {
       const v = byAlias.get(a.aliasNormalized);
-      if (v?.same_place && v.confidence >= 0.8) { a.accepted = true; a.reason = a.reason ?? null; }
+      if (v?.same_place && v.confidence >= 0.8) { a.accepted = true; a.reason = a.reason ?? null; if (v.ambiguous) { a.ambiguous = true; a.reason = `ambiguous (city-qualified only): ${v.reason ?? ""}`.slice(0, 200); } }
       else { a.accepted = false; a.reason = `judge: ${v?.reason ?? "no verdict"}`; }
     }
   }
