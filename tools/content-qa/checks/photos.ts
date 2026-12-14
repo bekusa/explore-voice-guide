@@ -101,7 +101,14 @@ function metadataVerdict(info: CommonsInfo, isGoogle: boolean): string | null {
 async function vision(unit: Unit, slide: Slide, referenceUrl: string | null, model: string): Promise<{ label: string; costUsd: number }> {
   const grab = async (url: string) => Buffer.from(await (await wget(url)).arrayBuffer());
   const thumb = slide.file ? (await filePathRendition(slide.file, 512)) ?? slide.blob! : slide.blob!;
-  const candidate = await grab(thumb);
+  // An unreachable host (raw lh3.googleusercontent URLs stored as "blobs") used to crash the whole run.
+  // Also refuse non-image bodies (Commons answers 429 with an HTML page), so vision never judges HTML.
+  let candidate: Buffer;
+  try {
+    const res = await wget(thumb);
+    if (!res.ok || !(res.headers.get("content-type") ?? "").startsWith("image/")) return { label: "unresolved_fetch", costUsd: 0 };
+    candidate = Buffer.from(await res.arrayBuffer());
+  } catch { return { label: "unresolved_fetch", costUsd: 0 }; }
   const reference = referenceUrl ? await grab(referenceUrl).catch(() => null) : null;
   const r = await classifyImage({ candidate, reference, place: unit.name, city: unit.city, model });
   return { label: r.label, costUsd: r.costUsd };
@@ -217,6 +224,7 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
   // 6: vision on everything still standing (Haiku; Sonnet on reject/unsure).
   for (const s of slides.filter((x) => x.verdict === "keep")) {
     let v = await vision(unit, s, p18Url, QA_CONFIG.photos.visionModel); costUsd += v.costUsd; calls++;
+    if (v.label === "unresolved_fetch") { s.verdict = "unresolved"; s.reason = "image could not be fetched for vision (host unreachable or rate-limited)"; continue; }
     if (v.label !== "modern_photo_of_subject") { v = await vision(unit, s, p18Url, QA_CONFIG.photos.visionSecondOpinion); costUsd += v.costUsd; calls++; }
     s.vision = v.label;
     if (v.label !== "modern_photo_of_subject") { s.verdict = "remove"; s.reason = `vision: ${v.label}`; }
@@ -263,7 +271,8 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
   // Write: upload new candidates, rebuild single + gallery rows for every key, photo alias keys.
   let written = false;
   if (opts.write && opts.sas && !DRY_RUN) {
-    const final = slides.filter((s) => ["keep", "add", "shrink"].includes(s.verdict));
+    // "unresolved" = kept but could not be shrunk/verified; it stays visible (never dropped silently).
+    const final = slides.filter((s) => ["keep", "add", "shrink"].includes(s.verdict) || (s.verdict === "unresolved" && !!s.blob && (s.reason ?? "").includes("bytes")));
     // Order: exterior/overall first — approximated by P18 first, then proven Commons, then Google.
     final.sort((a, b) => Number(b.file === unit.wiki.p18) - Number(a.file === unit.wiki.p18) || Number(b.proven) - Number(a.proven));
     for (const s of final.filter((x) => !x.blob)) {

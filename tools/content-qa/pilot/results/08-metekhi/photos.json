@@ -1,0 +1,268 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/20d0064bd7b2b01258422ba75a28d1ecc37773ab.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/f68668a06291af8f67d3d65a3e80f2ffa136dc8a.jpg"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg",
+   "source": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF8uPPWwPvdFeztxEv2wGJr-oxxI0HejigBcssWNQIUCCb57c7tXMlSpQwX-Tlw2ZkkYVzBY_bcO_FHzg7f3C0no0Dv3XacDkwUwSxWM9R2wTaYsaSMNaMu1D1fHHbv-JqpPUnC=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 600,
+   "bytes": 109063
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/20d0064bd7b2b01258422ba75a28d1ecc37773ab.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Metekhi_Church_and_King_Vakhtang_Gorgasali_equestrian_monument_in_Tbilisi%2C_Georgia.jpg/3840px-Metekhi_Church_and_King_Vakhtang_Gorgasali_equestrian_monument_in_Tbilisi%2C_Georgia.jpg",
+   "file": "Metekhi_Church_and_King_Vakhtang_Gorgasali_equestrian_monument_in_Tbilisi,_Georgia.jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "info": {
+    "file": "Metekhi Church and King Vakhtang Gorgasali equestrian monument in Tbilisi, Georgia.jpg",
+    "width": 8990,
+    "height": 6000,
+    "date": "2014-10-05 12:16:41",
+    "author": "Rikitza",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "Metekhi church"
+    ]
+   },
+   "year": 2014,
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 340772
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/f68668a06291af8f67d3d65a3e80f2ffa136dc8a.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjAgEnBJDWKpLg2YRJn286iW75S7-JUb_AOZp4pvGT9i6XPrLK8e25ZU9_95zO_MLyRPa7cC15rFSiJTDR2sEavGKcPyQRTxePIwgSOHl-jqWdZs74zUODpqcAojjv1QugZ8e-o413WXNPW7wQ=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 600,
+   "bytes": 93992
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/c1dfe606c7bb70ea9bc3e746233df6eab0532980.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "unresolved",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 444966,
+   "reason": ">400000 bytes, no Wikimedia source"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/5b14086992ee7a1c7be0571c762f83ea59a75785.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZP7XCWNqI55LG_DASwxE0O8a7_r8GFEX5gev13t_I1EWvk5pre-rq5c1qj-pJD7qCRZrhMLS6YMvJFe6IB4gx3SHmf2LrEGWQmSuh0QpzJBCUe4crj8H-YeJy-RoVDygSjR8J6diQWM4rpUnw=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/9ced1d3a947ed74d5104e238e6df28bd2aa8542d.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZM31QX97WLQUJUZ-h_Mju92eC0o3McCfbHyj_DLN1Ao1rGtGSF5vOiIecAAtBJRELrSIbsmJtk1ctG8wjdcyFS0GGYL4fFdFGbZjjbzvFr4UUiq2zsFuXMyX5l226UhC87L8lTPvmaNyvhREg=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/6f2e53d5866b4c1fdfb153a88ce6fa662cbedc74.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Atenis_sioni_%282%29.jpg",
+   "file": "Atenis_sioni_(2).jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "info": {
+    "file": "Atenis sioni (2).jpg",
+    "width": 1254,
+    "height": 836,
+    "date": "2021-03-02",
+    "author": "ანი ბირთველიშვილი",
+    "licence": "CC BY-SA 4.0",
+    "categories": [
+     "Ateni Sioni Church",
+     "CC-BY-SA-4.0",
+     "Gori Municipality",
+     "Self-published work"
+    ]
+   },
+   "year": 2021,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: other place (Atenis Sioni church, not Metekhi)"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/b99efe4a57b719c9f39baa0734202d9665a92cff.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZOSyRvXkKip04BNdOwZunKvxinvZhtaGY1ncGYLuxtopL8ZLb42eqL6MghygsKeClX52ulS9D4afJIJZMKcnvBFY2h6puEqNNirhecsMkGTXdWjaUFw8QrAUiQFS_9yPA_b4vhkJ9ZY4LyYgA=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/179c57dcc6d0b5bc50ae47e67071ed6712e9ddbd.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZM0ZwZc_vcftH8fqIQ1c89xEVreoFMGIpcaRRR-hz2l4NASr1YmXvKMViEXPYoCNLXY6EfFrsWthnPapjifqkRffZl8gG-wRYvPwR7zAp9jTHAsPU9tmtrp-5e5jvH2BYsNRDOlsAGIwUfyxA=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d6d46ca8634b76c6e943e19d893a21ebcc45c27c.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZO6aeNybmkHNXaZ4eOd9rbGfHYdqJW4MafDuXTCNO5OcgCA8ME4t5vlM40oz8clGlh3QbdvPzs1IZM8bxuNdNbzRIyggY0nTrF044d4VM5gQvsCW0Cw-55xW8IeoefsD3V1tx1y-0z7v8v-=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "other_place",
+   "reason": "curator: other place (Sameba cathedral)"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/a36032a9c98666114d41eeccef373d5b642cef23.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg/3840px-View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "file": "View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "info": {
+    "file": "View of Tbilisi from Tabori Church 2023-10-08-2.jpg",
+    "width": 4753,
+    "height": 3169,
+    "date": "Taken on 8 October 2023, 17:47:06",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": [
+     "2023 in Tbilisi",
+     "Ballooning in Georgia (country)",
+     "Bridges photographed in 2023",
+     "CC-BY-SA-4.0",
+     "Cityscapes of Tbilisi",
+     "Files with coordinates missing SDC location of creation",
+     "Georgia (country) photographs taken on 2023-10-08",
+     "Kura, Tbilisi"
+    ]
+   },
+   "year": 2023,
+   "vision": "other_place",
+   "reason": "curator: city panorama, Metekhi a tiny corner detail"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/42927f5182199ffd9124931db2290193f89116c7.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjDjWmpaXq7EL6muXCo4cSo4IPJCrMzYaikulcugux4H1UfweMKCdHuiX7srOGlXC-Jb40ODDMWsgJ3qJRXjavBzyTuvmnhgBi7XtcGAyy26Jj7R1w1Fm8nJ8YTQ-fm-1DI6rN9N3Y31UxNJJw=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/f68668a06291af8f67d3d65a3e80f2ffa136dc8a.jpg"
+  },
+  {
+   "blob": "https://lh3.googleusercontent.com/place-photos/AO7kbWEp0CdcKUwWGIikDVE2O9cVNcfq6Ea8_GGd_l12bHHQsOAmIx2w9v9BroLjUL7xB6ySuz_i8yeLf9qnfExNJjOZuQjOj2DIMCr38cpoP_9nhOluVfttwjKnv86sgT0cjdPHFyy6CjoUhOZt3Q=s4800-w600",
+   "source": "https://lh3.googleusercontent.com/place-photos/AO7kbWEp0CdcKUwWGIikDVE2O9cVNcfq6Ea8_GGd_l12bHHQsOAmIx2w9v9BroLjUL7xB6ySuz_i8yeLf9qnfExNJjOZuQjOj2DIMCr38cpoP_9nhOluVfttwjKnv86sgT0cjdPHFyy6CjoUhOZt3Q=s4800-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: raw Google URL as blob, unviewable (host blocked), unproven"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "unresolved: https://lokaliphotos.blob.core.windows.net/attractions/c1dfe606c7bb70ea9bc3e746233df6eab0532980.jpg — >400000 bytes, no Wikimedia source",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/5b14086992ee7a1c7be0571c762f83ea59a75785.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/9ced1d3a947ed74d5104e238e6df28bd2aa8542d.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Atenis_sioni_(2).jpg — curator: other place (Atenis Sioni church, not Metekhi)",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Atenis_sioni_(2).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/b99efe4a57b719c9f39baa0734202d9665a92cff.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/179c57dcc6d0b5bc50ae47e67071ed6712e9ddbd.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/6a7334b808fc8260cbd9ce615eb6a3ad00c5b9d6.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/d6d46ca8634b76c6e943e19d893a21ebcc45c27c.jpg — curator: other place (Sameba cathedral)",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg — curator: city panorama, Metekhi a tiny corner detail",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/42927f5182199ffd9124931db2290193f89116c7.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/f68668a06291af8f67d3d65a3e80f2ffa136dc8a.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lh3.googleusercontent.com/place-photos/AO7kbWEp0CdcKUwWGIikDVE2O9cVNcfq6Ea8_GGd_l12bHHQsOAmIx2w9v9BroLjUL7xB6ySuz_i8yeLf9qnfExNJjOZuQjOj2DIMCr38cpoP_9nhOluVfttwjKnv86sgT0cjdPHFyy6CjoUhOZt3Q=s4800-w600 — curator: raw Google URL as blob, unviewable (host blocked), unproven",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.199639
+}
