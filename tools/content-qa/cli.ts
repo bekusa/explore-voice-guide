@@ -5,7 +5,7 @@
  *   npx tsx tools/content-qa/cli.ts aliases <unit_key>              → aliases.json (writes qa_aliases, classifications, keys)
  *   npx tsx tools/content-qa/cli.ts photos <unit_key> [--write] [--overrides f.json] → photos.json
  *   npx tsx tools/content-qa/cli.ts evidence <unit_key>             → evidence.json (factory evidence.ts)
- *   npx tsx tools/content-qa/cli.ts factcheck <unit_key>            → factcheck.json (factory gate3)
+ *   npx tsx tools/content-qa/cli.ts factcheck <unit_key> [--payload f] → factcheck(.patch).json (factory gate3)
  *   npx tsx tools/content-qa/cli.ts style <unit_key> [--payload f]  → style.json / style.patch.json (metrics only)
  *   npx tsx tools/content-qa/cli.ts gate1 <payload.json> [name]     → gate1 result
  *   npx tsx tools/content-qa/cli.ts coords|hours|geo <unit_key>      → geo.json (checks/geo.ts, sections G+F, detection only)
@@ -106,7 +106,7 @@ switch (cmd) {
   case "factcheck": {
     // The factory's gate3 shows the model only CONFIG.evidenceChars (25k) of the pack; long articles
     // (Hagia Sophia ~300k, Louvre) then yield false NOT_IN_EVIDENCE. QA raises it in-process only.
-    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await evidenceFor(u); out("factcheck.json", await factCheck(u.name, u.city, u.enPayload, ev)); break; }
+    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await evidenceFor(u); const pf = opt("--payload"); const payload = pf ? JSON.parse(readFileSync(pf, "utf8")) : u.enPayload; out(pf ? "factcheck.patch.json" : "factcheck.json", await factCheck(u.name, u.city, payload.patch ?? payload, ev)); break; }
   case "style": { // style <unit_key> [--payload patch.json]  → metrics of the stored script, or of a draft patch
     const pf = opt("--payload");
     if (pf) { const p = JSON.parse(readFileSync(pf, "utf8")); out(`style.patch.${pf.split("/").pop()!.replace(/\W+/g, "_")}.json`, styleMetrics(p.script ?? p.patch?.script ?? "", opt("--name") ?? p.title ?? "")); break; }
