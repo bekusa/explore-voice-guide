@@ -56,7 +56,9 @@ export async function collectAliases(unit: Unit): Promise<AliasRecord[]> {
   const base = stripThe(unit.name);
   if (base !== unit.name) add(base, "en", "form_variant");
   const words = base.split(/\s+/);
-  if (words.length >= 2 && TYPE_WORDS.has(words[words.length - 1].toLowerCase())) add(words.slice(0, -1).join(" "), "en", "form_variant");
+  // Drop the type word only when what is left still reads as a name ("Metekhi Church" → "Metekhi"),
+  // not a truncated phrase ("Kazbegi National Park" → "Kazbegi National").
+  if (words.length >= 2 && TYPE_WORDS.has(words[words.length - 1].toLowerCase()) && !/^(national|state|royal|grand|great|old|new|upper|lower|north|south|east|west|central|historic|archaeological|botanical|city|municipal)$/i.test(words[words.length - 2])) add(words.slice(0, -1).join(" "), "en", "form_variant");
   if (unit.city) add(`${base}, ${unit.city}`, "en", "form_variant");
   // Names already in our database.
   for (const n of unit.names) if (n !== canonN) add(n, null, "db_key");
