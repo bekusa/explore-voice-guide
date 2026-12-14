@@ -16,7 +16,7 @@
  */
 import { normalizeName } from "@/lib/cacheKey";
 import { db, inList, payloadMd5, selectAll } from "./db";
-import { wdEntity, wdCoord, wdStrings, wdItemIds, wpSummary, type WdEntity } from "./wiki";
+import { wdEntity, wdCoord, wdStrings, wdItemIds, wpSummary, sparql, type WdEntity } from "./wiki";
 import type { Unit, GuideRow, PhotoRow, PlaceDetailsRow, CoordsRow, ClassificationRow, ListItemRef, AttractionItem } from "./types";
 
 export type Seed = { unit_key: string; qid: string | null; name: string; city: string; country: string | null; source: "factory" | "app"; priority: number | null; hits: number };
@@ -24,7 +24,7 @@ export type Seed = { unit_key: string; qid: string | null; name: string; city: s
 /** Wikidata classes that imply a larger footprint (coordinate and hours thresholds). */
 const NATURE = new Set(["Q34038", "Q2967706", "Q35509", "Q8502", "Q23397", "Q46831", "Q150784", "Q39816", "Q4421", "Q46169", "Q34763", "Q23442", "Q355304", "Q40080"]); // mountain, lake, mountain range, canyon, valley, forest, national park, peninsula, river, strait, beach
 const DISTRICT = new Set(["Q79007", "Q34442", "Q174782", "Q7444", "Q123705", "Q22698", "Q11315", "Q1549591", "Q1348006"]); // old town, neighbourhood, park, shopping mall, big city square, promenade
-const SITE = new Set(["Q839954", "Q16560", "Q44539", "Q24398318", "Q12280", "Q1081138", "Q1497364", "Q57821", "Q33506", "Q23413", "Q42948", "Q1785071", "Q91122", "Q20034791", "Q44613", "Q15661340"]); // + castle, wall, fort, castle complex, citadel/fortress, monastery, ancient city // archaeological site, palace, temple complex, religious complex, bridge, historic site, building complex, fortification, museum(large)
+const SITE = new Set(["Q839954", "Q16560", "Q44539", "Q24398318", "Q12280", "Q1081138", "Q1497364", "Q57821", "Q33506", "Q23413", "Q42948", "Q1785071", "Q91122", "Q20034791", "Q44613", "Q15661340", "Q131668"]); // + castle, wall, fort, castle complex, citadel/fortress, monastery, ancient city // archaeological site, palace, temple complex, religious complex, bridge, historic site, building complex, fortification, museum(large)
 
 export function sizeClassOf(instanceOf: string[]): Unit["sizeClass"] {
   if (instanceOf.some((q) => NATURE.has(q))) return "nature";
@@ -35,8 +35,20 @@ export function sizeClassOf(instanceOf: string[]): Unit["sizeClass"] {
 
 async function resolveQid(seed: Seed, enTitleGuess: string): Promise<{ qid: string | null; enTitle: string | null }> {
   if (seed.qid) return { qid: seed.qid, enTitle: null };
-  const s = await wpSummary("en", enTitleGuess);
+  const s = await wpSummary("en", enTitleGuess).catch(() => null);
   if (s?.wikibase_item && s.type !== "disambiguation") return { qid: s.wikibase_item, enTitle: s.title };
+  // Fallback (Wikipedia REST answers 429 from cloud IPs for long stretches; WDQS works): an enwiki
+  // sitelink with exactly this title, else an English label/alias carried by exactly ONE located item.
+  const lit = JSON.stringify(enTitleGuess);
+  try {
+    const bySite = await sparql<{ item: string; title: string }>(`SELECT ?item ?title WHERE { ?a schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name ${lit}@en . BIND(${lit} AS ?title) } LIMIT 2`);
+    if (bySite.length === 1) return { qid: bySite[0].item.split("/").pop()!, enTitle: enTitleGuess };
+    // Also the "<Type> of <Proper>" form: "Pergamon Acropolis" is labelled "Acropolis of Pergamon".
+    const w = enTitleGuess.trim().split(/\s+/);
+    const variants = [enTitleGuess, ...(w.length >= 2 ? [`${w[w.length - 1]} of ${w.slice(0, -1).join(" ")}`] : [])].map((v) => `${JSON.stringify(v)}@en`).join(" ");
+    const byLabel = await sparql<{ item: string }>(`SELECT DISTINCT ?item WHERE { VALUES ?l { ${variants} } ?item rdfs:label|skos:altLabel ?l ; wdt:P625 ?c . } LIMIT 3`);
+    if (byLabel.length === 1) return { qid: byLabel[0].item.split("/").pop()!, enTitle: null };
+  } catch { /* unresolved → REVIEW */ }
   return { qid: null, enTitle: null };
 }
 
