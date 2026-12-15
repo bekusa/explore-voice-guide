@@ -178,7 +178,9 @@ export async function buildUnit(seed: Seed): Promise<Unit> {
     coords: coordsRows[0] && wdP625 && kmBetween({ lat: Number(coordsRows[0].lat), lng: Number(coordsRows[0].lng) }, wdP625) > HOMONYM_KM ? null : coordsRows[0] ?? null,
     homonymNote: homonymItems || (coordsRows[0] && wdP625 && kmBetween({ lat: Number(coordsRows[0].lat), lng: Number(coordsRows[0].lng) }, wdP625) > HOMONYM_KM) ? `skipped ${homonymItems} list item(s)${coordsRows[0] ? " and/or a coords row" : ""} >${HOMONYM_KM} km from P625 (homonym)` : null,
     photos,
-    placeDetails: pdRows,
+    // Same homonym guard: a Google row far from P625 is another place's row (it may be RIGHT for that
+    // place — the Tibet unit nearly blanked Luxor's hours). Never judge or blank it from this unit.
+    placeDetails: wdP625 ? pdRows.filter((r) => r.lat == null || kmBetween({ lat: Number(r.lat), lng: Number(r.lng) }, wdP625) <= HOMONYM_KM) : pdRows,
     classifications: clsRows,
     wiki: {
       enTitle,
