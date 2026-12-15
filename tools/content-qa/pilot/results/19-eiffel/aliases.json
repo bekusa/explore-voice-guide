@@ -1,0 +1,1335 @@
+{
+ "unit_key": "eiffel tower|",
+ "qid": "Q243",
+ "accepted": [
+  {
+   "alias": "the Eiffel Tower",
+   "language": "en",
+   "source": "wikidata_alias",
+   "scope": "city",
+   "reason": "same name as another place in the app"
+  },
+  {
+   "alias": "ეიფელის კოშკი",
+   "language": "ka",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eyfel Kulesi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфелева башня",
+   "language": "ru",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelturm",
+   "language": "de",
+   "source": "wikidata_label",
+   "scope": "city",
+   "reason": "also names another place"
+  },
+  {
+   "alias": "tour Eiffel",
+   "language": "fr",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "La Dame de fer",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "torre Eiffel",
+   "language": "es",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "برج إيفل",
+   "language": "ar",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "埃菲尔铁塔",
+   "language": "zh",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "艾菲爾鐵塔",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "埃菲爾鐵塔",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "エッフェル塔",
+   "language": "ja",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "エッフェルタワー",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "エッフェル鉄塔",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "에펠탑",
+   "language": "ko",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "एफ़िल टावर",
+   "language": "hi",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Wieża Eiffla",
+   "language": "pl",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Żelazna dama",
+   "language": "pl",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Ейфелева вежа",
+   "language": "uk",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "מגדל אייפל",
+   "language": "he",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "برج ایفل",
+   "language": "fa",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eyfel qülləsi",
+   "language": "az",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltoren",
+   "language": "nl",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltornet",
+   "language": "sv",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel-torony",
+   "language": "hu",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel-torni",
+   "language": "fi",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelin torni",
+   "language": "fi",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelova věž",
+   "language": "cs",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifelovka",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelovka",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Ајфелова кула",
+   "language": "sr",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Ајфелов торањ",
+   "language": "sr",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Turnul Eiffel",
+   "language": "ro",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Menara Eiffel",
+   "language": "id",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltårnet",
+   "language": "da",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Айфелова кула",
+   "language": "bg",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel-toring",
+   "language": "af",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Torr",
+   "language": "ang",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "برج ايفيل",
+   "language": "arz",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "আইফেল টাৱাৰ",
+   "language": "as",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфель башняһы",
+   "language": "ba",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфелева вежа",
+   "language": "be",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "আইফেল টাওয়ার",
+   "language": "bn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "টাওয়ার আইফেল",
+   "language": "bn",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "দ্য আইফেল টাওয়ার",
+   "language": "bn",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "লা তুর্‌ ইফেল্‌",
+   "language": "bn",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelov toranj",
+   "language": "bs",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфелин бӀов",
+   "language": "ce",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфел турулĕ",
+   "language": "cv",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tŵr Eiffel",
+   "language": "cy",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelowy torm",
+   "language": "dsb",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Πύργος του Άιφελ",
+   "language": "el",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel-Turo",
+   "language": "eo",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeli torn",
+   "language": "et",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel dorrea",
+   "language": "eu",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltornið",
+   "language": "fo",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltoer",
+   "language": "fy",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Túr Eiffel",
+   "language": "ga",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Óga tuicha",
+   "language": "gn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ઍફીલ ટાવર",
+   "language": "gu",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Thiet-thap",
+   "language": "hak",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelowa wěža",
+   "language": "hsb",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Էյֆելյան աշտարակ",
+   "language": "hy",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Turmo",
+   "language": "io",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelturninn",
+   "language": "is",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфель мұнарасы",
+   "language": "kk",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ಐಫೆಲ್ ಗೋಪುರ",
+   "language": "kn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltuerm",
+   "language": "lb",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltaore",
+   "language": "li",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tur Eifèl",
+   "language": "lmo",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ຫໍແອບແຟນ",
+   "language": "lo",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifelio bokštas",
+   "language": "lt",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifeļa tornis",
+   "language": "lv",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ഈഫൽ ഗോപുരം",
+   "language": "ml",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ഈഫല്‍ ടവര്‍",
+   "language": "ml",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфелийн цамхаг",
+   "language": "mn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "आयफेल टॉवर",
+   "language": "mr",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Torri Eiffel",
+   "language": "mt",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ایفل برج",
+   "language": "mzn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltoorn",
+   "language": "nds",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "आइफेल टावर",
+   "language": "new",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ਆਈਫ਼ਲ ਟਾਵਰ",
+   "language": "pa",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tor Eiffel",
+   "language": "pms",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "آئیفل ٹاور",
+   "language": "pnb",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Turri Eiffel",
+   "language": "scn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Touer",
+   "language": "sco",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel-toardna",
+   "language": "se",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltoardna",
+   "language": "se",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel-doardna",
+   "language": "se",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeldoardna",
+   "language": "se",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "අයිෆල් කුළුණ",
+   "language": "si",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffelova veža",
+   "language": "sk",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifflov stolp",
+   "language": "sl",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "železna dama",
+   "language": "sl",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Kulla Eiffel",
+   "language": "sq",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Kulla e Eiffelit",
+   "language": "sq",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltouden",
+   "language": "stq",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Munara Eiffel",
+   "language": "su",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Mnara wa Eiffel",
+   "language": "sw",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ఈఫిల్ టవర్",
+   "language": "te",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "หอไอเฟล",
+   "language": "th",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Toreng Eiffel",
+   "language": "tl",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфель манарасы",
+   "language": "tt",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "La Tour Eiffel",
+   "language": "tw",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ایفل ٹاور",
+   "language": "ur",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel minorasi",
+   "language": "uz",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Ieffeltôorn",
+   "language": "vls",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ეიფელიშ ჸორში",
+   "language": "xmf",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "אייפל טורעם",
+   "language": "yi",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffeltoôr'n",
+   "language": "zea",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "بورجی ئیفێل",
+   "language": "ckb",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "بورجی ئیڤڵ",
+   "language": "ckb",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "تاوەری ئیفێل",
+   "language": "ckb",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Turre Eiffel",
+   "language": "ia",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ஈபெல் கோபுரம்",
+   "language": "ta",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Qulay Eiffeli",
+   "language": "diq",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "आइफिल टावर",
+   "language": "mai",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ቱር ኤፈል",
+   "language": "am",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tore de Eiffel",
+   "language": "lfn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Turris Eiffelia",
+   "language": "la",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфель мунарасы",
+   "language": "ky",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tur d'Eiffel",
+   "language": "rm",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "အီဖယ်လ် မျှော်စင်",
+   "language": "my",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifelin čuhunduz",
+   "language": "vep",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Barûya Eyfelê",
+   "language": "ku",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Töre Eiffel",
+   "language": "lij",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tháp Eiffel",
+   "language": "vi",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel rasek",
+   "language": "avk",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "इफेल टावर",
+   "language": "ne",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eyfel qullesi",
+   "language": "crh",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Wieża ôd Eiffla",
+   "language": "szl",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ایفل ټاور",
+   "language": "ps",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ایفل بورجو",
+   "language": "azb",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Kuduyuu Sɔsɔʋ",
+   "language": "kbp",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "vatjuljayan a papukakeljanganan",
+   "language": "pwn",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Lantawan Eiffel",
+   "language": "war",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "ប៉មតួអេហ្វែល",
+   "language": "km",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Lberǧ n Eiffel",
+   "language": "kab",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Эйфель башнята",
+   "language": "sah",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tüm hiela: Eiffel",
+   "language": "vo",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Albrj n Yifil",
+   "language": "shi",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Бурҷи Эйфел",
+   "language": "tg",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tou Eiffel",
+   "language": "ht",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "އެއިފެލް ޓަވަރު",
+   "language": "dv",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Еффельова турня",
+   "language": "rue",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Էյֆելի աշտարակը",
+   "language": "hyw",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Manara Eiffel",
+   "language": "kge",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "اَیفل ٹاوَر",
+   "language": "ks",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Aivaum Igluqpaŋa",
+   "language": "ik",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Efyel",
+   "language": "kaa",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Ejfeli ǧələ",
+   "language": "tly",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "𐌴𐌹𐍆𐍆𐌴𐌻 𐍄𐍅𐍂𐍃",
+   "language": "got",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Menara Èpèl",
+   "language": "bew",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "tomo Epe",
+   "language": "tok",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "tomo Eiffel",
+   "language": "tok",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "tomo suli Epe",
+   "language": "tok",
+   "source": "wikidata_alias",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "آئفل ٽاور",
+   "language": "sd",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "တိုင်အဳဖေဝ်",
+   "language": "mnw",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "आइफिल् टावर्",
+   "language": "mag",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifelturm",
+   "language": "ksh",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Tilikambo Eiffel",
+   "language": "mg",
+   "source": "wikidata_label",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "EiffelTower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffle tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Iffel tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Effel tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifel Tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Tour",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "city",
+   "reason": "ambiguous (city-qualified only): Could refer to 'Eiffel Tour' (tour company) or other Eiffel-named objects, but Wikipedia redirect confirms it means the tower"
+  },
+  {
+   "alias": "The Efiel Tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel tower paris in france",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "city",
+   "reason": null
+  },
+  {
+   "alias": "Effiel tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Tower, France",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "city",
+   "reason": null
+  },
+  {
+   "alias": "Tower Eiffel",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiphel tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffell tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffe Tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eifell Tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "scope": "bare",
+   "reason": null
+  },
+  {
+   "alias": "Eiffel Tower, Paris",
+   "language": "en",
+   "source": "form_variant",
+   "scope": "city",
+   "reason": null
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Eiffel Tower lighting",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "judge: Refers to a specific feature or system (the lighting) of the Eiffel Tower, not the tower itself as a place. A traveller typing this would likely be looking for information about the light show rather than the landmark as a destination. It is also ambiguous as it could refer to articles/topics about the lighting rather than the place."
+  },
+  {
+   "alias": "Artists against the Eiffel Tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "judge: This refers to the historical protest movement by artists and intellectuals (including Guy de Maupassant, Émile Zola, etc.) who opposed the construction of the Eiffel Tower in 1887. It is a historical event/group, not a place or an alias for the Eiffel Tower landmark itself."
+  },
+  {
+   "alias": "Трёхсотметровая башня",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "reason": "descriptive phrase '300-metre tower', generic"
+  },
+  {
+   "alias": "300-метровая башня",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "reason": "descriptive phrase '300-metre tower', generic"
+  },
+  {
+   "alias": "Ορόσημο του Παρισιού",
+   "language": "el",
+   "source": "wikidata_alias",
+   "reason": "'Landmark of Paris': generic type phrase plus city, many sites"
+  },
+  {
+   "alias": "Altitude 95",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "name of a restaurant on the tower: names a part of the place, not the item"
+  },
+  {
+   "alias": "300-metre tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "descriptive height phrase shared by many towers, generic"
+  },
+  {
+   "alias": "300-meter tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "descriptive height phrase shared by many towers, generic"
+  },
+  {
+   "alias": "300m tower",
+   "language": "en",
+   "source": "wp_redirect",
+   "reason": "descriptive height phrase shared by many towers, generic"
+  },
+  {
+   "alias": "Eiffel",
+   "language": "en",
+   "source": "form_variant",
+   "reason": "bare name of the engineer's namesake family, never an alias (not the tower; Gustave Eiffel, other Eiffel structures)"
+  }
+ ],
+ "collisions": [],
+ "duplicate_guides": [
+  "eiffelov toranj|paris"
+ ],
+ "duplicate_note": "EN editors row under eiffelov toranj|paris (title 'Eiffel Tower', different script) and an hr row with title 'Eiffelov toranj' under the same key; the unit's EN payload is not the same text",
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key eiffelov toranj|paris: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 186 accepted (2 rejected); 186 classification rows, 207 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "dry_run": true,
+ "cost_usd": 0.11177999999999999
+}
