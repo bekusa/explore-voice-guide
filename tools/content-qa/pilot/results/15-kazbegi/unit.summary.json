@@ -1,0 +1,6 @@
+{"n":15,"unit_key":"kazbegi national park|kazbegi municipality","name":"Kazbegi National Park","city":"Kazbegi","qid":"Q16508549","verdict":"FIXED (dry run)","reviewer":"confirm (2 sources re-opened)",
+"text":{"patched":true,"level":2,"words":[1107,1147],"gate1":"ok","examples":["removed unsourced Soviet-era ban on services at Gergeti","Betlemi 'near the glacier' → at about 4,000 m","Caucasian rhododendron (no source) → kawiki flora/fauna list","2 key_facts were not about the park → replaced (state reserve 1976; wildlife)"],"note":"evidence pack = stub enwiki article; tier 2 done by hand from kawiki — evidence.ts does not follow sitelinks"},
+"keys":"3 identical EN rows ('', 'gudauri', 'kazbegi municipality') — patch goes to all",
+"geo":{"coords":"missing → fill from wikidata+osm+enwiki (L1)","maps_query_issue":"'Kazbegi National Park, Kazbegi Municipality' — should be Stepantsminda/Kazbegi"},
+"photos":{"slides_before":0,"final":5,"added":"5 Commons photos 2022 (Alexey Komarov, CC BY-SA 4.0)"},
+"aliases":{"accepted":27,"flags":["'Kazbegi National' truncated form variant — code fixed","Kazbegi Strict Nature Reserve on the same QID (predecessor)"]}}

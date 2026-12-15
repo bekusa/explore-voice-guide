@@ -1,0 +1,151 @@
+{
+ "final": [
+  "https://upload.wikimedia.org/wikipedia/commons/3/39/Kazbegi_National_Park_2022-09-10-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/5/55/Kazbegi_National_Park_2022-09-10-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kazbegi_National_Park_2022-09-10-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kazbegi_National_Park_2022-09-10-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/4/43/Kazbegi_National_Park_2022-09-11-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ ],
+ "slides": [
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kazbegi_National_Park_2022-09-10-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Kazbegi National Park 2022-09-10-3.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Kazbegi National Park 2022-09-10-3.jpg",
+    "width": 4240,
+    "height": 2832,
+    "date": "Taken on 10 September 2022, 13:28:21",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2022,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/5/55/Kazbegi_National_Park_2022-09-10-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Kazbegi National Park 2022-09-10-1.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Kazbegi National Park 2022-09-10-1.jpg",
+    "width": 4169,
+    "height": 2779,
+    "date": "Taken on 10 September 2022, 12:10:27",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2022,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kazbegi_National_Park_2022-09-10-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Kazbegi National Park 2022-09-10-10.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Kazbegi National Park 2022-09-10-10.jpg",
+    "width": 4240,
+    "height": 2832,
+    "date": "Taken on 10 September 2022, 15:10:14",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2022,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kazbegi_National_Park_2022-09-10-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Kazbegi National Park 2022-09-10-6.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Kazbegi National Park 2022-09-10-6.jpg",
+    "width": 4240,
+    "height": 2832,
+    "date": "Taken on 10 September 2022, 14:28:34",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2022,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kazbegi_National_Park_2022-09-11-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Kazbegi National Park 2022-09-11-2.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Kazbegi National Park 2022-09-11-2.jpg",
+    "width": 4240,
+    "height": 2832,
+    "date": "Taken on 11 September 2022, 11:01:34",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2022,
+   "vision": "modern_photo_of_subject"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 2,
+   "detail": "add: Kazbegi National Park 2022-09-10-3.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Kazbegi%20National%20Park%202022-09-10-3.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Kazbegi National Park 2022-09-10-1.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Kazbegi%20National%20Park%202022-09-10-1.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Kazbegi National Park 2022-09-10-10.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Kazbegi%20National%20Park%202022-09-10-10.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Kazbegi National Park 2022-09-10-6.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Kazbegi%20National%20Park%202022-09-10-6.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Kazbegi National Park 2022-09-11-2.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Kazbegi%20National%20Park%202022-09-11-2.jpg",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.041961000000000005
+}

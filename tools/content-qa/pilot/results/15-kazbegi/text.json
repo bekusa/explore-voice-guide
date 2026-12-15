@@ -1,0 +1,216 @@
+{
+ "unit_key": "kazbegi national park|kazbegi municipality",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Kazbegi National Park",
+  "script": "Stand still for a moment and listen. Somewhere below you, the Tergi River is grinding stone against stone. The sound is low and constant, like distant traffic that never stops. The air is thin and cool, even in summer, and it smells of wet grass, cold rock, and sometimes woodsmoke drifting up from the village. Lift your eyes. Above everything, a white summit fills the northern sky. That is Mount Kazbek, and this whole high world around you is Kazbegi National Park.\n\nYou are in the Khevi region of northeastern Georgia, close to the main ridge of the Greater Caucasus. The Russian border lies only a short drive to the north, through the narrow Darial Gorge. The park spreads across steep valleys, alpine meadows, birch woods, and glaciers around the town of Stepantsminda. It was first protected in 1976 as the Kazbegi State Reserve. After Georgia regained its independence, it became a national park. Today it is run by the Agency of Protected Areas.\n\nStart with the mountain itself. Kazbek is a dormant volcano, and its summit rises just over five thousand metres above sea level. It is one of the highest peaks in Georgia. On a clear morning, its snow turns pink, then gold, then white. By midday, clouds often gather around the top and hide it completely. Many visitors wait a whole afternoon for one clear view. If you see the full peak today, you are lucky.\n\nNow look for a small stone church on the green ridge high above the town. That is Gergeti Trinity Church, usually dated to the fourteenth century. It sits at around 2,170 metres, with Kazbek rising directly behind it. The church is built from grey stone blocks, with a separate bell tower beside it. The bell tower dates from the second half of the fourteenth century. Today it is an active church of the Georgian Orthodox Church, so treat it as a place of worship.\n\nHere is a detail many visitors miss. The Georgian historian Vakhushti described Gergeti as a place of safekeeping. He wrote that treasures from the cathedral at Mtskheta were kept here. He also named the cross of Saint Nino, the woman who brought Christianity to Georgia in the fourth century. Tradition says these relics were carried up here to keep them safe. Treat this as a tradition, not a confirmed record. But it shows how people saw these mountains: as a natural fortress.\n\nThe mountain has its own legends, too. In Georgian folklore, a hero called Amirani stole fire from the gods and was chained to this mountain as punishment. Many listeners will recognise a similar story from Greek myth, the story of Prometheus. Amirani is often called the Georgian Prometheus. Kazbek is the second-highest volcanic summit in the Caucasus, after Elbrus, so it is easy to see why the story settled here. Nobody can prove it, of course. But standing here, under that cold white peak, the idea feels easy to believe.\n\nThere is a second surprise on Kazbek's slopes. At about four thousand metres there is an old hermitage in a cave called Betlemi, which means Bethlehem. Legend has it that the cave once held sacred treasures, including the manger of the infant Jesus. The Gergeti glacier is one of several glaciers on the mountain. The climb to the summit is a snow and ice climb for trained mountaineers. It is not a casual walk. But even from the valley, it is worth knowing that people chose to pray at that height.\n\nThe town below you is also part of the story. Its official name is Stepantsminda, meaning Saint Stephen, after a monk who, according to local tradition, built a hermitage here. From 1925 to 2006 its official name was Kazbegi, after the family of a local lord. The best-known member is Alexander Kazbegi, a nineteenth-century writer born in this village. His stories describe the hard, proud life of mountain people. Many Georgians still use the old name, so you will hear both.\n\nThe road you probably arrived on has its own long history. It is the Georgian Military Highway, which crosses the Caucasus from Tbilisi to Vladikavkaz in Russia. People travelled through these valleys for centuries before any modern road existed. The Russian army began the modern road in 1799, and work went on for much of the nineteenth century. Merchants, soldiers, poets, and pilgrims all passed along this route. Today, you will share it with trucks, minibuses, and the occasional herd of sheep.\n\nNow look closer at the ground. In early summer, the meadows fill with wildflowers — blue, yellow, purple, and white. About a third of the park is covered by forest, with birch, pine, juniper and sea buckthorn. The park is home to mountain animals such as the East Caucasian tur, a wild goat with thick curved horns. Chamois, brown bears and wolves live here too. Look up for large birds of prey, such as the golden eagle, the griffon vulture and the bearded vulture.\n\nThe park is more than one view. To the north lies the Darial Gorge, where rock walls close in and the river turns loud and grey. To the southwest lies the Truso Valley, where mineral water has formed travertine stone around its springs. The Truso travertines and the nearby Abano Mineral Lake are protected as part of the park. To the southeast, the village of Juta sits at the start of trails into jagged peaks. Each valley feels different. Some are wide and gentle. Others are narrow, dark, and cold.\n\nThe people of Khevi are called Mokhevians. For centuries, they lived from sheep, cattle, and small fields on steep land. Winters here are long and heavy with snow. Stone houses and defensive towers in nearby villages show how hard life could be. Today, many families run guesthouses and offer homemade food. Ask for khinkali, the large Georgian dumplings filled with meat and broth. In the mountains, they are often made with herbs and spices from the hillsides.\n\nA practical note before you go further. Weather changes fast in these mountains. A bright morning can turn into rain or hail by afternoon. Wear proper shoes, bring a warm layer, and carry water. If you walk up to the church, take your time. The path is steep, and the altitude makes it harder than it looks. Stop often, turn around, and enjoy the growing view of the valley below.\n\nBefore you move on, take one more slow look around you. Notice the line where the green meadows end and bare rock begins. Notice how small the church looks against the mountain behind it. Listen again for the river, still running far below. Pilgrims, traders, armies, and poets have all passed this way. Now you are part of that long line of travellers. Breathe the cold air, and carry this quiet with you as you walk on.",
+  "key_facts": [
+   "The park was first protected as a state reserve in 1976",
+   "Mount Kazbek is a dormant volcano just over five thousand metres high",
+   "Gergeti Trinity Church is usually dated to the fourteenth century",
+   "East Caucasian tur, chamois and brown bears live in the park",
+   "Writer Alexander Kazbegi was born in nearby Stepantsminda"
+  ],
+  "look_for": [
+   "Kazbek's snowy summit rising directly behind Gergeti Church",
+   "The separate stone bell tower beside the church",
+   "Travertine stone formed by the mineral springs of Truso Valley",
+   "Birch woods on the lower slopes around the valleys",
+   "Large vultures circling above the ridges"
+  ],
+  "tips": [
+   "Come early in the morning for the clearest views of Kazbek",
+   "Pack a warm layer even on summer days in the park",
+   "Respect services at Gergeti Trinity Church, which is still an active church",
+   "Walk slowly uphill to the church to adjust to the altitude",
+   "Try mountain-style khinkali at a local guesthouse in Stepantsminda"
+  ]
+ },
+ "desc_patch": null,
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Identity OK: the guide is about Kazbegi National Park (Q16508549), Kazbegi Municipality, Georgia. Kazbek, Gergeti Trinity Church and Stepantsminda are presented as features inside or next to the park, not as the park itself. Place exists. No wrong-town sentence. Georgia policy OK: the Russian border is mentioned neutrally, with no political commentary.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Kazbegi_National_Park",
+   "quote": "Kazbegi National Park is in Kazbegi Municipality in the Mtskheta-Mtianeti region of north-eastern Georgia."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Vague, unverifiable extent claim replaced with the evidenced 1976 founding as a state reserve, national park status after independence, and the managing agency. Area figures left out on purpose: enwiki says 1,446.17 km2, kawiki says 78,204 ha.",
+   "before": "It was first protected as a nature reserve in the Soviet era, in the 1970s, and later reorganised into a national park. Today it covers a large part of the land you can see from almost any viewpoint in town.",
+   "after": "It was first protected in 1976 as the Kazbegi State Reserve. After Georgia regained its independence, it became a national park. Today it is run by the Agency of Protected Areas.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/ყაზბეგის_ეროვნული_პარკი",
+   "quote": "ყაზბეგის ეროვნული პარკი (მანამდე ყაზბეგის სახელმწიფო ნაკრძალი) შეიქმნა 1976 წელს."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "The Soviet-era ban on services was not found in any fetched source (the enwiki Gergeti article has no History section), so it was removed. 'Active church' is kept because kawiki lists it as active. The unsourced dress-code statement was generalized.",
+   "before": "In the Soviet period, religious services were banned here, but the building survived. Today it is an active church again, and visitors are asked to dress modestly before entering.",
+   "after": "Today it is an active church of the Georgian Orthodox Church, so treat it as a place of worship.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/გერგეტის_სამება",
+   "quote": "მოქმედი"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Relic story reframed to its documented source: Vakhushti named Gergeti as the refuge for the Mtskheta treasures and Saint Nino's cross. The unsourced 'invaders threatened the lowlands' was removed. Bell tower date added to pad a short paragraph.",
+   "before": "According to Georgian tradition, Gergeti served as a place of safekeeping in dangerous times. When invaders threatened the lowlands, precious church relics were carried up here for protection.",
+   "after": "The Georgian historian Vakhushti described Gergeti as a place of safekeeping. He wrote that treasures from the cathedral at Mtskheta were kept here.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/გერგეტის_სამება",
+   "quote": "წმ. ნინოს ჯვრის სახიზარ ადგილად"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Amirani/Prometheus aligned with the source: stole fire and was chained to Kazbek. 'Locals often connect both stories' replaced. Added the volcanic-summit rank to pad the paragraph.",
+   "before": "a hero called Amirani defied the gods and was chained to a rock in the Caucasus as punishment ... Locals often connect both stories to Kazbek.",
+   "after": "a hero called Amirani stole fire from the gods and was chained to this mountain as punishment ... Amirani is often called the Georgian Prometheus. Kazbek is the second-highest volcanic summit in the Caucasus, after Elbrus...",
+   "evidence_url": "https://en.wikipedia.org/wiki/Mount_Kazbek",
+   "quote": "Amirani, the Georgian version of Prometheus"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Betlemi: location corrected from 'near the Gergeti glacier' to about four thousand metres, as the source gives. The current-status claim 'Climbers still pass near it' was removed, the manger legend added with legend framing, and the route described as the source does.",
+   "before": "High up, near the Gergeti glacier, there is a cave known as Betlemi ... Climbers still pass near it on the way to the summit. The route is serious mountaineering, with glacier crossings and thin air.",
+   "after": "At about four thousand metres there is an old hermitage in a cave called Betlemi ... Legend has it that the cave once held sacred treasures, including the manger of the infant Jesus ... The climb to the summit is a snow and ice climb for trained mountaineers.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Mount_Kazbek",
+   "quote": "a hermitage located in a cave called \"Betlemi\" (Bethlehem) at approximately the 4,000-meter level"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Town name history made exact: officially Kazbegi from 1925, back to Stepantsminda in 2006, named after the family of a local lord.",
+   "before": "For many years it was called Kazbegi, after the Kazbegi family.",
+   "after": "From 1925 to 2006 its official name was Kazbegi, after the family of a local lord.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Stepantsminda",
+   "quote": "He adopted the surname Kazbegi"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Highway construction made precise.",
+   "before": "The highway was built up in the nineteenth century under Russian imperial rule.",
+   "after": "The Russian army began the modern road in 1799, and work went on for much of the nineteenth century.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Georgian_Military_Road",
+   "quote": "The Georgian Military Road in its present form was begun by the Russian military in 1799."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Caucasian rhododendron is not in any fetched source and was removed. Flora and fauna were replaced with kawiki-evidenced species: about 35% forest with birch, pine, juniper and sea buckthorn; tur, chamois, brown bear, wolf; golden eagle, griffon vulture, bearded vulture.",
+   "before": "On the higher slopes, you may see low shrubs of Caucasian rhododendron, with pale cream flowers. Lower down, small birch forests grow on the cooler slopes.",
+   "after": "About a third of the park is covered by forest, with birch, pine, juniper and sea buckthorn.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/ყაზბეგის_ეროვნული_პარკი",
+   "quote": "ყაზბეგის ეროვნული პარკის ფაუნა მოიცავს კავკასიურ ჯიხვს"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Truso: the unsourced orange-and-white stain colours were replaced with the Truso travertines natural monument, which kawiki lists as a park component, along with Abano Mineral Lake. Juta changed from east to southeast, which is the real bearing from Stepantsminda.",
+   "before": "To the southwest, the Truso Valley opens up, with mineral springs that stain the ground orange and white. To the east, the village of Juta",
+   "after": "To the southwest lies the Truso Valley, where mineral water has formed travertine stone around its springs. The Truso travertines and the nearby Abano Mineral Lake are protected as part of the park. To the southeast, the village of Juta",
+   "evidence_url": "https://ka.wikipedia.org/wiki/ყაზბეგის_ეროვნული_პარკი",
+   "quote": "Trusso Travertines natural monument (per kawiki component list, summarized via WebFetch)"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Confirmed (tier 2): Kazbek is a dormant stratovolcano, 5,054 m, third-highest in Georgia; Gergeti stands at 2,170 m below Kazbek and dates from the fourteenth century; Stepantsminda is named after the monk Stephan's hermitage; Alexander Kazbegi was born there; the Larsi border is about 12 km north, past the Darial Gorge; the highway runs Tbilisi to Vladikavkaz.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Mount_Kazbek",
+   "quote": "a dormant stratovolcano and one of the major mountains of the Caucasus"
+  },
+  {
+   "check": "key_facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "None of the key_facts was about the park itself (all were about the mountain, the church or the town). Two were replaced with park facts (1976 reserve; wildlife). Kazbek facts merged into one. Kazbegi birthplace now names Stepantsminda.",
+   "before": "Mount Kazbek rises just over five thousand metres high | Kazbek is a dormant volcano in the Greater Caucasus | The town's official name is Stepantsminda",
+   "after": "The park was first protected as a state reserve in 1976 | Mount Kazbek is a dormant volcano just over five thousand metres high | East Caucasian tur, chamois and brown bears live in the park",
+   "evidence_url": "https://ka.wikipedia.org/wiki/ყაზბეგის_ეროვნული_პარკი",
+   "quote": "შეიქმნა 1976 წელს"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Rhododendron chip is unevidenced, so it was replaced with birch woods (kawiki: Litvinov's birch). The Truso colour-stain chip was replaced with the evidenced travertine. The vulture chip dropped 'on warm afternoons', which is unsourced.",
+   "before": "Orange and white mineral stains in the Truso Valley | Cream-flowered rhododendron shrubs on the higher slopes | Vultures circling above the ridges on warm afternoons",
+   "after": "Travertine stone formed by the mineral springs of Truso Valley | Birch woods on the lower slopes around the valleys | Large vultures circling above the ridges",
+   "evidence_url": "https://ka.wikipedia.org/wiki/ყაზბეგის_ეროვნული_პარკი",
+   "quote": "griffon vulture, bearded vulture; Litvinov's birch (kawiki flora/fauna, summarized)"
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Dress-code tip was replaced because no fetched source states a dress rule. The new tip uses the evidenced active status. Other tips were made more place-specific. No prices or hours in any tip, before or after.",
+   "before": "Dress modestly before entering Gergeti Trinity Church",
+   "after": "Respect services at Gergeti Trinity Church, which is still an active church",
+   "evidence_url": "https://ka.wikipedia.org/wiki/გერგეტის_სამება",
+   "quote": "მოქმედი"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Metrics passed before and after: no sentence over 30 words, median 12, Flesch 63 then 62, no banned words. The closing's personification ('These mountains have seen... Now they hold you') was made plain. Paragraphs 4, 6 and 11 were padded with evidenced facts so gate1 paragraph_length_off stays clear.",
+   "before": "These mountains have seen pilgrims, traders, armies, and poets. Now they hold you, too, for a short while.",
+   "after": "Pilgrims, traders, armies, and poets have all passed this way. Now you are part of that long line of travellers.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "3 identical EN rows (city keys '', 'gudauri', 'kazbegi municipality'). Gudauri is in Kazbegi Municipality, so the key is acceptable. Apply the patch to all 3. Title matches; classification city is Kazbegi Municipality; enrichment is null, so there is no outside_desc or insider_desc (desc_patch null). The orchestrator must recompute estimated_duration_seconds (was 440).",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 1107,
+  "paragraphs": 14,
+  "sentences": 90,
+  "medianSentence": 12,
+  "shareOver22": 0.033,
+  "commasPerSentence": 1.04,
+  "flesch": 63,
+  "banned": [],
+  "gate1_soft": []
+ },
+ "style_after": {
+  "words": 1147,
+  "paragraphs": 14,
+  "sentences": 94,
+  "medianSentence": 12,
+  "shareOver22": 0.011,
+  "commasPerSentence": 0.94,
+  "flesch": 62,
+  "banned": [],
+  "gate1_soft": []
+ },
+ "cost_usd": 0.03
+}

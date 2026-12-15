@@ -1,0 +1,62 @@
+{
+ "action": "filled",
+ "level": 1,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "soft",
+   "level": 1,
+   "detail": "missing coordinates; fill from wikidata+osm+enwiki",
+   "after": "42.503502777777776,44.45404166666667",
+   "evidenceUrl": "https://www.wikidata.org/wiki/Q16508549"
+  },
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "no place-details row"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": null,
+  "after": {
+   "lat": 42.503502777777776,
+   "lng": 44.45404166666667
+  },
+  "sources": {
+   "wikidata": {
+    "lat": 42.503502777777776,
+    "lng": 44.45404166666667
+   },
+   "osm": {
+    "lat": 42.63974,
+    "lng": 44.7080416
+   },
+   "enwiki": {
+    "lat": 42.50350278,
+    "lng": 44.45404167
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 1,
+  "action": "filled",
+  "thresholdM": 10000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 0,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Kazbegi National Park, Kazbegi Municipality"
+}

@@ -184,8 +184,10 @@ async function sizeCheck(slides: Slide[], sas: string | null, findings: Finding[
     if (!rendition) { s.verdict = "unresolved"; s.reason = "no 1280 rendition"; continue; }
     if (!sas || DRY_RUN) { s.verdict = "shrink"; s.reason = `would shrink ${h.bytes} B`; continue; }
     const src = await wget(rendition);
+    // Commons sometimes answers 200 with an HTML error page: never write a non-image over a blob.
+    if (!src.ok || !(src.headers.get("content-type") ?? "").startsWith("image/")) { s.verdict = "unresolved"; s.reason = `rendition not an image (${src.status} ${src.headers.get("content-type") ?? ""})`; continue; }
     const bytes = Buffer.from(await src.arrayBuffer());
-    if (!bytes.length || bytes.length >= h.bytes) continue;
+    if (!bytes.length || bytes.length >= h.bytes || imageWidth(bytes) === null) continue;
     const before = Buffer.from(await (await fetch(s.blob)).arrayBuffer());
     const put = await fetch(`${s.blob}?${sas.replace(/^\?/, "")}`, { method: "PUT", headers: { "x-ms-blob-type": "BlockBlob", "Content-Type": src.headers.get("content-type") ?? "image/jpeg", "Cache-Control": "public, max-age=31536000, immutable" }, body: bytes });
     const check = put.ok ? await head(s.blob) : { ok: false, bytes: 0, type: "" };
@@ -284,7 +286,8 @@ export async function runPhotos(unit: Unit, opts: { sas: string | null; write: b
     for (const s of final.filter((x) => !x.blob)) {
       const rendition = (await filePathRendition(s.file!, QA_CONFIG.photos.shrink.targetWidth)) ?? s.source!;
       const src = await wget(rendition);
-      const ct = src.headers.get("content-type") ?? "image/jpeg";
+      const ct = src.headers.get("content-type") ?? "";
+      if (!src.ok || !ct.startsWith("image/")) { s.verdict = "unresolved"; s.reason = `download not an image (${src.status} ${ct})`; continue; }
       const name = await blobNameForUrl(rendition, ct);
       const blob = `https://${QA_CONFIG.azure.account}.blob.core.windows.net/${QA_CONFIG.azure.container}/${name}`;
       const put = await fetch(`${blob}?${opts.sas.replace(/^\?/, "")}`, { method: "PUT", headers: { "x-ms-blob-type": "BlockBlob", "Content-Type": ct, "Cache-Control": "public, max-age=31536000, immutable" }, body: Buffer.from(await src.arrayBuffer()) });
