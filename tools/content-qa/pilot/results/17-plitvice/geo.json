@@ -1,0 +1,54 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "no place-details row"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 44.8523012,
+   "lng": 15.590349
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 44.880445,
+    "lng": 15.616035
+   },
+   "osm": {
+    "lat": 44.883484,
+    "lng": 15.6137576
+   },
+   "enwiki": {
+    "lat": 44.88055556,
+    "lng": 15.61611111
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 10000,
+  "osmBoundsUsed": false,
+  "osmVia": "overpass",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 0,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Plitvice Lakes National Park, Mtirala Georgia"
+}

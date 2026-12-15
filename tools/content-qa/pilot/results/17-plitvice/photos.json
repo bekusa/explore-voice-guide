@@ -1,0 +1,160 @@
+{
+ "final": [
+  "https://upload.wikimedia.org/wikipedia/commons/6/69/Canyon_of_the_Lower_Lakes_with_Veliki_Slap%2C_Plitvice_Lakes_%28IMG_5269%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/6/67/Plitvice_Lakes_National_Park_BW_2014-10-13_13-07-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cascade_over_mossy_travertine%2C_Plitvice_Lakes_%28IMG_5282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/c/cc/Boardwalk_past_a_cave_and_rushing_water%2C_Plitvice_Lakes_%28IMG_5304%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Boardwalk_along_a_cliff_over_a_blue_pool%2C_Plitvice_Lakes_%28IMG_5309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ ],
+ "slides": [
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Canyon_of_the_Lower_Lakes_with_Veliki_Slap%2C_Plitvice_Lakes_%28IMG_5269%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Canyon of the Lower Lakes with Veliki Slap, Plitvice Lakes (IMG 5269).jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Canyon of the Lower Lakes with Veliki Slap, Plitvice Lakes (IMG 5269).jpg",
+    "width": 3024,
+    "height": 4032,
+    "date": "Taken on 18 May 2026",
+    "author": "Tomasz Chralowicz",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/Plitvice_Lakes_National_Park_BW_2014-10-13_13-07-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Plitvice Lakes National Park BW 2014-10-13 13-07-14.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Plitvice Lakes National Park BW 2014-10-13 13-07-14.jpg",
+    "width": 2592,
+    "height": 3872,
+    "date": "2014-10-13",
+    "author": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "Croatia photographs taken on 2014-10-13",
+     "Files with coordinates missing SDC location of creation",
+     "Mali prštavac",
+     "Photographs by User:Berthold Werner/Kroatien/Plitvice Lakes National Park",
+     "Quality images",
+     "Quality images by User:Berthold Werner",
+     "Quality images of Plitvice Lakes National Park"
+    ]
+   },
+   "verdict": "add",
+   "year": 2014,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cascade_over_mossy_travertine%2C_Plitvice_Lakes_%28IMG_5282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Cascade over mossy travertine, Plitvice Lakes (IMG 5282).jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Cascade over mossy travertine, Plitvice Lakes (IMG 5282).jpg",
+    "width": 3024,
+    "height": 4032,
+    "date": "Taken on 18 May 2026",
+    "author": "Tomasz Chralowicz",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Boardwalk_past_a_cave_and_rushing_water%2C_Plitvice_Lakes_%28IMG_5304%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Boardwalk past a cave and rushing water, Plitvice Lakes (IMG 5304).jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Boardwalk past a cave and rushing water, Plitvice Lakes (IMG 5304).jpg",
+    "width": 3024,
+    "height": 4032,
+    "date": "Taken on 18 May 2026",
+    "author": "Tomasz Chralowicz",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Boardwalk_along_a_cliff_over_a_blue_pool%2C_Plitvice_Lakes_%28IMG_5309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Boardwalk along a cliff over a blue pool, Plitvice Lakes (IMG 5309).jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Boardwalk along a cliff over a blue pool, Plitvice Lakes (IMG 5309).jpg",
+    "width": 3024,
+    "height": 4032,
+    "date": "Taken on 18 May 2026",
+    "author": "Tomasz Chralowicz",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 2,
+   "detail": "add: Canyon of the Lower Lakes with Veliki Slap, Plitvice Lakes (IMG 5269).jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Canyon%20of%20the%20Lower%20Lakes%20with%20Veliki%20Slap%2C%20Plitvice%20Lakes%20(IMG%205269).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Plitvice Lakes National Park BW 2014-10-13 13-07-14.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Plitvice%20Lakes%20National%20Park%20BW%202014-10-13%2013-07-14.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Cascade over mossy travertine, Plitvice Lakes (IMG 5282).jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Cascade%20over%20mossy%20travertine%2C%20Plitvice%20Lakes%20(IMG%205282).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Boardwalk past a cave and rushing water, Plitvice Lakes (IMG 5304).jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Boardwalk%20past%20a%20cave%20and%20rushing%20water%2C%20Plitvice%20Lakes%20(IMG%205304).jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Boardwalk along a cliff over a blue pool, Plitvice Lakes (IMG 5309).jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Boardwalk%20along%20a%20cliff%20over%20a%20blue%20pool%2C%20Plitvice%20Lakes%20(IMG%205309).jpg",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.045451
+}
