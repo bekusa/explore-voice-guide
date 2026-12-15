@@ -1,0 +1,62 @@
+{
+ "action": "filled",
+ "level": 1,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "soft",
+   "level": 1,
+   "detail": "missing coordinates; fill from wikidata+osm+enwiki",
+   "after": "48.861028,2.335886",
+   "evidenceUrl": "https://www.wikidata.org/wiki/Q1075988"
+  },
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "no place-details row"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": null,
+  "after": {
+   "lat": 48.861028,
+   "lng": 2.335886
+  },
+  "sources": {
+   "wikidata": {
+    "lat": 48.861028,
+    "lng": 2.335886
+   },
+   "osm": {
+    "lat": 48.8614725,
+    "lng": 2.3368747
+   },
+   "enwiki": {
+    "lat": 48.86111111,
+    "lng": 2.33638889
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 1,
+  "action": "filled",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 0,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Louvre Palace, Paris"
+}
