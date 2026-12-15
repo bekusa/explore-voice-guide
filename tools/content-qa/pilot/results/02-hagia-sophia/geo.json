@@ -1,0 +1,48 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 41.0087202,
+   "lng": 28.9761783
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 41.00833333333333,
+    "lng": 28.98
+   },
+   "osm": {
+    "lat": 41.0085149,
+    "lng": 28.9799907
+   },
+   "enwiki": {
+    "lat": 41.00833333,
+    "lng": 28.98
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0.03,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 2,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": "Mo-Su 09:00-19:30"
+ },
+ "mapsQuery": "Hagia Sophia, Istanbul"
+}

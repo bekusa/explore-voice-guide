@@ -1,0 +1,740 @@
+{
+ "unit_key": "prague castle|",
+ "qid": "Q193369",
+ "accepted": [
+  {
+   "alias": "პრაღის ციხესიმაგრე",
+   "aliasNormalized": "პრაღის ციხესიმაგრე",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prag Kalesi",
+   "aliasNormalized": "prag kalesi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Pražský hrad",
+   "aliasNormalized": "prazsky hrad",
+   "language": "cs",
+   "source": "wikidata_alias+cs_wiki_tie",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": "cs.wikipedia title resolves to Q193369 (REST summary wikibase_item)"
+  },
+  {
+   "alias": "Пражский Град",
+   "aliasNormalized": "пражскии град",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Пражский Замок",
+   "aliasNormalized": "пражскии замок",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prager Burg",
+   "aliasNormalized": "prager burg",
+   "language": "de",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "château de Prague",
+   "aliasNormalized": "chateau de prague",
+   "language": "fr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Castillo de Praga",
+   "aliasNormalized": "castillo de praga",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "castello di Praga",
+   "aliasNormalized": "castello di praga",
+   "language": "it",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Castelo de Praga",
+   "aliasNormalized": "castelo de praga",
+   "language": "pt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "قلعة براغ",
+   "aliasNormalized": "قلعة براغ",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "قلعه براغ",
+   "aliasNormalized": "قلعه براغ",
+   "language": "ar",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "布拉格城堡",
+   "aliasNormalized": "布拉格城堡",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "プラハ城",
+   "aliasNormalized": "プラハ城",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "프라하성",
+   "aliasNormalized": "프라하성",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "프라하 성",
+   "aliasNormalized": "프라하 성",
+   "language": "ko",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "प्राग गढ़",
+   "aliasNormalized": "प्राग गढ़",
+   "language": "hi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Zamek Praski",
+   "aliasNormalized": "zamek praski",
+   "language": "pl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Zamek Królewski w Pradze",
+   "aliasNormalized": "zamek krolewski w pradze",
+   "language": "pl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Zamek na Hradczanach",
+   "aliasNormalized": "zamek na hradczanach",
+   "language": "pl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Празький град",
+   "aliasNormalized": "празькии град",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "מצודת פראג",
+   "aliasNormalized": "מצודת פראג",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "قلعه پراگ",
+   "aliasNormalized": "قلعه پراگ",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praqa qalası",
+   "aliasNormalized": "praqa qalasi",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praagse burcht",
+   "aliasNormalized": "praagse burcht",
+   "language": "nl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Burcht van Praag",
+   "aliasNormalized": "burcht van praag",
+   "language": "nl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Pragborgen",
+   "aliasNormalized": "pragborgen",
+   "language": "sv",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prahan linna",
+   "aliasNormalized": "prahan linna",
+   "language": "fi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Thành cổ Praha",
+   "aliasNormalized": "thanh co praha",
+   "language": "vi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "castell de Praga",
+   "aliasNormalized": "castell de praga",
+   "language": "ca",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Прашки храд",
+   "aliasNormalized": "прашки храд",
+   "language": "sr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praški hrad",
+   "aliasNormalized": "praski hrad",
+   "language": "sr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Прашки град",
+   "aliasNormalized": "прашки град",
+   "language": "sr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Cetatea din Praga",
+   "aliasNormalized": "cetatea din praga",
+   "language": "ro",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Castelul praghez",
+   "aliasNormalized": "castelul praghez",
+   "language": "ro",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Cetatea Praga",
+   "aliasNormalized": "cetatea praga",
+   "language": "ro",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Castelul Praga",
+   "aliasNormalized": "castelul praga",
+   "language": "ro",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prags borg",
+   "aliasNormalized": "prags borg",
+   "language": "da",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Пражскі Град",
+   "aliasNormalized": "пражскі град",
+   "language": "be",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Κάστρο της Πράγας",
+   "aliasNormalized": "καστρο της πραγας",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praga burgo",
+   "aliasNormalized": "praga burgo",
+   "language": "eo",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kastelo de Prago",
+   "aliasNormalized": "kastelo de prago",
+   "language": "eo",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Pragako gaztelua",
+   "aliasNormalized": "pragako gaztelua",
+   "language": "eu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praški dvorac",
+   "aliasNormalized": "praski dvorac",
+   "language": "hr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Պրահայի ամրոց",
+   "aliasNormalized": "պրահայի ամրոց",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Arx Pragensis",
+   "aliasNormalized": "arx pragensis",
+   "language": "la",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prahos pilis",
+   "aliasNormalized": "prahos pilis",
+   "language": "lt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prāgas hrada",
+   "aliasNormalized": "pragas hrada",
+   "language": "lv",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Прашки замок",
+   "aliasNormalized": "прашки замок",
+   "language": "mk",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "قلعہ پراگ",
+   "aliasNormalized": "قلعہ پراگ",
+   "language": "pnb",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "د پراګ کلا",
+   "aliasNormalized": "د پراګ کلا",
+   "language": "ps",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praški grad",
+   "aliasNormalized": "praski grad",
+   "language": "sh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praški zamak",
+   "aliasNormalized": "praski zamak",
+   "language": "sh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "grad v Pragi",
+   "aliasNormalized": "grad v pragi",
+   "language": "sl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "grad Praga",
+   "aliasNormalized": "grad praga",
+   "language": "sl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ปราสาทปราก",
+   "aliasNormalized": "ปราสาทปราก",
+   "language": "th",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kastilyo ng Praga",
+   "aliasNormalized": "kastilyo ng praga",
+   "language": "tl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kastilyo ng Prague",
+   "aliasNormalized": "kastilyo ng prague",
+   "language": "tl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "prágai vár",
+   "aliasNormalized": "pragai var",
+   "language": "hu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praagse kasteel",
+   "aliasNormalized": "praagse kasteel",
+   "language": "af",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Прага бекініс",
+   "aliasNormalized": "прага бекініс",
+   "language": "kk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "قلعة براج",
+   "aliasNormalized": "قلعة براج",
+   "language": "arz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praga qal'asi",
+   "aliasNormalized": "praga qal'asi",
+   "language": "uz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kastil Praha",
+   "aliasNormalized": "kastil praha",
+   "language": "id",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kastil Prague",
+   "aliasNormalized": "kastil prague",
+   "language": "id",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Пражки град",
+   "aliasNormalized": "пражки град",
+   "language": "bg",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Praha linnus",
+   "aliasNormalized": "praha linnus",
+   "language": "et",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Pragarkastali",
+   "aliasNormalized": "pragarkastali",
+   "language": "is",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Prager Buerg",
+   "aliasNormalized": "prager buerg",
+   "language": "lb",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "prague castlw",
+   "aliasNormalized": "prague castlw",
+   "language": null,
+   "source": "db_classification",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "καστρο πραγας",
+   "aliasNormalized": "καστρο πραγας",
+   "language": null,
+   "source": "db_classification",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Hradschin",
+   "aliasNormalized": "hradschin",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": true,
+   "reason": "names the Hradčany district (parent/neighbour), not the castle; rule: parents never"
+  },
+  {
+   "alias": "Hradcany",
+   "aliasNormalized": "hradcany",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "names the Hradčany district (parent/neighbour), not the castle; rule: parents never"
+  },
+  {
+   "alias": "Hradchin",
+   "aliasNormalized": "hradchin",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "names the Hradčany district (parent/neighbour), not the castle; rule: parents never"
+  },
+  {
+   "alias": "Χρατσάνι",
+   "aliasNormalized": "χρατσανι",
+   "language": "el",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "names the Hradčany district (parent/neighbour), not the castle; rule: parents never"
+  },
+  {
+   "alias": "Prague Castle Picture Gallery",
+   "aliasNormalized": "prague castle picture gallery",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": false,
+   "ambiguous": true,
+   "reason": "judge: The Prague Castle Picture Gallery is a specific art gallery located within Prague Castle, making it a sub-component or part of the castle complex — not the same Wikidata item as Prague Castle itself. It refers to a distinct attraction inside the reference place."
+  },
+  {
+   "alias": "Prague",
+   "aliasNormalized": "prague",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": false,
+   "ambiguous": true,
+   "reason": "judge: Prague is the name of the Czech capital city, an entirely different and much larger place than Prague Castle. A traveller typing 'Prague' would almost certainly mean the city, not the castle. Highly ambiguous as it is primarily the name of a major well-known city."
+  },
+  {
+   "alias": "Пражки храд",
+   "aliasNormalized": "пражки храд",
+   "language": "ru",
+   "source": "user_log",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "not tied to Q193369 on ru.wikipedia"
+  },
+  {
+   "alias": "πραγα",
+   "aliasNormalized": "πραγα",
+   "language": "el",
+   "source": "user_log",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: This is a Greek transliteration of 'Praha' / 'Prague', referring to the city of Prague rather than Prague Castle. A traveller writing 'πραγα' would mean the city of Prague, not the castle complex. It is ambiguous as it is the Greek rendering of a major world city's name."
+  }
+ ],
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key castillo de praga|: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 75 accepted (4 rejected); 71 classification rows, 45 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "costUsd": 0.056232,
+ "judge_notes": [
+  "Pražský hrad: code tagged language tr (wrong); tied to Q193369 via cs.wikipedia REST summary, language set to cs.",
+  "Hradschin, Hradcany, Hradchin, Χρατσάνι name Hradčany district (parent/neighbour): rejected by hand.",
+  "Пражки храд (user_log): not tied on ru.wikipedia or bg.wikipedia (404); stays accepted=false.",
+  "Prague (bare city name) and Prague Castle Picture Gallery rejected by judge: city / part of the castle."
+ ]
+}

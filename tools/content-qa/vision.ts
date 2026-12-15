@@ -30,6 +30,8 @@ export async function classifyImage(opts: { candidate: Buffer; reference?: Buffe
     `Use the Read tool to look at candidate.jpg${opts.reference ? " and reference.jpg (a known photo of this place)" : ""}. ` +
     "Reply with exactly one label on the first line: modern_photo_of_subject | historical_photo | drawing_or_art | map_or_plan | other_place | person_or_event | low_quality | unsure. " +
     "modern_photo_of_subject means a colour photograph, taken roughly in the last 30 years, whose subject is this place (exterior, interior or a characteristic detail). " +
+    "A road sign, signpost, ticket, plaque or poster that merely shows the name is other_place, not the subject. " +
+    "If the photo clearly shows a structure in a state it no longer has (for example a building known to be destroyed), say so in the reason. " +
     "Then one short sentence of reason.";
   writeFileSync(join(dir, "system.txt"), system);
   const args = [

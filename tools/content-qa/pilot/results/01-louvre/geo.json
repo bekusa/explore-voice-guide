@@ -1,0 +1,41 @@
+{
+  "unit_key": "louvre|",
+  "phase": "dry_run_no_writes",
+  "coords": {
+    "before": {"lat": 48.8611, "lng": 2.3358},
+    "after": null,
+    "sources_agreeing": ["wikidata", "enwiki"],
+    "sources_checked": {
+      "wikidata_P625": {"lat": 48.861111, "lng": 2.335833},
+      "enwiki": {"lat": 48.8611, "lng": 2.3358},
+      "osm_wikidata_tag": {"lat": 48.861147, "lng": 2.338028, "via": "nominatim_fallback", "distance_m_from_P625": 160}
+    },
+    "moved_km": 0.0,
+    "threshold_m": 250,
+    "size_class": "building",
+    "level": 0,
+    "action": "kept",
+    "note": "Overpass unreachable; OSM point came from Nominatim tied to QID Q19675 and is weaker than a true OSM element check. Still inside 250 m."
+  },
+  "hours": {
+    "rows": 1,
+    "blanked": 0,
+    "would_blank": 0,
+    "osm_would_write": 1,
+    "osm_written": 0,
+    "stored_row": {"cache_key": "louvre museum|paris", "not_found": true, "lat": null, "lng": null, "opening_periods": null, "updated_at": "2026-11-12T21:29:52.284+00:00"},
+    "osm_opening_hours": "Mo,Th,Sa-Su 09:00-18:00; Tu off; We,Fr 09:00-21:00; Jan 01,May 01,Dec 25 off",
+    "issues": [
+      "Google row already not_found=true with all fields null (since 2026-11-12), so the app shows no hours; nothing to blank.",
+      "Candidate OSM hours are available. Would write them with source 'osm' only if Beka accepts the OSM-for-no-Google-row rule for this unit.",
+      "The OSM string came through the Nominatim fallback, so verify it against the OSM element before writing."
+    ]
+  },
+  "maps_query": "Louvre Museum, Paris",
+  "findings": [
+    "Coords kept: stored 48.8611,2.3358 matches P625 and enwiki exactly; OSM is 160 m away, inside the 250 m building threshold.",
+    "Hours: the single Google row is already not_found with no fields, so 0 to blank. OSM hours exist and could be written with source 'osm'.",
+    "Maps link: expected query 'Louvre Museum, Paris'. The geo tool emits 'Louvre Museum, paris' (lowercase city), which needs fixing before use."
+  ],
+  "cost_usd": 0.0
+}

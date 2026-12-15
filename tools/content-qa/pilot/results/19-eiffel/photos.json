@@ -1,0 +1,231 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/a0c516b665860df9f48522db8784420237e96ab3.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/74e5a7ec01540c26b08dff97ba29f907dd66f2dc.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/cde02250711f4644f6fbeab85af13d72ebbecfb9.jpg"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/a0c516b665860df9f48522db8784420237e96ab3.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/Eiffel_Tower_%2872_names%29.jpg",
+   "file": "Eiffel_Tower_(72_names).jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "info": {
+    "file": "Eiffel Tower (72 names).jpg",
+    "width": 2858,
+    "height": 2565,
+    "date": "2009-06-01",
+    "author": "Benh LIEU SONG",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "Eiffel Tower from Champ-de-Mars in the 2000s",
+     "Files with coordinates missing SDC location of creation (48° N, 2° E)",
+     "Images with extracted images",
+     "Names on southeast side of the Eiffel Tower"
+    ]
+   },
+   "year": 2009,
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 329316
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/74e5a7ec01540c26b08dff97ba29f907dd66f2dc.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZPnHMmpG3u1lZK0PWv2C6yBFJD0LmF6Qaf8DdYbPcpO8cnRcR2r7pxgq-sXhF-t_ST02T4RmtPXCRhp4fOHeVFoGNoJkXrnQe8QkpRXwltBGt3KGVSQgyd7SbjhF-sqKkgzXUgdOkbQRBedc9c=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 600,
+   "bytes": 86771
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/cde02250711f4644f6fbeab85af13d72ebbecfb9.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 281155
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/78c6f67576f4a680223862f53ce04994544748ef.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZPWU8xg9ILawhHvp8DssdamwEqJHAJgU98Qkp1ZinegK_jEGapngj-Pc4DpcKEUJmfvalgNvk9YBmQAGmp3nPbsHA6GRnS9eW3nfQ-FsW-pa8Zp2Y7wLG_cEH49aH_aGgNk3XGpt6I0a01zPH8=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/3ee7a6d916d53d5d519eba349665c54538b28d1b.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Le_sacre_coeur.jpg",
+   "file": "Le_sacre_coeur.jpg",
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "info": {
+    "file": "Le sacre coeur.jpg",
+    "width": 2304,
+    "height": 2598,
+    "date": "2011-10-23",
+    "author": "Tonchino",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "CC-BY-SA-3.0",
+     "South facade of the Basilique du Sacré-Cœur de Montmartre",
+     "Taken with Pentax Optio M20"
+    ]
+   },
+   "year": 2011,
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZMelKMza4_5fXfgcW9X5MaepYkZWoN_izjZgfTFr7Olu7Ww_vgfhb95jcqz_DSDP71Ur6QUnduD9RWdsfni6XuLJa20Ze31N5AZi31SHyw3mZ6WW8MR_c2qNPoPRx5YuG_BL5aCBhgZp9oQKLE=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/b6456f3a438e671a05c3e90031bf653038c415e1.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZPT5MJ1KyIqMcmDSGEpbVSxPCVV8dw7LDAQh4EicWR1tuq-XgUi9v3AFWHm46kdUnJxSDjvpQfC5Z044pINxB0BTsCOz2-aJTh1nVWlRYrlSn4LAH15pPnvdc6n_B5NnjBhknZW8MS45VJ7DjU=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/74e5a7ec01540c26b08dff97ba29f907dd66f2dc.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/8f9009ec43c0f763992c83c0bc805e7b382114a3.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZPVbiHoDShw5FwKzzboScHI-5MzOmF4dMDxxQpiY2udBAl2wx36l5K7ylnJc7gtd9P3vUaCD0MYUbilgoq-EizTds-jOJ04B-v07_tYWkAjkuPjJ9xjzWOCQplZTN9H52rT_OaayoAagEMI9Jc=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/74e5a7ec01540c26b08dff97ba29f907dd66f2dc.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/ce2b2b860eb3c052b9748af3afcb2ad79b9c9cac.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "map_or_plan",
+   "reason": "vision: map_or_plan"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/7bdf3b8990aac6b2681204a06f811493d1dcb36e.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "drawing_or_art",
+   "reason": "vision: drawing_or_art"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/79196a06302fc1a749e1c8b823fbf0e0dbffaec1.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "drawing_or_art",
+   "reason": "vision: drawing_or_art"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/733c86b220cb5a71cb8e48c7d7166f5a3939e59b.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/78c6f67576f4a680223862f53ce04994544748ef.jpg — vision: other_place",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Le_sacre_coeur.jpg — vision: other_place",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/554629311c33ab003aa8aa55b6abef8fe5d8e872.png — vision: other_place",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/b6456f3a438e671a05c3e90031bf653038c415e1.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/74e5a7ec01540c26b08dff97ba29f907dd66f2dc.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/8f9009ec43c0f763992c83c0bc805e7b382114a3.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/74e5a7ec01540c26b08dff97ba29f907dd66f2dc.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/ce2b2b860eb3c052b9748af3afcb2ad79b9c9cac.jpg — vision: map_or_plan",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/7bdf3b8990aac6b2681204a06f811493d1dcb36e.jpg — vision: drawing_or_art",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/79196a06302fc1a749e1c8b823fbf0e0dbffaec1.jpg — vision: drawing_or_art",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/733c86b220cb5a71cb8e48c7d7166f5a3939e59b.jpg — vision: other_place",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.281877
+}

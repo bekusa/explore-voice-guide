@@ -1,0 +1,86 @@
+{
+ "unit_key": "pergamon acropolis|bergama",
+ "slides_before": 2,
+ "slides_after_proposed": 4,
+ "hero_today": "Pergamon_Museum_in_Berlin.jpg",
+ "hero_would_change": true,
+ "removed": [
+  "Pergamon_Museum_in_Berlin.jpg",
+  "d06eeaf1...jpg"
+ ],
+ "added": [
+  "Byzantine tower - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 02.jpg",
+  "Acropolis - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025.jpg",
+  "Byzantine tower - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 01.jpg",
+  "Acropolis - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 01.jpg"
+ ],
+ "would_shrink": 0,
+ "shortage": false,
+ "all_kept_viewed": true,
+ "cost_usd": 0.077,
+ "slides": [
+  {
+   "file": "Pergamon_Museum_in_Berlin.jpg",
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/bfc12cbfdc2bf6332e1516df2881fe3da5b3cb82.jpg",
+   "verdict": "remove",
+   "reason": "other_place: Pergamon Altar reconstruction in Berlin museum (historical b/w); also licence 'No restrictions'",
+   "viewed": true
+  },
+  {
+   "file": null,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/d06eeaf165006030e0f0be747b0661e4efd73129.jpg",
+   "verdict": "remove",
+   "reason": "other_place: byte-identical to slide 1 (Berlin altar); vision said historical_photo",
+   "viewed": true
+  },
+  {
+   "file": "Byzantine tower - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 02.jpg",
+   "order": 1,
+   "verdict": "add",
+   "reason": "hero: ruined tower with panorama over Bergama",
+   "viewed": true,
+   "author": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Acropolis - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025.jpg",
+   "order": 3,
+   "verdict": "add",
+   "reason": "paved ruin terrace in mist, site overview",
+   "viewed": true,
+   "author": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Byzantine tower - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 01.jpg",
+   "order": 4,
+   "verdict": "add",
+   "reason": "same tower, portrait framing with town view (detail/variation)",
+   "viewed": true,
+   "author": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Acropolis - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 01.jpg",
+   "order": 2,
+   "verdict": "add",
+   "reason": "misty summit ruins with Byzantine tower, wider view",
+   "viewed": true,
+   "author": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Acropolis - Pergamon, Bergama, Bergama District, İzmir Province, Turkey - October 8, 2025 06.jpg",
+   "order": null,
+   "verdict": "skip",
+   "reason": "near-duplicate of 'Acropolis ... 2025.jpg' scene (same terrace), dropped",
+   "viewed": true,
+   "author": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "notes": [
+  "gallery blob d06eeaf1 is byte-identical to the Berlin blob bfc12cbf (duplicate not detected; vision labelled it historical_photo, not other_place)",
+  "Berlin museum slide's QID/category check only flagged licence; other_place reason absent from code verdict. Set has no theatre/Trajaneum shot (none in candidates)."
+ ]
+}

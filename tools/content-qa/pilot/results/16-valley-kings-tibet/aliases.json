@@ -1,0 +1,187 @@
+{
+  "unit_key": "valley of the kings|qonggyai county",
+  "unit_text": "Valley of the Kings, Qonggyai County",
+  "qid": "Q750107",
+  "qid_verdict": "Q750107 = Valley of the Kings (Tibet) / Tombs of the Tibetan Kings, cemetery in Qonggyai County, Shannan, Tibet (P17 China, coords 29.0178 91.6798). Confirmed by Wikidata, enwiki, zhwiki, dewiki all resolving to Q750107. Not the Egyptian Q133423.",
+  "phase": "dry_run",
+  "homonym_handling": "Bare 'Valley of the Kings' (en label, fr 'vallée des Rois', es 'Valle de los Reyes', db 'valley of kings') rejected as ambiguous, never in the '' bucket. City-qualified form is the unit key itself ('valley of the kings|qonggyai county'), already a classification row. Egyptian user-log names (KV12, Ramsès VI/III) rejected.",
+  "accepted": [
+    {
+      "alias": "Tomb of early Tibetan King",
+      "language": "en",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Tombs of Tibetan Kings",
+      "language": "en",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Tombs of the Tibetan Kings",
+      "language": "en",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Gräber der tibetischen Könige",
+      "language": "de",
+      "source": "wikidata_label",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Zangwangmu",
+      "language": "de",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Zangwang mu",
+      "language": "de",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Zang wang mu",
+      "language": "de",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Tombes des rois du Tibet",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Vallée de Chonggye",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Vallée de Chonggyai",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Vallée de Qiongjia",
+      "language": "fr",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "총예 계곡",
+      "language": "ko",
+      "source": "wikidata_label",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Tibetaanse koningenvallei",
+      "language": "nl",
+      "source": "wikidata_label",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Chonggyevallei",
+      "language": "nl",
+      "source": "wikidata_alias",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    },
+    {
+      "alias": "Chongye Valley",
+      "language": "en",
+      "source": "wp_redirect",
+      "tie": "Wikidata/Wikipedia item = Q750107"
+    }
+  ],
+  "rejected": [
+    {
+      "alias": "Valley of the Kings",
+      "language": "en",
+      "source": "wikidata_label",
+      "reason": "judge: This is technically the English name for the Tibetan site (Q750107), but the name 'Valley of the Kings' is overwhelmingly associated with the famous Egyptian site in Luxor, which is explicitly listed as another place in the app. A traveller typing this name alone would almost certainly mean the Egyptian Valley of the Kings, making this highly ambiguous."
+    },
+    {
+      "alias": "vallée des Rois",
+      "language": "fr",
+      "source": "wikidata_label",
+      "reason": "judge: French equivalent of 'Valley of the Kings'. This is the Wikidata label for this Tibetan site, but the name in French is virtually synonymous worldwide with the Egyptian Valley of the Kings in Luxor (also in the app). Extremely ambiguous — a French-speaking traveller would nearly always mean the Egyptian site."
+    },
+    {
+      "alias": "藏王墓",
+      "language": "zh",
+      "source": "wikidata_label",
+      "reason": "too short"
+    },
+    {
+      "alias": "valley of kings",
+      "language": null,
+      "source": "db_classification",
+      "reason": "judge: Informal variant of 'Valley of the Kings'. Same ambiguity as the canonical English name — the Egyptian Valley of the Kings in Luxor is far better known and is listed as another place in the app. Any traveller using this term almost certainly intends the Egyptian site."
+    },
+    {
+      "alias": "Valle de los Reyes",
+      "language": null,
+      "source": "user_log",
+      "reason": "judge: Spanish equivalent of 'Valley of the Kings'. Just like the English and French forms, this name is almost universally associated with the Egyptian Valley of the Kings in Luxor. Highly ambiguous for the same reasons."
+    },
+    {
+      "alias": "KV12, Valley of the Kings",
+      "language": null,
+      "source": "user_log",
+      "reason": "judge: KV12 is a specific tomb in the Egyptian Valley of the Kings in Luxor (the KV designation stands for 'Kings' Valley' in the Egyptian context). This unambiguously refers to a part of the Egyptian site, not the Tibetan Valley of the Kings."
+    },
+    {
+      "alias": "Tombe de Ramsès VI",
+      "language": "fr",
+      "source": "user_log",
+      "reason": "judge: The tomb of Ramesses VI (KV9) is located in the Egyptian Valley of the Kings in Luxor. Ramesses VI was a pharaoh of ancient Egypt and has no connection whatsoever to the Tibetan royal burial site."
+    },
+    {
+      "alias": "Tombe de Ramsès III",
+      "language": "fr",
+      "source": "user_log",
+      "reason": "judge: The tomb of Ramesses III (KV11) is located in the Egyptian Valley of the Kings in Luxor. Ramesses III was a pharaoh of ancient Egypt and has no connection to the Tibetan Valley of the Kings."
+    }
+  ],
+  "bare_count": 15,
+  "city_only_count": 0,
+  "collisions": [
+    {
+      "alias": "valley of the kings",
+      "points_to": "Valley of the Kings | Luxor | Egypt (classification row, Q133423)"
+    },
+    {
+      "alias": "valley of kings",
+      "points_to": "Valley of the Kings | Luxor | Egypt (classification row)"
+    }
+  ],
+  "duplicate_guides": [
+    "valley of the kings|",
+    "valley of the kings|deir el-medina",
+    "valley of the kings|luxor"
+  ],
+  "duplicate_note": "All three EN editors rows are the Egyptian Valley of the Kings (script about Luxor/Nile). Not duplicates of this Tibetan unit; the hard finding comes from a name-only match that ignores city/country. Must be cleared before any write.",
+  "cost_usd": 0.039201,
+  "findings": [
+    {
+      "check": "aliases",
+      "severity": "info",
+      "detail": "aliases: 15 accepted (8 rejected); 15 classification rows, 28 guide alias keys written",
+      "applied": false
+    },
+    {
+      "check": "aliases",
+      "severity": "hard",
+      "detail": "3 EN editors row(s) under this unit's names carry a different payload (duplicate guide)",
+      "applied": false
+    }
+  ],
+  "notes": [
+    "Bangso Marpo (tomb of Songtsen Gampo) not added: it denotes a part of the site.",
+    "Chongye Valley accepted: enwiki redirect, and enwiki Valley of the Kings (Tibet) lead gives it as alternative name for Q750107."
+  ]
+}

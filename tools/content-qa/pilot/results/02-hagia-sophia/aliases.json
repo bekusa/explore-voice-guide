@@ -1,0 +1,664 @@
+{
+ "unit_key": "hagia sophia|",
+ "accepted": [
+  {
+   "alias": "Santa Sophia",
+   "language": "en",
+   "source": "wikidata_alias"
+  },
+  {
+   "alias": "Church of the Holy Wisdom",
+   "language": "en",
+   "source": "wikidata_alias"
+  },
+  {
+   "alias": "Hagia Sophia Mosque",
+   "language": "en",
+   "source": "wikidata_alias"
+  },
+  {
+   "alias": "Ayasofya",
+   "language": "en",
+   "source": "en.wikipedia redirect resolves to Q12506 (verified); city-qualified only (possible namesake Hagia Sophia, Trabzon Q1568666)"
+  },
+  {
+   "alias": "Hagia Sophia Grand Mosque",
+   "language": "en",
+   "source": "wikidata_alias"
+  },
+  {
+   "alias": "Aya Sofya",
+   "language": "tr",
+   "source": "wikidata_alias"
+  },
+  {
+   "alias": "Ayasofya Müzesi",
+   "language": "tr",
+   "source": "tr.wikipedia title resolves to Q12506 (verified)"
+  },
+  {
+   "alias": "Ayasofya Camii",
+   "language": "tr",
+   "source": "tr.wikipedia title resolves to Q12506 (verified)"
+  },
+  {
+   "alias": "Santa Sofía",
+   "language": "es",
+   "source": "wikidata_label"
+  },
+  {
+   "alias": "Hagia Sofia (Istanbûl)",
+   "language": "fy",
+   "source": "wikidata_label"
+  },
+  {
+   "alias": "Hagia Sophia (Constantinople)",
+   "language": "en",
+   "source": "wp_redirect"
+  },
+  {
+   "alias": "Hagia Sophia (Istanbul)",
+   "language": "en",
+   "source": "wp_redirect"
+  },
+  {
+   "alias": "აია-სოფიას ტაძარი",
+   "language": "ka",
+   "source": "ka.wikipedia title resolves to Q12506 (verified)"
+  },
+  {
+   "alias": "Hagia Sophia, Istanbul",
+   "language": "en",
+   "source": "en.wikipedia redirect (city-qualified form)"
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Ayasofya Katedrali",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayasofya-i Kebir Camii",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayasofya Kilisesi",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayasofyayı Kebir Camii Şerifi",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayasofya-i Kebîr Câmi-i Şerîfi",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayasofya Bazilikası",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Kutsal Bilgelik Kilisesi",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Büyük Ayasofya Camii",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Kalın Minareler",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Azize Sofya Kilisesi",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Собор Святой Софии — Премудрости Божией",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Hagia Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "basilique Sainte-Sophie",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "basilique de Constantinople",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Santa Madre Sofía",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Agia Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Basílica de Santa Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "آيا صوفيا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "كنيسة آيا صوفيا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "جامع آيا صوفيا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "كاتدرائية آيا صوفيا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "阿亚索菲亚",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "圣索菲亚",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "アヤソフィア",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "아야 소피아",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "हागिया सोफ़िया",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Софійський собор",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "איה סופיה",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ایاصوفیه",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Santa Sofiya d'Istambul",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ايا صوفيا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "„Света София“",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aja Sofija",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ajasofija",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Džamija Aja Sofija",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Chrám Boží moudrosti",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Αγια-Σοφιά",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Μεγάλη Εκκλησία",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ναός της Αγίας του Θεού Σοφίας",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ægisif",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Айя София",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Sofijos soboras",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Svētā Sofija",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Софийн цогчин дуган",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "हागिया सोफिया",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aya Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ဟာဂီယာ ဆိုဖီယာ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "آیا صوفیا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aya Sophiya",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Hagija Sofija",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Аја Софија",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ஹேகியா சோபியா",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ئاياسوڧيا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "האגיא סאפיא",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Айя Суфия",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Sofiya ibodatxonasi",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ह्यागिया सोफिया",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Hagia Szophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Црква Света Софија",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ئایاسۆفیا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ਹਾਗੀਆ ਸੋਫੀਆ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ഹേജിയ സോഫിയ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ഹഗിയ സോഫിയ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Айыы Суоппуйа собора",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Сафійскі сабор",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Sophie Kiɖeɖeu Keɖeyaɣ wondu ɖɩɣa",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Айя-София",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "圣索菲亚大教堂",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ሃጊያ ሶፊያ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Храм Божой Премудрости",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "آیاصوفیا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ایا صوفیا",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "آیا صوفیہ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ایا صوفیہ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Сийлахь Софин Килс",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Սուրբ Սոֆիայի տաճար",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ս. Սոֆիա տաճար (Կ. Պոլիս)",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Айя-Софья",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "აია-სოფიაშ ოხიდა",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ހާޖިޔާ ސޯފިޔާ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "আয়া সোফিয়া",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ฮายาโซฟีอา",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Hagia Sofia din Istanbul",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Biserica Sfânta Sofia din Istanbul",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Moscheea Ayasofya",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Catedrala Sfânta Sofia din Constantinopol",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Santez-Sofia (Istanbul)",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aya Sopia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "اياصوفيه",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayaa sofiya",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Marangatu Sofía",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Meuseujid Aya Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "හජියා සොෆියා",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "হাজিয়া চ'ফিয়া",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ая София",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aya Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Santa Sofía de Istambul",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "हाइया सोफिया",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Hagia Sofia, Istanbul",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "آيا صوفيہ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "హగియా సోఫియా",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aedes Sanctae Sophiae",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "IHagia Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Great Church of Saint Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayia Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayia Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Sancta Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Haghia sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Ayasofya museum",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Haigia sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aghia Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Agia sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Haghia Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Hagia Sophia, Constantinople",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Haggia sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Sancta Sapientia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Church of Holy Wisdom",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Aghia Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Haggia Sofia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Great Church of the Holy Wisdom",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "The Sweaty Column",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Theodosian Hagia Sophia",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Church of God's Holy Wisdom",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "აია-სოფიას",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ہاگیا صوفیہ",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Սուրբ Սոֆիա",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "হাগিয়া সোফিয়া",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "聖索菲亞大教堂",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Света София",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "하기아 소피아",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ฮาเกียโซเฟีย",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ஹகியா சோபியா",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "Свята Софія",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "ayasofaya",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "sainte sophie",
+   "reason": "not tied to Q12506 by verification; judge gave no verdict (code default); stays accepted=false"
+  },
+  {
+   "alias": "St. Sophia Basilica",
+   "reason": "namesake: other St Sophia churches; city-qualified only"
+  },
+  {
+   "alias": "Church of Saint Sophia",
+   "reason": "namesake and generic: other St Sophia churches; city-qualified only"
+  },
+  {
+   "alias": "Great Church",
+   "reason": "Wikidata item Q26048811 (concept), not Q12506; generic"
+  },
+  {
+   "alias": "Собор Святой Софии",
+   "reason": "ru.wikipedia title is a disambiguation page (Q352647), not tied to Q12506; generic type word"
+  },
+  {
+   "alias": "Sophienkirche",
+   "reason": "de.wikipedia title is a disambiguation page (Q115340055); namesake Sophienkirche Dresden"
+  },
+  {
+   "alias": "Sainte-Sophie",
+   "reason": "fr.wikipedia title is a disambiguation page (Q15647520); namesake"
+  },
+  {
+   "alias": "Αγία Σοφία",
+   "reason": "namesake: other Agia Sofia churches (e.g. Thessaloniki); generic"
+  },
+  {
+   "alias": "Constantinian Hagia Sophia",
+   "reason": "names the earlier Constantinian church, a predecessor building, not the same item"
+  }
+ ],
+ "collisions": [
+  {
+   "alias": "Sophienkirche",
+   "points_to": "Sophienkirche, Dresden (disambiguation Q115340055), not Hagia Sophia"
+  },
+  {
+   "alias": "Ayasofya",
+   "points_to": "possible namesake: Hagia Sophia, Trabzon (Q1568666); city-qualified only"
+  }
+ ],
+ "duplicate_guides": [
+  "ayasofya|",
+  "santa sofia|"
+ ],
+ "cost_usd": 0.2316
+}

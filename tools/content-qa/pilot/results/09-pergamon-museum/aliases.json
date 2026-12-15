@@ -1,0 +1,606 @@
+{
+  "unit_key": "pergamon museum|",
+  "qid": "Q157298",
+  "qid_verdict": "confirmed: en.wikipedia 'Pergamon Museum' REST summary wikibase_item=Q157298, 'Museum in Berlin', listed building on Museum Island; coords 52.521,13.396 match Am Kupfergraben, Berlin",
+  "cost_usd": 0.047424,
+  "accepted": [
+    {
+      "alias": "Pergamonmuseum",
+      "aliasNormalized": "pergamonmuseum",
+      "language": "en",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "პერგამონის მუზეუმი",
+      "aliasNormalized": "პერგამონის მუზეუმი",
+      "language": "ka",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "პერგამონმუზეუმი",
+      "aliasNormalized": "პერგამონმუზეუმი",
+      "language": "ka",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Berlin Bergama Müzesi",
+      "aliasNormalized": "berlin bergama muzesi",
+      "language": "tr",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Berlin'deki Pergamon Müzesi",
+      "aliasNormalized": "berlin'deki pergamon muzesi",
+      "language": "tr",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамский музей",
+      "aliasNormalized": "пергамскии музеи",
+      "language": "ru",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Музей Пергамон",
+      "aliasNormalized": "музеи пергамон",
+      "language": "ru",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамон-музей",
+      "aliasNormalized": "пергамон-музеи",
+      "language": "ru",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamon-Museum",
+      "aliasNormalized": "pergamon-museum",
+      "language": "de",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "musée de Pergame",
+      "aliasNormalized": "musee de pergame",
+      "language": "fr",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museo de Pérgamo",
+      "aliasNormalized": "museo de pergamo",
+      "language": "es",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museo di Pergamo",
+      "aliasNormalized": "museo di pergamo",
+      "language": "it",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museu de Pérgamo",
+      "aliasNormalized": "museu de pergamo",
+      "language": "pt",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "متحف برغامون",
+      "aliasNormalized": "متحف برغامون",
+      "language": "ar",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "متحف بيرغامون",
+      "aliasNormalized": "متحف بيرغامون",
+      "language": "ar",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "佩加蒙博物館",
+      "aliasNormalized": "佩加蒙博物館",
+      "language": "zh",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "帕加马博物馆",
+      "aliasNormalized": "帕加马博物馆",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "ペルガモン博物館",
+      "aliasNormalized": "ペルガモン博物館",
+      "language": "ja",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "페르가몬 박물관",
+      "aliasNormalized": "페르가몬 박물관",
+      "language": "ko",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Muzeum Pergamońskie",
+      "aliasNormalized": "muzeum pergamonskie",
+      "language": "pl",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамський музей",
+      "aliasNormalized": "пергамськии музеи",
+      "language": "uk",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "מוזיאון פרגמון",
+      "aliasNormalized": "מוזיאון פרגמון",
+      "language": "he",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "موزه پرگامون",
+      "aliasNormalized": "موزه پرگامون",
+      "language": "fa",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "موزهٔ پرگامون",
+      "aliasNormalized": "موزهٔ پرگامون",
+      "language": "fa",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Perqamon muzeyi",
+      "aliasNormalized": "perqamon muzeyi",
+      "language": "az",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamo Museoa",
+      "aliasNormalized": "pergamo museoa",
+      "language": "eu",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamoko Museoa",
+      "aliasNormalized": "pergamoko museoa",
+      "language": "eu",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamoni muuseum",
+      "aliasNormalized": "pergamoni muuseum",
+      "language": "et",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Bảo tàng Pergamon",
+      "aliasNormalized": "bao tang pergamon",
+      "language": "vi",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamski muzej",
+      "aliasNormalized": "pergamski muzej",
+      "language": "sh",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "پرگامون میوزیم",
+      "aliasNormalized": "پرگامون میوزیم",
+      "language": "pnb",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamonmuseet",
+      "aliasNormalized": "pergamonmuseet",
+      "language": "sv",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamonsafnið",
+      "aliasNormalized": "pergamonsafnid",
+      "language": "is",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamo-muzeo",
+      "aliasNormalized": "pergamo-muzeo",
+      "language": "eo",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamomuzeo",
+      "aliasNormalized": "pergamomuzeo",
+      "language": "eo",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamona muzeo",
+      "aliasNormalized": "pergamona muzeo",
+      "language": "eo",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museu de Pèrgam",
+      "aliasNormalized": "museu de pergam",
+      "language": "ca",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museu Pergamon",
+      "aliasNormalized": "museu pergamon",
+      "language": "ca",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museu de Pergamon",
+      "aliasNormalized": "museu de pergamon",
+      "language": "ca",
+      "source": "wikidata_alias",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamon-museo",
+      "aliasNormalized": "pergamon-museo",
+      "language": "fi",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "پرگامون موزه",
+      "aliasNormalized": "پرگامون موزه",
+      "language": "mzn",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамски музей",
+      "aliasNormalized": "пергамски музеи",
+      "language": "bg",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамскі музей",
+      "aliasNormalized": "пергамскі музеи",
+      "language": "be",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Μουσείο Περγάμου",
+      "aliasNormalized": "μουσειο περγαμου",
+      "language": "el",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Պերգամոն թանգարան",
+      "aliasNormalized": "պերգամոն թանգարան",
+      "language": "hy",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamonské muzeum",
+      "aliasNormalized": "pergamonske muzeum",
+      "language": "cs",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Muzeul Pergamon",
+      "aliasNormalized": "muzeul pergamon",
+      "language": "ro",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "പെർഗമൺ മ്യൂസിയം",
+      "aliasNormalized": "പെർഗമൺ മ്യൂസിയം",
+      "language": "ml",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "பெர்கமோன் அருங்காட்சியகம்",
+      "aliasNormalized": "பெர்கமோன் அருங்காட்சியகம்",
+      "language": "ta",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "متحف بيرجامون",
+      "aliasNormalized": "متحف بيرجامون",
+      "language": "arz",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамски музеј у Берлину",
+      "aliasNormalized": "пергамски музеј у берлину",
+      "language": "sr",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Пергамски музеј",
+      "aliasNormalized": "пергамски музеј",
+      "language": "mk",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamonski muzej",
+      "aliasNormalized": "pergamonski muzej",
+      "language": "sl",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Museo Pergamo",
+      "aliasNormalized": "museo pergamo",
+      "language": "tl",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "مۆزەخانەی پێرگامۆن",
+      "aliasNormalized": "مۆزەخانەی پێرگامۆن",
+      "language": "ckb",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "พิพิธภัณฑ์เปร์กาโมน",
+      "aliasNormalized": "พิพิธภัณฑ์เปร์กาโมน",
+      "language": "th",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Mirdi Pergamon",
+      "aliasNormalized": "mirdi pergamon",
+      "language": "br",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "পেরগামন জাদুঘর",
+      "aliasNormalized": "পেরগামন জাদুঘর",
+      "language": "bn",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Gidan kayan gargajiya na Pergamon",
+      "aliasNormalized": "gidan kayan gargajiya na pergamon",
+      "language": "ha",
+      "source": "wikidata_label",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    },
+    {
+      "alias": "Pergamon Museum, Berlin",
+      "aliasNormalized": "pergamon museum, berlin",
+      "language": "en",
+      "source": "wp_redirect",
+      "accepted": true,
+      "ambiguous": false,
+      "reason": null
+    }
+  ],
+  "rejected": [
+    {
+      "alias": "Pergamon Museum of Islamic Art",
+      "aliasNormalized": "pergamon museum of islamic art",
+      "language": "en",
+      "source": "wp_redirect",
+      "accepted": false,
+      "ambiguous": false,
+      "reason": "judge: This name refers specifically to the Museum für Islamische Kunst (Museum of Islamic Art), which is one of the three collections housed within the Pergamon Museum building — a sub-collection/part of the whole, not the entire Pergamon Museum (Q157298). It is not the main name of a different well-known place, but it identifies a component rather than the full museum."
+    },
+    {
+      "alias": "Pergamon",
+      "aliasNormalized": "pergamon",
+      "language": "en",
+      "source": "form_variant",
+      "accepted": false,
+      "ambiguous": true,
+      "reason": "judge: While 'Pergamon' is used colloquially to refer to the Pergamon Museum in Berlin, it is primarily and most prominently the name of the ancient Greek city in modern-day Turkey (now Bergama). A traveller typing 'Pergamon' alone would very plausibly mean the ancient city, making this name highly ambiguous. It does not unambiguously identify the Berlin museum."
+    },
+    {
+      "alias": "Bergama Müzesi",
+      "aliasNormalized": "bergama muzesi",
+      "language": "tr",
+      "source": "wikidata_label",
+      "accepted": false,
+      "ambiguous": false,
+      "reason": "homonym: bare name is the Bergama (Turkey) museum; tr.wikipedia 'Bergama Müzesi' is a disambiguation page (Q5996992). Only the city-qualified 'Berlin Bergama Müzesi' is accepted."
+    },
+    {
+      "alias": "Pergamum Museum",
+      "aliasNormalized": "pergamum museum",
+      "language": "en",
+      "source": "wp_redirect",
+      "accepted": false,
+      "ambiguous": false,
+      "reason": "homonym: 'Pergamum' is the ancient city; bare form not accepted for this museum. City-qualified 'Pergamum Museum, Berlin' only."
+    }
+  ],
+  "collisions": [
+    {
+      "alias": "Bergama Müzesi",
+      "points_to": "Bergama Museum, Bergama (Turkey); tr.wikipedia disambiguation Q5996992"
+    },
+    {
+      "alias": "Pergamon",
+      "points_to": "Pergamon (ancient city, Bergama, Turkey) Q18986"
+    }
+  ],
+  "duplicate_guides": [],
+  "findings": [
+    {
+      "check": "aliases",
+      "severity": "info",
+      "detail": "aliases: 62 accepted (2 rejected); 62 classification rows, 33 guide alias keys written",
+      "applied": false
+    }
+  ],
+  "judge_notes": "Code run in CF_DRY_RUN=1 scratch mode; no name_resolution_logs candidates surfaced for this unit; no unsure (0.6-0.8) candidates."
+}

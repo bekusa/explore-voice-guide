@@ -54,6 +54,8 @@ export type Unit = {
   wiki: { enTitle: string | null; sitelinks: Record<string, string>; p625: { lat: number; lng: number } | null; p18: string | null; p373: string | null; description: string | null; instanceOf: string[] };
   sizeClass: "building" | "site" | "district" | "nature";
   aliases: AliasRecord[];
+  /** Set when same-name rows of another place (homonym) were skipped. */
+  homonymNote?: string | null;
 };
 
 export type AliasRecord = {

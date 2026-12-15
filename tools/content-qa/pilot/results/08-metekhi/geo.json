@@ -1,0 +1,80 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "soft",
+   "level": 1,
+   "detail": "4 list item(s) carry an off pin (max 3.25 km)"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 41.69013,
+   "lng": 44.81118
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 41.690129,
+    "lng": 44.811252
+   },
+   "osm": {
+    "lat": 41.6901517,
+    "lng": 44.8112478
+   },
+   "enwiki": {
+    "lat": 41.69013,
+    "lng": 44.81118
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0.01,
+  "listItemsOff": [
+   {
+    "listId": "f26a48a0-5858-4444-b573-8a7af133cbe7",
+    "language": "ka",
+    "index": 0,
+    "km": 3.25
+   },
+   {
+    "listId": "16a397b9-dfad-4099-aa8b-38f596e72d43",
+    "language": "hy",
+    "index": 0,
+    "km": 3.25
+   },
+   {
+    "listId": "7fcd0993-8b8b-400a-886d-ac64d733db5f",
+    "language": "zh-cn",
+    "index": 0,
+    "km": 3.25
+   },
+   {
+    "listId": "9638d05c-c35a-499b-927d-4616487b4884",
+    "language": "en",
+    "index": 0,
+    "km": 3.25
+   }
+  ]
+ },
+ "hours": {
+  "rows": 2,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Metekhi Church"
+}

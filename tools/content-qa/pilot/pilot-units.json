@@ -1,0 +1,28 @@
+{
+ "phase": "1 (dry run, CF_DRY_RUN=1, no writes to app tables)",
+ "selected": "2026-12-14",
+ "units": [
+  {"n":1,"unit_key":"louvre|","label":"Louvre Museum, Paris","why":"top hits, museum, Google photo"},
+  {"n":2,"unit_key":"hagia sophia|","label":"Hagia Sophia, Istanbul","why":"top hits, alias Ayasofya, 3 duplicate keys"},
+  {"n":3,"unit_key":"duden waterfall|","label":"Düden Waterfalls, Antalya","why":"top hits, natural site"},
+  {"n":4,"unit_key":"istiklal street|istanbul","label":"Istiklal Street, Istanbul","why":"top hits, İstiklal Avenue duplicate"},
+  {"n":5,"unit_key":"pergamon acropolis|bergama","label":"Pergamon Acropolis, Bergama","why":"top hits, Pergamon homonym (Bergama side)"},
+  {"n":6,"unit_key":"library of celsus|efes","label":"Library of Celsus, Selçuk","why":"efes/efeso duplicate"},
+  {"n":7,"unit_key":"florence cathedral|","label":"Florence Cathedral, Florence","why":"alias Duomo"},
+  {"n":8,"unit_key":"metekhi church|","label":"Metekhi Church, Tbilisi","why":"Georgian place, alias Metekhi, Google photo"},
+  {"n":9,"unit_key":"pergamon museum|","label":"Pergamon Museum, Berlin","why":"museum, homonym (Berlin side)"},
+  {"n":10,"unit_key":"prague castle|","label":"Prague Castle, Prague","why":"once stored 190 km away"},
+  {"n":11,"unit_key":"valley of the kings|luxor","label":"Valley of the Kings, Luxor","why":"1995 860x605 hero photo, factory"},
+  {"n":12,"unit_key":"abanotubani sulphur baths|","label":"Abanotubani Sulphur Baths, Tbilisi","why":"generic-name photo path, Georgian"},
+  {"n":13,"unit_key":"sarpi beach|","label":"Sarpi Beach, Sarpi","why":"Paolo Sarpi engraving case"},
+  {"n":14,"unit_key":"palmyra|tadmur","label":"Palmyra, Tadmur","why":"conflict-zone landmark, factory"},
+  {"n":15,"unit_key":"kazbegi national park|kazbegi municipality","label":"Kazbegi National Park, Kazbegi","why":"natural site, Georgian, factory"},
+  {"n":16,"unit_key":"valley of the kings|qonggyai county","label":"Valley of the Kings, Qonggyai County","why":"obscure factory, namesake of Luxor"},
+  {"n":17,"unit_key":"plitvice lakes national park|mtirala georgia","label":"Plitvice Lakes National Park, Mtirala Georgia","why":"wrong city bucket (identity)"},
+  {"n":18,"unit_key":"narikala fortress|","label":"Narikala Fortress, Tbilisi","why":"Google-only photo, Georgian"},
+  {"n":19,"unit_key":"eiffel tower|","label":"Eiffel Tower, Paris","why":"not_found photo row"},
+  {"n":20,"unit_key":"louvre palace|paris","label":"Louvre Palace, Paris","why":"factory, duplicate of Louvre?"}
+ ],
+ "extra_rows": ["cached_place_details 'ძველი ქალაქი|' CLOSED_TEMPORARILY (checked by hand, no unit)"],
+ "gaps": "Poti Lighthouse has no unit; only 4 factory guides (factory units have 0 hits)."
+}

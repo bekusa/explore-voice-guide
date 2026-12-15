@@ -1,0 +1,7 @@
+{"n":7,"unit_key":"florence cathedral|","name":"Florence Cathedral","city":"Florence","qid":"Q191739","verdict":"REVIEW","reason":"reviewer: the photo curator's hand-written slide list mismatches URLs and labels (the campanile aerial labelled as the Uccello clock); text confirmed",
+"text":{"patched":true,"level":2,"words":[852,1046],"paragraphs":"12 → 13","gate1":"ok (soft paragraph_length_off:4)","examples":["'almost 150 years' → about 140 (gate3 had said SUPPORTED)","Uccello clock 'runs backward' and '463 steps' unsourced → removed/generalised","facade 1871 (itwiki) vs 1876 (enwiki) → 'completed in 1887'"],"desc_patch":"outside_desc 'six centuries', '44,000 sq ft' removed"},
+"duplicate":{"other_key":"duomo|florence","choice":"keep florence cathedral; write to duomo|florence city bucket only (never '' — 'Duomo' is ambiguous)"},
+"aliases":{"accepted":120,"duomo":"bare 'Duomo' rejected (enwiki 'Duomo' = generic term Q16966); 'Duomo di Firenze' bare; 'Duomo, Florence' city-only","bugs_fixed":["in.() URL overflow","parenthesised redirect titles"]},
+"geo":{"coords":"kept","hours":"1 Google row plausible"},
+"photos":{"slides_before":2,"hero":"kept (dome + campanile from the south)","issue":"code proposed the campanile aerial as 'add' (separate item)"},
+"lesson":"final slide list must be produced by cli photos --overrides, not hand-assembled by the curator; tier-3 official sites (duomo.firenze.it, ephesus.us, louvre.fr) are blocked by this environment's network policy"}

@@ -1,0 +1,51 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 50.0859574,
+   "lng": 14.3879138
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 50.09,
+    "lng": 14.4
+   },
+   "osm": {
+    "lat": 50.0908114,
+    "lng": 14.4005225
+   },
+   "enwiki": {
+    "lat": 50.09,
+    "lng": 14.4
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0.03,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 3,
+  "wrong": [],
+  "ok": [
+   "prague castle|praga",
+   "prague castle|"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Prague Castle, Prague"
+}

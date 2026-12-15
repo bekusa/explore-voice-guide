@@ -1,0 +1,213 @@
+{
+ "unit_key": "louvre|",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "script": "Stand still for a moment in the courtyard. You can hear several languages at once. Suitcase wheels rattle over the stones. Somewhere a guide raises her voice above the crowd. In the centre sits a pyramid of glass and metal. The old palace walls stand around it on three sides. This is the Louvre, the national art museum of France and home to some of the best-known works of Western art. The scale takes a moment to absorb. This courtyard is wide, and the buildings are long. Look up at the carved stone facades. Then look down at the glass. These walls were built over several centuries. The glass is from the 1980s.\n\nThe story starts underground. Around 1190, a king named Philip Augustus built a fortress on this spot. Paris was smaller then, and the fortress guarded the river approach to the city. That building disappeared for centuries. Then, during construction work in the 1980s, archaeologists uncovered its base. You can walk down and see it today. The medieval foundations sit in the basement of the museum. Stand close to the old stone. It is rough, and much darker than the walls above your head.\n\nThe fortress did not stay a fortress. In the fourteenth century, King Charles V turned it into a royal residence. Later kings kept rebuilding on the site. They widened it, added wings, and turned defence into display. Each ruler wanted to leave a mark, so the styles do not match. Walk along the outside and you will see the changes. Some facades are plain and heavy. Others carry columns, carved figures and deep window frames. This palace is really many buildings, joined together over a very long time.\n\nThen came the French Revolution. In 1793 the palace opened as a public museum. That date matters more than it first sounds. The royal collection had mostly been kept for the court, with only occasional public showings. Now ordinary people could walk in and look at paintings that had belonged to kings. The idea spread across Europe. Many national museums later followed the same model. So when you queue here, you are joining something that began as a political act. The art was declared to belong to the public.\n\nThe glass pyramid is much newer. The architect I. M. Pei designed it, and it opened in 1989. Many Parisians disliked it at first. They argued that glass and steel did not belong beside a royal palace. The complaints faded. The pyramid solved a real problem, because the museum needed one clear entrance and a large space underneath to hold the crowds. Stand close to it and look through the panes. Through the glass you can see the old stone facades around the courtyard.\n\nMost visitors come for one painting. The Mona Lisa, known in French as La Joconde, was painted by Leonardo da Vinci. It is smaller than people expect. It hangs behind glass, and a crowd stands in front of it at almost every hour of the day. Follow the signs rather than a map. In the room a line usually leads to a barrier in front of the painting. The line moves quickly, so your time at the front is short. You can also look from further back, where fewer people stand.\n\nHere is the part that surprises people. In 1911 the painting was stolen. An Italian workman who had fitted glass in the museum took it off the wall and walked out. The theft was not noticed straight away. The painting was missing for more than two years, and crowds came to look at the empty place on the wall. It was found in Italy and returned. Many historians argue that the theft is what made it famous. Before then it was admired, but it was not the painting everyone wanted to see.\n\nTwo sculptures compete for second place. The Venus de Milo is a Greek marble figure of a woman, missing both arms. A Greek farmer found the statue on the island of Milos in 1820. Nobody knows for certain how her arms were once held. The Winged Victory of Samothrace stands on a carved stone shaped like the front of a ship. She has no head and no arms either. She still looks like she is moving forward. Her clothing is carved as if wind is pressing the fabric against her body. Look at those folds from the side, not only from the front.\n\nThe collection reaches far beyond Europe. There are rooms of ancient Egypt, with coffins, statues and everyday objects. There are galleries from the ancient Near East. It also holds Greek and Roman sculpture, Islamic art, French furniture and decorative objects. Some sections close for renovation, so check which rooms are open on the day you come. The paintings run up to the middle of the nineteenth century. Later art went to other museums in the city. So this place is not really one museum. It is several museums that share a roof, a ticket and a very long system of corridors.\n\nOne object in the Near Eastern rooms is worth a detour. It is the Code of Hammurabi, a stele, which means an upright slab of carved stone. It carries a long list of laws from ancient Mesopotamia, cut into the stone in wedge-shaped writing. The text covers trade, family matters, property and punishment. Stand close and look at the top of the stone. The carving seems to show King Hammurabi standing before Shamash, the seated god of justice. The carving is shallow, but the detail is still sharp.\n\nThe building has not always been full. In August 1939, as war approached, staff packed the most valuable works, and truck convoys carried them out of Paris. Many were kept in castles in the French countryside, such as the Château de Chambord. The Winged Victory and the Venus de Milo were sent to the Château de Valençay. Many galleries were left empty. The works came back after the war, and the museum reopened in 1946. That is worth remembering when a room feels crowded. The crowd is actually a good sign.\n\nNow a warning about size. You cannot see all of this in one visit. The galleries stretch for kilometres, and a determined walk through every room would take days. Trying to do it makes people tired and unhappy. Choose three or four things instead. Walk to them slowly, and let yourself stop at whatever catches your eye on the way. The best hours here usually come from wandering into a quiet room and staying much longer than you planned.\n\nSo take a breath where you are standing. Around you the palace still holds the shape of its old courtyards and long wings. Kings ate here. Soldiers guarded these walls. Painters had studios inside. Now the doors are open to anyone with a ticket. The objects inside have travelled from Egypt, Greece, Mesopotamia and half of Europe to end up in one place. Look once more at the stone and the glass together. Then go inside and find one thing you love.",
+  "key_facts": [
+   "A fortress stood on this site from around 1190.",
+   "The palace opened as a public museum in 1793.",
+   "Architect I. M. Pei's glass pyramid opened in 1989.",
+   "The Mona Lisa was stolen in 1911.",
+   "The Code of Hammurabi stele came from ancient Mesopotamia."
+  ],
+  "look_for": [
+   "Wind-pressed carved folds on the Winged Victory's clothing.",
+   "The broken joints where the Venus de Milo's arms once fitted.",
+   "A seated figure carved at the top of the stele.",
+   "Old stone facades seen through the pyramid's glass panes."
+  ],
+  "tips": [
+   "Check the official website for current booking rules before you come.",
+   "Check the museum website for room closures before you plan your route.",
+   "Pick three or four works to see, because one visit cannot cover everything.",
+   "Go down to the medieval foundations in the basement."
+  ],
+  "title": "Louvre Museum"
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Identity OK: guide is the Louvre Museum in Paris (Q19675), exists today, no wrong-town or correction paragraph. Unit city field is empty but both EN rows (paris and '' bucket) carry the identical payload.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre",
+   "quote": "The Louvre is a national art museum in Paris, France."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Structure: the script never names the place; by end of paragraph 2 the listener does not hear what it is. Added one evidenced naming sentence to the hook.",
+   "before": "The old palace walls stand around it on three sides.",
+   "after": "The old palace walls stand around it on three sides. This is the Louvre, the national art museum of France and home to some of the best-known works of Western art.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre",
+   "quote": "home to some of the most canonical works of Western art, including the Mona Lisa, Venus de Milo, and Winged Victory"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "1364 is the start of Charles V's reign, not a date by which the conversion was complete; generalized to the century with the king named, and history order fixed.",
+   "before": "French kings kept rebuilding on the site. They widened it, added wings, and turned defence into display. By 1364 it had become a royal residence, and it kept expanding for centuries.",
+   "after": "In the fourteenth century, King Charles V turned it into a royal residence. Later kings kept rebuilding on the site. They widened it, added wings, and turned defence into display.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre",
+   "quote": "In the 14th century, Charles V converted the building from its military role into a residence."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Glass made extra clear' not found in tier 1 or tier 2 evidence (Louvre, Louvre Pyramid articles); specific removed, on-site pointer kept.",
+   "before": "The glass was made extra clear, so you can see the old stone facades through it.",
+   "after": "Through the glass you can see the old stone facades around the courtyard.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+   "quote": "a large glass-and-metal entrance way and skylight designed by the Chinese-American architect I. M. Pei"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Arms already missing when dug up' oversimplifies: an arm fragment and a hand were found alongside. Replaced with the discovery fact and the evidenced uncertainty.",
+   "before": "They were already missing when the statue was dug up in 1820.",
+   "after": "A Greek farmer found the statue on the island of Milos in 1820. Nobody knows for certain how her arms were once held.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Venus_de_Milo",
+   "quote": "The Venus de Milo was discovered on 8 April 1820 by a Greek farmer on the island of Milos ... The original position of these missing arms is uncertain"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Relief described as a settled hand-over of a symbol of authority; this is one of several debated readings. Reframed to the standard identification with 'seems to show'.",
+   "before": "A seated figure hands a symbol of authority to a standing king.",
+   "after": "The carving seems to show King Hammurabi standing before Shamash, the seated god of justice.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "quote": "The relief appears to show Hammurabi standing before a seated Shamash"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "WWII paragraph: 'country houses', 'sculptures protected where they stood' and 'empty frames and sandbags' not evidenced; replaced with evidenced convoys, Chambord, Valençay and the 1946 reopening.",
+   "before": "During the Second World War, staff packed the most valuable works and moved them out of Paris. Paintings travelled in trucks and were hidden in country houses far from the city. Sculptures too large to move were protected where they stood. For a long period the galleries held empty frames and sandbags. The works that left the building came back afterwards.",
+   "after": "In August 1939, as war approached, staff packed the most valuable works, and truck convoys carried them out of Paris. Many were kept in castles in the French countryside, such as the Château de Chambord. The Winged Victory and the Venus de Milo were sent to the Château de Valençay. Many galleries were left empty. The works came back after the war, and the museum reopened in 1946.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre",
+   "quote": "On 27 August 1939, after two days of packing, truck convoys began to leave Paris ... Select sculptures such as Winged Victory of Samothrace and the Venus de Milo were sent to the Château de Valençay"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Seasonal booking rule ('in summer everyone needs a reservation') unverifiable (official site louvre.fr not reachable from this session) and implies no booking needed off-season; generalized.",
+   "before": "Book a timed entry slot online before you come, because in summer everyone needs a reservation.",
+   "after": "Check the official website for current booking rules before you come.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Re-entry rule unverifiable and tip is 16 words (limit 14); replaced with the place-specific advice the script itself gives.",
+   "before": "See everything you want in one go, because you cannot come back in after you leave.",
+   "after": "Pick three or four works to see, because one visit cannot cover everything.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre",
+   "quote": "collection size 615,797 in 2019 (35,000 on display)"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Confirmed with quotes (no change): fortress from 1190 and 1980s excavation of its remains (Medieval Louvre), 1793 opening, pyramid completed 1989, Mona Lisa theft 1911 by glazier Peruggia, missing two years, recovered in Florence, theft boosted fame; Winged Victory on a ship's-bow base; paintings to 1848; Hammurabi stele from Mesopotamia in cuneiform. Gate3 CONTRADICTED: none.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+   "quote": "The real culprit was Louvre employee Vincenzo Peruggia, who had helped construct the painting's glass case"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 0,
+   "detail": "All 4 chips concrete, at this place, visible today, 6-12 words, not repeating key_facts. Kept.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+   "quote": "standing on a base in the shape of a ship's bow"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Style passes code metrics (no sentence over 30 words, 0% over 22, Flesch 68, no banned words, 13 paragraphs). Median sentence 9 words, just under the 10-18 band: short, plain sentences, not rewritten. Figurative load low: one phrase per body paragraph at most ('turned defence into display', 'compete for second place'). No paragraph failed the judge, so no style-only rewrites.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Title matches list name 'Louvre Museum'; chips 5/4/4; estimated_duration_seconds dropped from patch so normalizeGuidePayload recomputes it. outside_desc/insider_desc not in this unit's payload. Both EN keys (paris and '' bucket) must receive the same patch; duplicate guide key 'muzej louvre|paris' from alias curator also needs it. Level 2 change: translated rows (ka etc.) now differ from English.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 1146,
+  "paragraphs": 13,
+  "sentences": 113,
+  "medianSentence": 9,
+  "over30": [],
+  "shareOver22": 0,
+  "commasPerSentence": 0.3805309734513274,
+  "flesch": 68,
+  "banned": [],
+  "paragraphWords": [
+   92,
+   83,
+   89,
+   89,
+   87,
+   91,
+   92,
+   92,
+   101,
+   85,
+   84,
+   79,
+   82
+  ]
+ },
+ "style_after": {
+  "words": 1184,
+  "paragraphs": 13,
+  "sentences": 115,
+  "medianSentence": 9,
+  "over30": [],
+  "shareOver22": 0,
+  "commasPerSentence": 0.41739130434782606,
+  "flesch": 68,
+  "banned": [],
+  "paragraphWords": [
+   113,
+   83,
+   88,
+   89,
+   84,
+   91,
+   92,
+   103,
+   101,
+   88,
+   91,
+   79,
+   82
+  ]
+ },
+ "cost_usd": 0.099
+}

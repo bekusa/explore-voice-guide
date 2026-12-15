@@ -1,0 +1,1014 @@
+{
+ "accepted": [
+  {
+   "alias": "Plitvice Lakes",
+   "aliasNormalized": "plitvice lakes",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Plitvice",
+   "aliasNormalized": "plitvice",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvice National Park",
+   "aliasNormalized": "plitvice national park",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicka Jezera National Park",
+   "aliasNormalized": "plitvicka jezera national park",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "პლიტვიცეს ტბების ეროვნული პარკი",
+   "aliasNormalized": "პლიტვიცეს ტბების ეროვნული პარკი",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvice Gölleri",
+   "aliasNormalized": "plitvice golleri",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвицкие озёра",
+   "aliasNormalized": "плитвицкие озера",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвичские озёра",
+   "aliasNormalized": "плитвичские озера",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвичка-Езера",
+   "aliasNormalized": "плитвичка-езера",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nationalpark Plitvicer Seen",
+   "aliasNormalized": "nationalpark plitvicer seen",
+   "language": "de",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvitzaseen",
+   "aliasNormalized": "plitvitzaseen",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitovica",
+   "aliasNormalized": "plitovica",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Veliki Prstvaci",
+   "aliasNormalized": "veliki prstvaci",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nationalpark Plitwitzer Seen",
+   "aliasNormalized": "nationalpark plitwitzer seen",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvitza Seen",
+   "aliasNormalized": "plitvitza seen",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitwitzer Seen",
+   "aliasNormalized": "plitwitzer seen",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicer Seen",
+   "aliasNormalized": "plitvicer seen",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Plitvitzer Seenplatte",
+   "aliasNormalized": "plitvitzer seenplatte",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "parc national des lacs de Plitvice",
+   "aliasNormalized": "parc national des lacs de plitvice",
+   "language": "fr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parc national Plitvice",
+   "aliasNormalized": "parc national plitvice",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Lacs de Plitvice",
+   "aliasNormalized": "lacs de plitvice",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parque Nacional de los Lagos de Plitvice",
+   "aliasNormalized": "parque nacional de los lagos de plitvice",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parque nacional de Plitvice",
+   "aliasNormalized": "parque nacional de plitvice",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Lagos de Plitvice",
+   "aliasNormalized": "lagos de plitvice",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "parco nazionale dei laghi di Plitvice",
+   "aliasNormalized": "parco nazionale dei laghi di plitvice",
+   "language": "it",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "laghi Plitvice",
+   "aliasNormalized": "laghi plitvice",
+   "language": "it",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "laghi di Plitvice",
+   "aliasNormalized": "laghi di plitvice",
+   "language": "it",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Parque Nacional dos Lagos de Plitvice",
+   "aliasNormalized": "parque nacional dos lagos de plitvice",
+   "language": "pt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parque Nacional Plitvice",
+   "aliasNormalized": "parque nacional plitvice",
+   "language": "pt",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "بحيرات بليتفيتش",
+   "aliasNormalized": "بحيرات بليتفيتش",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "普利特维采湖群国家公园",
+   "aliasNormalized": "普利特维采湖群国家公园",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "普利特维斯切湖国家公园",
+   "aliasNormalized": "普利特维斯切湖国家公园",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "十六湖國家公園",
+   "aliasNormalized": "十六湖國家公園",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "普利特維斯湖國家公園",
+   "aliasNormalized": "普利特維斯湖國家公園",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "普利特維斯切湖國家公園",
+   "aliasNormalized": "普利特維斯切湖國家公園",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "普利特维斯湖国家公园",
+   "aliasNormalized": "普利特维斯湖国家公园",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "十六湖国家公园",
+   "aliasNormalized": "十六湖国家公园",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "布里特威斯湖国家公园",
+   "aliasNormalized": "布里特威斯湖国家公园",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "布里特威斯湖國家公園",
+   "aliasNormalized": "布里特威斯湖國家公園",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "プリトヴィツェ湖群国立公園",
+   "aliasNormalized": "プリトヴィツェ湖群国立公園",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "プリトヴィチェ湖群国立公園",
+   "aliasNormalized": "プリトヴィチェ湖群国立公園",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "プリトヴィチュカ・イェゼラ",
+   "aliasNormalized": "プリトヴィチュカ・イェゼラ",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "プリトヴィツェ",
+   "aliasNormalized": "プリトヴィツェ",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "플리트비체 국립공원",
+   "aliasNormalized": "플리트비체 국립공원",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "प्लिटवाइस झील राष्ट्रीय उद्यान",
+   "aliasNormalized": "प्लिटवाइस झील राष्ट्रीय उद्यान",
+   "language": "hi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Park Narodowy Jezior Plitwickich",
+   "aliasNormalized": "park narodowy jezior plitwickich",
+   "language": "pl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Jeziora Plitwickie",
+   "aliasNormalized": "jeziora plitwickie",
+   "language": "pl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Park Narodowy Jeziora Plitvickie",
+   "aliasNormalized": "park narodowy jeziora plitvickie",
+   "language": "pl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Park Narodowy Jeziora Plitwickie",
+   "aliasNormalized": "park narodowy jeziora plitwickie",
+   "language": "pl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвицькі озера",
+   "aliasNormalized": "плитвицькі озера",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "אגמי פליטביצה",
+   "aliasNormalized": "אגמי פליטביצה",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "פליטביצה",
+   "aliasNormalized": "פליטביצה",
+   "language": "he",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "אגמי פליטבייס",
+   "aliasNormalized": "אגמי פליטבייס",
+   "language": "he",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "پارک ملی دریاچه‌های پلیتویک",
+   "aliasNormalized": "پارک ملی دریاچه‌های پلیتویک",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "دریاچه های پلیتویک",
+   "aliasNormalized": "دریاچه های پلیتویک",
+   "language": "fa",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitviçka Gölləri Milli Parkı",
+   "aliasNormalized": "plitvicka golləri milli parki",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nationaal park Plitvicemeren",
+   "aliasNormalized": "nationaal park plitvicemeren",
+   "language": "nl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicemeren",
+   "aliasNormalized": "plitvicemeren",
+   "language": "nl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvice Meren Nationaal Park",
+   "aliasNormalized": "plitvice meren nationaal park",
+   "language": "nl",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicei-tavak",
+   "aliasNormalized": "plitvicei-tavak",
+   "language": "hu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvička jezera",
+   "aliasNormalized": "plitvicka jezera",
+   "language": "hu",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicka-järvet",
+   "aliasNormalized": "plitvicka-jarvet",
+   "language": "fi",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicen kansallispuisto",
+   "aliasNormalized": "plitvicen kansallispuisto",
+   "language": "fi",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicen järvien kansallispuisto",
+   "aliasNormalized": "plitvicen jarvien kansallispuisto",
+   "language": "fi",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Vườn quốc gia hồ Plitvice",
+   "aliasNormalized": "vuon quoc gia ho plitvice",
+   "language": "vi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "llacs de Plitvice",
+   "aliasNormalized": "llacs de plitvice",
+   "language": "ca",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parc Natural de Lika",
+   "aliasNormalized": "parc natural de lika",
+   "language": "ca",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nacionalni park Plitvička jezera",
+   "aliasNormalized": "nacionalni park plitvicka jezera",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Národní park Plitvická jezera",
+   "aliasNormalized": "narodni park plitvicka jezera",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвичка језера",
+   "aliasNormalized": "плитвичка језера",
+   "language": "sr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвице",
+   "aliasNormalized": "плитвице",
+   "language": "sr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parcul Național Lacurile Plitvice",
+   "aliasNormalized": "parcul national lacurile plitvice",
+   "language": "ro",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Danau Plitvice",
+   "aliasNormalized": "danau plitvice",
+   "language": "id",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nationalparken Plitvicesøerne",
+   "aliasNormalized": "nationalparken plitvicesoerne",
+   "language": "da",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвишки езера",
+   "aliasNormalized": "плитвишки езера",
+   "language": "bg",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвички езера",
+   "aliasNormalized": "плитвички езера",
+   "language": "bg",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Национален парк Плитвице",
+   "aliasNormalized": "национален парк плитвице",
+   "language": "bg",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parque nacional de los Llagos de Plitvice",
+   "aliasNormalized": "parque nacional de los llagos de plitvice",
+   "language": "ast",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плітвіцкія азёры",
+   "aliasNormalized": "плітвіцкія азеры",
+   "language": "be",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Εθνικό πάρκο λιμνών του Πλίτβιτσε",
+   "aliasNormalized": "εθνικο παρκο λιμνων του πλιτβιτσε",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicaj lagoj",
+   "aliasNormalized": "plitvicaj lagoj",
+   "language": "eo",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Lagoj de Plitvice",
+   "aliasNormalized": "lagoj de plitvice",
+   "language": "eo",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvice Lakuetako Parke Nazionala",
+   "aliasNormalized": "plitvice lakuetako parke nazionala",
+   "language": "eu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "NP Plitvička jezera",
+   "aliasNormalized": "np plitvicka jezera",
+   "language": "hr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Պլիտվիչկա լճեր",
+   "aliasNormalized": "պլիտվիչկա լճեր",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвиц көлдері",
+   "aliasNormalized": "плитвиц көлдері",
+   "language": "kk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Плитвич көлдөрү",
+   "aliasNormalized": "плитвич көлдөрү",
+   "language": "ky",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicų ežerai",
+   "aliasNormalized": "plitvicu ezerai",
+   "language": "lt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicų ežerų nacionalinis parkas",
+   "aliasNormalized": "plitvicu ezeru nacionalinis parkas",
+   "language": "lt",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicų nacionalinis parkas",
+   "aliasNormalized": "plitvicu nacionalinis parkas",
+   "language": "lt",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ပလစ်ဗစ် ရေကန်များ အမျိုးသားဥယျာဉ်",
+   "aliasNormalized": "ပလစ်ဗစ် ရေကန်များ အမျိုးသားဥယျာဉ်",
+   "language": "my",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Národný park Plitvické jazerá",
+   "aliasNormalized": "narodny park plitvicke jazera",
+   "language": "sk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parku Kombëtar Liqenet e Plitvicës",
+   "aliasNormalized": "parku kombetar liqenet e plitvices",
+   "language": "sq",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Parku Kombëtar i Liqeneve të Plitvicës",
+   "aliasNormalized": "parku kombetar i liqeneve te plitvices",
+   "language": "sq",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Liqenet e Plitvicës",
+   "aliasNormalized": "liqenet e plitvices",
+   "language": "sq",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ప్లిట్ వైస్ లేక్స్ నేషనల్ పార్క్",
+   "aliasNormalized": "ప్లిట్ వైస్ లేక్స్ నేషనల్ పార్క్",
+   "language": "te",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "പ്ലിറ്റ് വിറ്റ്സെ ലേക്‌സ്‌ ദേശീയോദ്യാനം",
+   "aliasNormalized": "പ്ലിറ്റ് വിറ്റ്സെ ലേക്‌സ്‌ ദേശീയോദ്യാനം",
+   "language": "ml",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nationalpark Plitvicer Séien",
+   "aliasNormalized": "nationalpark plitvicer seien",
+   "language": "lb",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvices ezeru nacionālais parks",
+   "aliasNormalized": "plitvices ezeru nacionalais parks",
+   "language": "lv",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicesjöarnas nationalpark",
+   "aliasNormalized": "plitvicesjoarnas nationalpark",
+   "language": "sv",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvicesjöarna",
+   "aliasNormalized": "plitvicesjoarna",
+   "language": "sv",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Nationalparken Plitvicesjöarna",
+   "aliasNormalized": "nationalparken plitvicesjoarna",
+   "language": "sv",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Taman Nasional Danu Plitvice",
+   "aliasNormalized": "taman nasional danu plitvice",
+   "language": "ban",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Narodni park Plitviška jezera",
+   "aliasNormalized": "narodni park plitviska jezera",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvice järvede rahvuspark",
+   "aliasNormalized": "plitvice jarvede rahvuspark",
+   "language": "et",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Plitvice Lake",
+   "aliasNormalized": "plitvice lake",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "הפארק הלאומי אגמי פליטביצה",
+   "aliasNormalized": "הפארק הלאומי אגמי פליטביצה",
+   "language": "he",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Park Nazzjonali tal-Lagi ta’ Plitvice",
+   "aliasNormalized": "park nazzjonali tal-lagi ta’ plitvice",
+   "language": "mt",
+   "source": "wikidata_label",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: no verdict"
+  },
+  {
+   "alias": "Lagi ta’ Plitvice",
+   "aliasNormalized": "lagi ta’ plitvice",
+   "language": "mt",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: no verdict"
+  },
+  {
+   "alias": "Park Nazzjonali ta’ Plitvice",
+   "aliasNormalized": "park nazzjonali ta’ plitvice",
+   "language": "mt",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: no verdict"
+  },
+  {
+   "alias": "Plitvice Lakes National Park, mtirala georgia",
+   "aliasNormalized": "plitvice lakes national park, mtirala georgia",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: The core name 'Plitvice Lakes National Park' is correct, but appending 'mtirala georgia' (Mtirala is a national park in Georgia) falsely locates this Croatian UNESCO site in Georgia. A traveller reading this form would be misled into thinking the park is in Georgia, making it both factually incorrect as a locator and ambiguous."
+  }
+ ],
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 107 accepted (4 rejected); 107 classification rows, 128 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "costUsd": 0.08634700000000001
+}

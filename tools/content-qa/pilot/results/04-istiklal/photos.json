@@ -1,0 +1,241 @@
+{
+ "unit_key": "istiklal street|istanbul",
+ "slides_before": 9,
+ "slides_after_proposed": 5,
+ "hero_today": "https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+ "hero_would_change": false,
+ "final_slides": [
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+   "file": "Istiklal_Avenue_in_Istanbul_-_Turkey.jpg",
+   "verdict": "keep+shrink",
+   "reason": "hero: wide avenue view, Commons Mark Ahsmann CC BY-SA 4.0, 593 KB -> would shrink to 1280 rendition",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/0e827279f402e33af735cba64ee1b4cbec5afc7a.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "Google 600px, heritage tram in rain, proven",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/17dbc2f2d3622771d6afc27451ef7d2b8b310b9a.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "heritage tram, modern photo",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/849fe8746175e35f24b2e41209e764a9b5e72dcb.jpg",
+   "file": null,
+   "verdict": "keep-unresolved",
+   "reason": "aerial street view, good, but 538 KB with no Wikimedia source so cannot be shrunk",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/f9c339fe6c262dc013e6b2358881b31ef980b2c5.jpg",
+   "file": null,
+   "verdict": "keep",
+   "reason": "Cite de Pera facade on the street, detail",
+   "viewed": true
+  }
+ ],
+ "removed": [
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/fdeea49d25d10bffadab2f450c053d344d26f1be.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "visually identical to hero (different md5, 593551 vs 593499 B); code only flagged it unresolved",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/ff0596e8d13bb9fd139ef8b5e6c5cc6281d005d8.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "byte-identical duplicate of hero",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "gallery copy of hero blob (same URL as slide 1)",
+   "viewed": true
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/462a89ac08eecd5ee224c8d2f4c052bc28894a57.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "historical photo, unproven",
+   "viewed": true
+  }
+ ],
+ "would_shrink": 1,
+ "shortage": false,
+ "all_kept_viewed": true,
+ "cost_usd": 0.10441,
+ "written": false,
+ "code_output": {
+  "slides": [
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Istiklal_Avenue_in_Istanbul_-_Turkey.jpg",
+    "file": "Istiklal_Avenue_in_Istanbul_-_Turkey.jpg",
+    "origin": "single",
+    "proven": true,
+    "verdict": "shrink",
+    "info": {
+     "file": "Istiklal Avenue in Istanbul - Turkey.jpg",
+     "width": 2976,
+     "height": 3259,
+     "date": "2013-12-08 12:59:40",
+     "author": "Mark Ahsmann",
+     "licence": "CC BY-SA 4.0",
+     "categories": [
+      "CC-BY-SA-4.0",
+      "December 2013 in Istanbul",
+      "People in Istanbul",
+      "Taken with Olympus XZ-2",
+      "Turkey photographs taken on 2013-12-08",
+      "\u0130stiklal Caddesi"
+     ]
+    },
+    "year": 2013,
+    "vision": "modern_photo_of_subject",
+    "bytes": 593499,
+    "reason": "would shrink 593499 B"
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/0e827279f402e33af735cba64ee1b4cbec5afc7a.jpg",
+    "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjBuiCBTU7_HYIyBc8qMfFcGbjMv8ZiSHiWN1ja1iRb8CvXWs46gYbu-R4Yl93XxG-HFPHG8be0LQ28GM2u9JaqJxlirtMdFLpka6f24sED12-_ru8fKqJXt22k2tCrhd7qTPlCPr789arAWmg=s1600-w600",
+    "file": null,
+    "origin": "single",
+    "proven": true,
+    "verdict": "keep",
+    "vision": "modern_photo_of_subject",
+    "bytes": 95222
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/fdeea49d25d10bffadab2f450c053d344d26f1be.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": true,
+    "verdict": "unresolved",
+    "vision": "modern_photo_of_subject",
+    "bytes": 593551,
+    "reason": ">400000 bytes, no Wikimedia source"
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": true,
+    "verdict": "remove",
+    "vision": "modern_photo_of_subject",
+    "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg"
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/ff0596e8d13bb9fd139ef8b5e6c5cc6281d005d8.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": true,
+    "verdict": "remove",
+    "vision": "modern_photo_of_subject",
+    "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg"
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/462a89ac08eecd5ee224c8d2f4c052bc28894a57.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": false,
+    "verdict": "remove",
+    "vision": "historical_photo",
+    "reason": "vision: historical_photo"
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/f9c339fe6c262dc013e6b2358881b31ef980b2c5.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": true,
+    "verdict": "keep",
+    "vision": "modern_photo_of_subject",
+    "bytes": 147003
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/17dbc2f2d3622771d6afc27451ef7d2b8b310b9a.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": true,
+    "verdict": "keep",
+    "vision": "modern_photo_of_subject",
+    "bytes": 337931
+   },
+   {
+    "blob": "https://lokaliphotos.blob.core.windows.net/attractions/849fe8746175e35f24b2e41209e764a9b5e72dcb.jpg",
+    "source": null,
+    "file": null,
+    "origin": "gallery",
+    "proven": true,
+    "verdict": "unresolved",
+    "vision": "modern_photo_of_subject",
+    "bytes": 538150,
+    "reason": ">400000 bytes, no Wikimedia source"
+   }
+  ],
+  "findings": [
+   {
+    "check": "photos",
+    "severity": "info",
+    "level": 0,
+    "detail": "shrink: Istiklal_Avenue_in_Istanbul_-_Turkey.jpg \u2014 would shrink 593499 B",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Istiklal_Avenue_in_Istanbul_-_Turkey.jpg",
+    "applied": false
+   },
+   {
+    "check": "photos",
+    "severity": "info",
+    "level": 1,
+    "detail": "unresolved: https://lokaliphotos.blob.core.windows.net/attractions/fdeea49d25d10bffadab2f450c053d344d26f1be.jpg \u2014 >400000 bytes, no Wikimedia source",
+    "applied": false
+   },
+   {
+    "check": "photos",
+    "severity": "hard",
+    "level": 1,
+    "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg \u2014 byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+    "applied": false
+   },
+   {
+    "check": "photos",
+    "severity": "hard",
+    "level": 1,
+    "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/ff0596e8d13bb9fd139ef8b5e6c5cc6281d005d8.jpg \u2014 byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/d7012787ffa1ea740e5faf0465237ec87f6445e3.jpg",
+    "applied": false
+   },
+   {
+    "check": "photos",
+    "severity": "hard",
+    "level": 1,
+    "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/462a89ac08eecd5ee224c8d2f4c052bc28894a57.jpg \u2014 vision: historical_photo",
+    "applied": false
+   },
+   {
+    "check": "photos",
+    "severity": "info",
+    "level": 1,
+    "detail": "unresolved: https://lokaliphotos.blob.core.windows.net/attractions/849fe8746175e35f24b2e41209e764a9b5e72dcb.jpg \u2014 >400000 bytes, no Wikimedia source",
+    "applied": false
+   }
+  ],
+  "written": false,
+  "shortage": false,
+  "costUsd": 0.10441
+ }
+}

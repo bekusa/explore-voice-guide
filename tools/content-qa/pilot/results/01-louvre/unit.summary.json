@@ -1,0 +1,5 @@
+{"n":1,"unit_key":"louvre|","name":"Louvre Museum","city":"Paris","qid":"Q19675","verdict":"REVIEW","reason":"reviewer flipped: the proposed photo set still kept a Musée d'Orsay interior (Google PNG) and two copies of one pyramid night photo (curator had not viewed every slide — process fixed for later units)",
+"text":{"patched":true,"level":2,"findings":{"identity":1,"facts":5,"tips":2,"look_for":1,"style":2,"consistency":1},"words":[1146,1184],"gate1":"ok","examples":["'by 1364 a royal residence' → Charles V in the fourteenth century","unsourced WWII details replaced with sourced ones (1939 convoys, Chambord, Valençay)","Hammurabi relief reading framed as debated"]},
+"geo":{"coords":"kept","hours":"Google row already not_found; OSM opening_hours exist"},
+"photos":{"slides_before":11,"hero_today":"SAINTE-CHAPELLE photo — wrong place","removed":["Sainte-Chapelle","Sacré-Cœur","Arc de Triomphe","3 byte-identical Google duplicates"],"still_wrong_after_curator":["Orsay interior PNG","duplicate pyramid night photo"]},
+"aliases":{"accepted":88,"collisions":["Louvre","Museo Louvre → 'Louvre (Paris)'"],"duplicate_guide":"muzej louvre|paris"}}

@@ -1,0 +1,45 @@
+{
+ "unit_key": "hagia sophia|",
+ "slides_before": 3,
+ "slides_after_proposed": 1,
+ "hero_today": "800787d4...jpg (Wikimedia Hagia_Sophia_(228968325).jpeg, Adli Wahid, CC BY-SA 3.0)",
+ "hero_would_change": false,
+ "slides": [
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/800787d463f421e6765a1095a76c3604859d3791.jpg",
+   "file": "Hagia_Sophia_(228968325).jpeg",
+   "verdict": "keep",
+   "reason": "modern exterior, proven, QID-tied; blob is already 1280x774, 232388 B, so the code's 'shrink' verdict is wrong",
+   "viewed": true,
+   "md5": "be10223255b0be63f39734ec74a0f5dc"
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/a8df9bb7c2cebdf6f4e390ea3d44937b697605a9.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "byte-identical duplicate (same md5) of slide 1 under a different blob name",
+   "viewed": true,
+   "md5": "be10223255b0be63f39734ec74a0f5dc"
+  },
+  {
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/800787d463f421e6765a1095a76c3604859d3791.jpg",
+   "file": null,
+   "verdict": "remove",
+   "reason": "same blob as slide 1",
+   "viewed": true
+  }
+ ],
+ "removed": [],
+ "added": [],
+ "would_shrink": 0,
+ "shortage": true,
+ "all_kept_viewed": true,
+ "cost_usd": 0.0259,
+ "unresolved": [
+  "only 1 distinct photo; no interior/detail candidates found by the code; no Commons search done (rate limits)"
+ ],
+ "notes": [
+  "shrink verdict uses original Commons width (2048) instead of the stored blob (1280x774, 232KB); blob already compliant",
+  "dedupe by blob name only: gallery blob a8df... is byte-identical to 800787... and was not flagged as duplicate"
+ ]
+}

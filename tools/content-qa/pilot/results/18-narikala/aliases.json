@@ -1,0 +1,298 @@
+{
+ "unit_key": "narikala fortress|",
+ "qid": "Q155453",
+ "mode": "CF_DRY_RUN=1 (no writes)",
+ "accepted": [
+  {
+   "alias": "Narikala",
+   "aliasNormalized": "narikala",
+   "language": "en",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "Also names another real place (Wikidata homonym); city-qualified only."
+  },
+  {
+   "alias": "ნარიყალა",
+   "aliasNormalized": "ნარიყალა",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "თბილისის ციხე",
+   "aliasNormalized": "თბილისის ციხე",
+   "language": "ka",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "Tbilisi Fortress = ka.wikipedia title, ties to Q155453 (verified). Type word + city: city-qualified only, never bare."
+  },
+  {
+   "alias": "დაბალი ციხე",
+   "aliasNormalized": "დაბალი ციხე",
+   "language": "ka",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ka.wikipedia redirect to Q155453 (verified). Lower fortress = generic type word + qualifier: city-qualified only."
+  },
+  {
+   "alias": "Нарикала",
+   "aliasNormalized": "нарикала",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Тбилисская крепость",
+   "aliasNormalized": "тбилисская крепость",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "Wikidata alias of Q155453. Tbilisi fortress = generic type word + city: city-qualified only."
+  },
+  {
+   "alias": "Nariqala",
+   "aliasNormalized": "nariqala",
+   "language": "de",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "纳里卡拉要塞",
+   "aliasNormalized": "纳里卡拉要塞",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "納里卡拉",
+   "aliasNormalized": "納里卡拉",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "ナリカラ",
+   "aliasNormalized": "ナリカラ",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "ナリカラ要塞",
+   "aliasNormalized": "ナリカラ要塞",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "나리칼라",
+   "aliasNormalized": "나리칼라",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Нарiкала",
+   "aliasNormalized": "нарiкала",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "נריקלה",
+   "aliasNormalized": "נריקלה",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "נָרִיקָלָה",
+   "aliasNormalized": "נָרִיקָלָה",
+   "language": "he",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "נָארִיקָאלָה",
+   "aliasNormalized": "נָארִיקָאלָה",
+   "language": "he",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "ناریکالا",
+   "aliasNormalized": "ناریکالا",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Нарыкала",
+   "aliasNormalized": "нарыкала",
+   "language": "be",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Narikalo",
+   "aliasNormalized": "narikalo",
+   "language": "eo",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Նարիղալա",
+   "aliasNormalized": "նարիղալա",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Ναρικάλα",
+   "aliasNormalized": "ναρικαλα",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Trdnjava Narikala",
+   "aliasNormalized": "trdnjava narikala",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Pevnost Narikala",
+   "aliasNormalized": "pevnost narikala",
+   "language": "cs",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Нариҟала",
+   "aliasNormalized": "нариҟала",
+   "language": "ab",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Narikala Fortress, Tbilisi",
+   "aliasNormalized": "narikala fortress, tbilisi",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "Canonical name + city (dashboard unit text). City-qualified search form."
+  },
+  {
+   "alias": "ნარიყალას ციხე",
+   "aliasNormalized": "ნარიყალას ციხე",
+   "language": "ka",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Նարիկալա ամրոց",
+   "aliasNormalized": "նարիկալա ամրոց",
+   "language": "hy",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false
+  },
+  {
+   "alias": "Крепость Нарикала",
+   "aliasNormalized": "крепость нарикала",
+   "language": "ru",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Shuris Tsikhe",
+   "aliasNormalized": "shuris tsikhe",
+   "language": "en",
+   "source": "old_name_candidate",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "Not tied to Q155453: no en.wikipedia page or redirect (REST 404, search no results). Unverified, kept out."
+  }
+ ],
+ "collisions": [],
+ "duplicate_guides": [
+  {
+   "key": "narikala|თბილისი",
+   "interest": "editors",
+   "title": "Narikala Fortress",
+   "payload_md5": "a355c764c0c8f3da779844e1e313ceb4",
+   "unit_payload_md5": "c08f9b3915919516dcfa9acbb2ba0547",
+   "note": "Different EN payload (896 words vs 626 words in the unit). Not in unit.keys, so the code did not see it. Audit both; keep the better one."
+  }
+ ],
+ "cls_key_writes_dry_run": "not written (dry run)",
+ "key_aliases": [
+  "ნარიყალა",
+  "ნარიყალას ციხე",
+  "Нарикала",
+  "ナリカラ要塞",
+  "纳里卡拉要塞",
+  "Nariqala",
+  "Trdnjava Narikala",
+  "Narikala"
+ ],
+ "wrongly_accepted_by_code_as_bare": [
+  "Тбилисская крепость",
+  "თბილისის ციხე",
+  "დაბალი ციხე"
+ ],
+ "cost_usd": 0.016333,
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 28 accepted (0 rejected); 27 classification rows, 11 guide alias keys written",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "unit enPayload script is 626 words; contract is 900-1500 (text-editor to address)"
+  }
+ ],
+ "wiki_checks": {
+  "en Narikala": "wikibase_item Q155453",
+  "ka თბილისის ციხე": "Q155453, text says ნარიყალა",
+  "ka დაბალი ციხე": "redirect to Q155453",
+  "en Shuris_Tsikhe": "404, no search hits"
+ },
+ "notes": [
+  "code: non-Latin aliases skip the generic/homonym check, so type+city names go bare",
+  "code: city-bucket keys in other scripts (narikala|თბილისი) are not in unit.keys, so duplicate guides are missed"
+ ]
+}

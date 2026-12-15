@@ -1,0 +1,46 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 43.77305556,
+   "lng": 11.25694444
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 43.77305555555556,
+    "lng": 11.256944444444445
+   },
+   "osm": null,
+   "enwiki": {
+    "lat": 43.77305556,
+    "lng": 11.25694444
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": false,
+  "osmVia": "none",
+  "wikidataPrecisionKm": 0.03,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 1,
+  "wrong": [],
+  "ok": [
+   "florence cathedral|florence"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Florence Cathedral, Florence"
+}

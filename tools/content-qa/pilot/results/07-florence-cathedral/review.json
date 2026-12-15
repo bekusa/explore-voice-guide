@@ -1,0 +1,6 @@
+{"unit_key":"florence cathedral|","confirm":false,"flip_to":"REVIEW","problems":[
+{"kind":"photo","detail":"photos.json slide 3 url is CampanileGiotto-01.jpg, an aerial of the separate campanile (the same file listed under rejected), but is labelled 'interior detail (Uccello clock)'. File and url fields are swapped or wrong, so the campanile photo would be added as a cathedral slide.","evidence_url":"https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg"},
+{"kind":"photo","detail":"Slide 2 url is Clock_24_hours_Florence_Cathedral.jpg (clock) but its file/reason say 'facade with rose window, Luca1011 2026-05-13'. The url does not match the described photo, so the real facade photo is not what would be written. Thumbnails could not be fetched (proxy returned error page).","evidence_url":"https://commons.wikimedia.org/wiki/File:Clock_24_hours_Florence_Cathedral.jpg"},
+{"kind":"contract","detail":"Passes gate1: 1046 words, 13 paragraphs, chips 5/4/4. Style CLI read the BEFORE file (852 words, 12 paragraphs). No contract problem in AFTER.","evidence_url":""}
+],
+"facts_checked":"Lantern (Michelozzo 1461, Brunelleschi died 1446), Verrocchio gilt copper ball 1469, Leonardo apprentice, 1600 lightning and larger ball two years later, 114 m, over 4 million bricks all supported by en.wikipedia Florence_Cathedral. Factcheck ok.","cost_usd":0.0}

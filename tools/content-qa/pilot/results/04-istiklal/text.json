@@ -1,0 +1,273 @@
+{
+ "unit_key": "istiklal street|istanbul",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Istiklal Street",
+  "script": "A bell rings twice, and the crowd parts without looking up. A red tram slides past at walking pace, close enough to touch. Under your feet, the paving stones carry the sound of thousands of shoes. Somewhere nearby, chestnuts roast on a cart, and the smoke drifts across the avenue. Music comes from several directions at once: a busker's guitar, a shop speaker, a street drummer. This is Istiklal Street, one of the most famous avenues in Istanbul. Stand still for one minute and let the people move around you.\n\nThe avenue runs for almost one and a half kilometres through the Beyoğlu district, from Taksim Square at the top to Tünel Square near Galata at the bottom. It is a pedestrian street. Only the tram, delivery carts and the occasional police vehicle share the space with people on foot. On weekend evenings the crowd becomes very dense, and walking slows to a shuffle. Locals cross the street every day without a glance. Visitors walk it slowly, reading the facades above the shopfronts.\n\nIn the nineteenth century, this was the Grande Rue de Péra, the main street of Istanbul's European quarter. Foreign embassies built their palaces here. In its cafes and theatres, Turks, Greeks, Armenians, Jews and Levantines met European diplomats, merchants and travellers. The architecture still shows it. Look up and you will see Neoclassical columns, Neo-Gothic arches and Art Nouveau decoration, all styles brought from Europe. At street level, global brands and phone shops occupy the ground floors. The avenue holds both layers at once, the old above and the new below.\n\nAfter the Turkish Republic was founded in 1923, the street received its current name. Istiklal means independence, and the name honours Turkey's victory in its War of Independence. The embassies became consulates when the capital moved to Ankara, but most stayed in their old buildings. Several still stand directly on the avenue behind iron railings, including those of France, Greece, the Netherlands, Russia and Sweden. You can spot their flags between the shops. The renaming marked a shift. A street once shaped by foreign powers became a symbol of the new nation.\n\nThe red tram has a long story. Trams ran along this street for decades, until the original line closed in 1962. Buses and cars then used the street until 1990, when the tram came back as a heritage line. It runs on a single track for the full length of the avenue, with a passing loop at Galatasaray Square. At the lower end waits something older: the Tünel, a short underground funicular that opened in 1875. It climbs the steep slope between the Galata waterfront and the avenue. It is the second-oldest underground urban railway in the world, after the London Underground.\n\nPartway along, an arched entrance opens into Çiçek Pasajı, the Flower Passage. The Naum Theatre stood on this site until the great fire of Pera badly damaged it in 1870. In 1876 a new building rose in its place, first called the Cité de Péra. After the Russian Revolution of 1917, Russian noblewomen who had lost their fortunes opened flower shops inside. The flower shops later gave the passage its Turkish name. Today it holds a row of restaurants and taverns under a glass roof. Step inside for a moment. The noise of the avenue drops away almost at once.\n\nRight beside the passage lies the Balık Pazarı, the fish market. Stalls show the day's fish on crushed ice, and shopkeepers call to people walking by. On one side of the market stands the Armenian church of Üç Horan. The side streets here are full of meyhanes, traditional taverns where friends share mezes, small plates of hot and cold food. The tables are close together, and conversations often last late into the evening. Walk down any of these lanes and you will soon find a free table.\n\nBack on the main avenue stands a large church of red brick, Saint Anthony of Padua. It is the largest Catholic church in Istanbul. It was built between 1906 and 1912 in Venetian Neo-Gothic style, the pointed-arch style of medieval European cathedrals. It sits back from the street behind a courtyard, so many people walk past without noticing it. Mass is still held in several languages. The church is a reminder that Beyoğlu was, and remains, one of the most mixed neighbourhoods in the city: Catholic, Orthodox, Jewish and Muslim, side by side.\n\nNear the avenue's midpoint you reach Galatasaray Square and the tall iron gates of Galatasaray High School. Founded in 1481, it is the oldest secondary school in Turkey. Its lessons combine Turkish and French. The school gave its name to the square, and to one of Turkey's most famous football clubs, founded by its students in 1905. In the square, a monument erected in 1973 marks the fiftieth anniversary of the Republic. Pause at the gates and look through the railings at the school grounds. Generations of writers, statesmen and athletes studied behind them.\n\nThe street has also lived through hard years. In September 1955, during the anti-Greek Istanbul pogrom, many shops along the avenue were looted and wrecked. Between the 1950s and the 1970s, the side streets around the Emek Passage were the home of Yeşilçam, the Turkish film industry. A small street called Yeşilçam Sokağı still keeps the name. In the 1970s and early 1980s, many old residents moved away, and the avenue declined. A revival in the late 1980s and early 1990s restored historic buildings and turned the avenue into a pedestrian street.\n\nToday Istiklal rewards the walker who slows down. Narrow passages branch off between the shops. Some hold secondhand bookstores, others record shops, cafes or art galleries. By evening, street musicians take their corners, and the music runs from Anatolian folk songs to jazz. Cinemas, theatres and old pastry shops sit side by side along the avenue. Venues on and around the street host festivals such as the annual Istanbul Film Festival. Whatever you find here today may be slightly different next year.\n\nBefore you move on, step to the edge of the avenue and stand under one of the old facades. Let the tram pass one more time. Watch the crowd: students, families, vendors and tourists, all moving at their own speed along the same street. People have walked along this line for well over a century, in fezzes, in top hats and now in hooded jackets. The clothes change, but the walk stays the same. When you are ready, pick a direction and join the crowd again.",
+  "key_facts": [
+   "Called Grande Rue de Pera in the nineteenth century",
+   "Tünel funicular at the lower end opened in 1875",
+   "Heritage red tram returned to the avenue in 1990",
+   "Saint Anthony of Padua Church completed in 1912",
+   "Galatasaray football club founded by school students in 1905"
+  ],
+  "look_for": [
+   "Art Nouveau facade of Casa Botter above the shops",
+   "Consulate flags flying behind iron railings",
+   "Glass roof and arched entrance of Çiçek Pasajı",
+   "Single tram track with a passing loop at Galatasaray Square"
+  ],
+  "tips": [
+   "Ride the tram one way, then walk back slowly",
+   "Come early morning to photograph the avenue almost empty",
+   "Explore the meyhane alleys off the fish market for dinner",
+   "Keep valuables zipped; the crowd gets dense on weekend evenings"
+  ]
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "info",
+   "level": 0,
+   "detail": "Guide is about Istiklal Avenue (Q344348), Beyoğlu, Istanbul; title matches; place exists. No wrong-town sentences.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "İstiklal Avenue ... is a 1.4 kilometre (0.87 mi) pedestrian street in the historic Beyoğlu (Pera) district in Istanbul, Turkey."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Tram history wrong/unsupported: trams on the avenue closed in 1962; 'electric trams first ran here in the early twentieth century' unverified. Rewritten to evidenced closure year and 1990 return.",
+   "before": "Electric trams first ran here in the early twentieth century, disappeared for decades, and returned as a heritage line in 1990.",
+   "after": "Trams ran along this street for decades, until the original line closed in 1962. Buses and cars then used the street until 1990, when the tram came back as a heritage line.",
+   "evidence_url": "https://en.wikipedia.org/wiki/T2_(Istanbul_Tram)",
+   "quote": "After the original tram line closed in 1962, the street was still used by buses and cars until 1990."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Tünel superlative made precise; time-sensitive 'still runs every few minutes' removed.",
+   "before": "It is one of the oldest underground passenger railways in the world, and it still runs every few minutes.",
+   "after": "It is the second-oldest underground urban railway in the world, after the London Underground.",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "making it the second-oldest underground urban railway in the world after the London Underground which opened on January 10, 1863"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Crowd figure 'hundreds of thousands of people in a single day' not in evidence; generalized.",
+   "before": "On busy weekend evenings, the crowd can swell to hundreds of thousands of people in a single day.",
+   "after": "On weekend evenings the crowd becomes very dense, and walking slows to a shuffle.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Çiçek Pasajı: fire 'damaged' not 'destroyed' the Naum Theatre; 'modeled on the covered passages of Paris' and 'apartments above' unevidenced, removed; 1876 rebuild and Russian flower sellers after 1917 added from source.",
+   "before": "A great fire swept through Pera in 1870 and destroyed the theatre that stood here. In its place rose an elegant arcade with apartments above and shops below, modeled on the covered passages of Paris.",
+   "after": "The Naum Theatre stood on this site until the great fire of Pera badly damaged it in 1870. In 1876 a new building rose in its place, first called the Cité de Péra.",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C3%87i%C3%A7ek_Pasaj%C4%B1",
+   "quote": "The site of Çiçek Pasajı was originally occupied by the Naum Theatre, which was severely damaged by the Fire of Pera in 1870."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Flower-passage name origin made specific from source.",
+   "before": "Flower sellers later filled it, which gave the passage its name.",
+   "after": "After the Russian Revolution of 1917, Russian noblewomen who had lost their fortunes opened flower shops inside.",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C3%87i%C3%A7ek_Pasaj%C4%B1",
+   "quote": "Following the Russian Revolution of 1917, a number of impoverished noble Russian women, including a baroness, opened flower shops here."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Decline dated wrongly as 'mid twentieth century'; source says 1970s and early 1980s. Moved into new history paragraph with 1955 pogrom, Yeşilçam and the revival (all in tier-1 evidence).",
+   "before": "Beyoğlu faded in the mid twentieth century and filled again decades later.",
+   "after": "In the 1970s and early 1980s, many old residents moved away, and the avenue declined. A revival in the late 1980s and early 1990s restored historic buildings and turned the avenue into a pedestrian street.",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "The avenue briefly fell from grace in the 1970s and early 1980s, when the old Istanbulite inhabitants started moving elsewhere"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Styles imported from Paris and Vienna' unevidenced; generalized to styles brought from Europe, style list from source.",
+   "before": "Neoclassical columns, Art Nouveau ironwork, and ornate stone balconies — styles imported from Paris and Vienna.",
+   "after": "Neoclassical columns, Neo-Gothic arches and Art Nouveau decoration, all styles brought from Europe.",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "in a variety of styles including Neo-Classical, Neo-Gothic, Renaissance Revival, Beaux-Arts, Art Nouveau and First Turkish National Architecture"
+  },
+  {
+   "check": "facts",
+   "severity": "info",
+   "level": 2,
+   "detail": "Saint Anthony: largest Catholic church and 1912 confirmed at tier 2; dates made precise. ('Roman Catholic' kept as 'Catholic'.)",
+   "before": "completed in 1912 in neo-Gothic style",
+   "after": "built between 1906 and 1912 in Venetian Neo-Gothic style",
+   "evidence_url": "https://en.wikipedia.org/wiki/Church_of_St._Anthony_of_Padua,_Istanbul",
+   "quote": "the largest Catholic church in Istanbul ... built between 1906 and 1912 in Venetian Neo-Gothic style"
+  },
+  {
+   "check": "facts",
+   "severity": "info",
+   "level": 2,
+   "detail": "Galatasaray High School: 'operated on this site for centuries' replaced with evidenced founding year and oldest-school fact; Turkish/French instruction and 1905 club confirmed at tier 2; unevidenced 'gates rarely open to visitors' dropped; 1973 Republic monument added.",
+   "before": "A school has operated on this site for centuries, and instruction here has long been in both Turkish and French.",
+   "after": "Founded in 1481, it is the oldest secondary school in Turkey. Its lessons combine Turkish and French.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Galatasaray_High_School",
+   "quote": "established in Istanbul in 1481"
+  },
+  {
+   "check": "style",
+   "severity": "hard",
+   "level": 1,
+   "detail": "Fish-market paragraph purple: personification ('cats patrol ... with total confidence', 'This is where the avenue eats'), river metaphor, dramatic fragments. Rewritten plainly; Üç Horan church added from evidence.",
+   "before": "This is where the avenue eats. If Istiklal is a river, these alleys are its side pools — slower, saltier, and full of conversation.",
+   "after": "The tables are close together, and conversations often last late into the evening. Walk down any of these lanes and you will soon find a free table.",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "the Balık Pazarı (The Fish Market) with the Armenian Üç Horan church to one side"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Figurative lines trimmed: hook fragments ('sharp, metallic'), 'it never really pauses', 'Today it belongs ... to whoever happens to be walking', 'Change is its only constant habit', closing 'rejoin the current'; unevidenced 'granite' paving and winter lights dropped.",
+   "before": "Change is its only constant habit.",
+   "after": "Whatever you find here today may be slightly different next year.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Paragraph count 11 below 12-14 contract; reached 12 with an evidenced history paragraph (1955 pogrom, Yeşilçam, decline, revival).",
+   "before": "11 paragraphs",
+   "after": "12 paragraphs",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "Between the 1950s and 1970s the side streets around the Emek Passage (Emek Pasajı) were home to Yeşilcam"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Art Nouveau ironwork on facades' not findable from chip alone; replaced with a named, evidenced Art Nouveau building.",
+   "before": "Art Nouveau ironwork on facades above the shopfronts",
+   "after": "Art Nouveau facade of Casa Botter above the shops",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "Casa Botter, one of the finest examples of Art Nouveau architecture in Istanbul"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Granite paving' unevidenced; chip re-based on evidenced single track with passing loop.",
+   "before": "Single tram track set into the granite paving",
+   "after": "Single tram track with a passing loop at Galatasaray Square",
+   "evidence_url": "https://en.wikipedia.org/wiki/T2_(Istanbul_Tram)",
+   "quote": "Tram tracks were laid in the middle of the road as a single line, with a passing siding at Galatasaray Square."
+  },
+  {
+   "check": "key_facts",
+   "severity": "info",
+   "level": 0,
+   "detail": "All 5 key_facts confirmed (1912 and 1905 at tier 2). Kept.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "tips",
+   "severity": "info",
+   "level": 0,
+   "detail": "4 tips are place-specific, no prices/hours, nothing misleading. Kept.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "hard",
+   "level": 2,
+   "detail": "insider_desc wrong: 'original 1875 tramline was restored in 1990' conflates the 1875 Tünel funicular with the tram (original tram line closed 1962). outside_desc 'over three million people walk it weekly' unevidenced. desc_patch proposed.",
+   "before": "The original 1875 tramline was restored in 1990.",
+   "after": "see desc_patch",
+   "evidence_url": "https://en.wikipedia.org/wiki/T2_(Istanbul_Tram)",
+   "quote": "the tram was restored and revived in 1990, in the form of the Taksim-Tünel Nostalgia Tramway."
+  },
+  {
+   "check": "consistency",
+   "severity": "info",
+   "level": 0,
+   "detail": "Title 'Istiklal Street' matches list item name; keys city 'istanbul' and '' both carry the payload; estimated_duration_seconds 390 to be recomputed by normalizeGuidePayload (script grew 974 to 1092 words).",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Duplicate guide 'avenue istiklal|' (title 'Avenue Istiklal', 10 paragraphs) is worse: 'nearly two kilometres' (source 1.4 km), tram 'original line that ran here from 1875' and key_fact 'runs on original 1875 route' (false), facades 'rebuilt after fires ... in the nineteen-eighties' unevidenced, heavy purple prose and long sentences. Keep this unit's patched payload and write it to the 'avenue istiklal|' key too (level 2 for that key).",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Avenue",
+   "quote": "İstiklal Avenue ... is a 1.4 kilometre (0.87 mi) pedestrian street"
+  }
+ ],
+ "style_before": {
+  "words": 974,
+  "paragraphs": 11,
+  "sentences": 71,
+  "medianSentence": 14,
+  "shareOver22": 0.056,
+  "commasPerSentence": 0.96,
+  "flesch": 57,
+  "banned": [],
+  "over30": []
+ },
+ "style_after": {
+  "words": 1092,
+  "paragraphs": 12,
+  "sentences": 80,
+  "medianSentence": 14,
+  "shareOver22": 0.0375,
+  "commasPerSentence": 0.95,
+  "flesch": 57,
+  "banned": [],
+  "over30": [],
+  "gate1": {
+   "hard": [],
+   "soft": []
+  }
+ },
+ "desc_patch": {
+  "outside_desc": "Istanbul's best-known pedestrian avenue runs for 1.4 kilometres through Beyoğlu, from Tünel Square to Taksim Square. Late Ottoman buildings in Neo-Classical, Neo-Gothic and Art Nouveau styles line it, holding shops, cafés, churches, consulates and cinemas, while the historic red tram runs down the middle.",
+  "insider_desc": "Ride the nostalgic tram, revived in 1990, then walk back down. Step into Çiçek Pasajı and the fish market beside it, and finish at the Tünel funicular of 1875.",
+  "before": {
+   "outside_desc": "Istanbul's main pedestrian boulevard runs 1.4 kilometres through Beyoğlu, lined with 19th-century architecture, international shops, cafés, and the historic red tram. Over three million people walk it weekly, making it one of the world's busiest pedestrian streets.",
+   "insider_desc": "Visit late afternoon when the tram bell rings through the crowd and side alleys open into quiet courtyards with tea gardens. The original 1875 tramline was restored in 1990."
+  },
+  "level": 2,
+  "listId": "abe31d73-2f73-4383-bc10-ba79e0925c2f",
+  "index": 0
+ },
+ "duplicate_choice": {
+  "keep": "istiklal street|istanbul (patched)",
+  "lose": "avenue istiklal|",
+  "reason": "duplicate has two false facts (nearly two kilometres; tram on an 1875 route), purple prose, 10 paragraphs"
+ },
+ "cost_usd": 0.013447
+}

@@ -1,0 +1,567 @@
+{
+ "accepted": [
+  {
+   "alias": "Palais du Louvre",
+   "aliasNormalized": "palais du louvre",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "ლუვრის სასახლე",
+   "aliasNormalized": "ლუვრის სასახლე",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Louvre Sarayı",
+   "aliasNormalized": "louvre sarayi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Луврский дворец",
+   "aliasNormalized": "луврскии дворец",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Le Louvre",
+   "aliasNormalized": "le louvre",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): French with definite article 'The Louvre' - while it refers to the palace, the bare name 'Louvre' could ambiguously refer to the museum or other Louvre sites",
+   "judge_tie": "frwiki REST: redirect to Palais du Louvre, wikibase_item Q1075988; kept city-qualified only",
+   "bucket": "city_only"
+  },
+  {
+   "alias": "Palacio del Louvre",
+   "aliasNormalized": "palacio del louvre",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palacio de Louvre",
+   "aliasNormalized": "palacio de louvre",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "palazzo del Louvre",
+   "aliasNormalized": "palazzo del louvre",
+   "language": "it",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palácio do Louvre",
+   "aliasNormalized": "palacio do louvre",
+   "language": "pt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "قصر اللوفر",
+   "aliasNormalized": "قصر اللوفر",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "ルーヴル宮殿",
+   "aliasNormalized": "ルーヴル宮殿",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "ルーブル宮",
+   "aliasNormalized": "ルーブル宮",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "ルーブル宮殿",
+   "aliasNormalized": "ルーブル宮殿",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "ルーヴル宮",
+   "aliasNormalized": "ルーヴル宮",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "루브르 궁전",
+   "aliasNormalized": "루브르 궁전",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "루브르 궁",
+   "aliasNormalized": "루브르 궁",
+   "language": "ko",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "लूव्र महल",
+   "aliasNormalized": "लूव्र महल",
+   "language": "hi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Луврський палац",
+   "aliasNormalized": "луврськии палац",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "ארמון הלובר",
+   "aliasNormalized": "ארמון הלובר",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "کاخ لوور",
+   "aliasNormalized": "کاخ لوور",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Luvr sarayı",
+   "aliasNormalized": "luvr sarayi",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "cung điện Louvre",
+   "aliasNormalized": "cung dien louvre",
+   "language": "vi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Louverský palác",
+   "aliasNormalized": "louversky palac",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palác Louvre",
+   "aliasNormalized": "palac louvre",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place",
+   "judge_tie": "cswiki REST: resolves to Palais du Louvre, wikibase_item Q1075988; kept city-qualified only",
+   "bucket": "city_only"
+  },
+  {
+   "alias": "Palaciu del Louvre",
+   "aliasNormalized": "palaciu del louvre",
+   "language": "ast",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palez al Louvre",
+   "aliasNormalized": "palez al louvre",
+   "language": "br",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Louvre jauregia",
+   "aliasNormalized": "louvre jauregia",
+   "language": "eu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Istana Louvre",
+   "aliasNormalized": "istana louvre",
+   "language": "ms",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Pallati i Luvrit",
+   "aliasNormalized": "pallati i luvrit",
+   "language": "sq",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "لووغ محل",
+   "aliasNormalized": "لووغ محل",
+   "language": "ur",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Լուվրի պալատ",
+   "aliasNormalized": "լուվրի պալատ",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Louvrska palača",
+   "aliasNormalized": "louvrska palaca",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Παλάτι του Λούβρου",
+   "aliasNormalized": "παλατι του λουβρου",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palatul Luvru",
+   "aliasNormalized": "palatul luvru",
+   "language": "ro",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place",
+   "judge_tie": "rowiki REST: title Palatul Luvru, wikibase_item Q1075988; kept city-qualified only",
+   "bucket": "city_only"
+  },
+  {
+   "alias": "Палата Лувр",
+   "aliasNormalized": "палата лувр",
+   "language": "sr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Luvr saroyi",
+   "aliasNormalized": "luvr saroyi",
+   "language": "uz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Луврын ордон",
+   "aliasNormalized": "луврын ордон",
+   "language": "mn",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Луўрскі палац",
+   "aliasNormalized": "луурскі палац",
+   "language": "be",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Палац Луўра",
+   "aliasNormalized": "палац луура",
+   "language": "be",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Кохи Лувр",
+   "aliasNormalized": "кохи лувр",
+   "language": "tg",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palaco Luvro",
+   "aliasNormalized": "palaco luvro",
+   "language": "eo",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "judge_tie": "Wikidata label of the QID (no Wikipedia check needed)",
+   "bucket": "bare"
+  },
+  {
+   "alias": "Palatio del Louvre",
+   "aliasNormalized": "palatio del louvre",
+   "language": "ia",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Château du Louvre",
+   "aliasNormalized": "chateau du louvre",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  },
+  {
+   "alias": "Louvre Palace, Paris",
+   "aliasNormalized": "louvre palace, paris",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null,
+   "bucket": "bare"
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "卢浮宫",
+   "aliasNormalized": "卢浮宫",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "too short",
+   "bucket": null
+  },
+  {
+   "alias": "罗浮宫",
+   "aliasNormalized": "罗浮宫",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "too short",
+   "bucket": null
+  },
+  {
+   "alias": "Porte des Lions",
+   "aliasNormalized": "porte des lions",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": false,
+   "ambiguous": true,
+   "reason": "judge: The Porte des Lions is a specific gate/entrance that is part of the Louvre complex, making it a sub-part of the Louvre Palace rather than the palace as a whole. It is also ambiguous: 'Porte des Lions' (Lions' Gate / Gate of the Lions) is a name shared by several real places (e.g. a gate at the Alhambra, the Lions' Gate in Jerusalem), so a traveller typing this name alone could plausibly mean another place.",
+   "bucket": null
+  },
+  {
+   "alias": "Лувр",
+   "aliasNormalized": "лувр",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "museum route: ruwiki REST wikibase_item Q19675 (the Louvre Museum), not Q1075988",
+   "bucket": null
+  },
+  {
+   "alias": "Колоннада Лувра",
+   "aliasNormalized": "колоннада лувра",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "part: Colonnade of the Louvre is a part of the palace, not the palace",
+   "bucket": null
+  },
+  {
+   "alias": "Louvre",
+   "aliasNormalized": "louvre",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "museum route: dewiki REST wikibase_item Q19675 (the Louvre Museum); bare Louvre is the museum's key",
+   "bucket": null
+  },
+  {
+   "alias": "Luwr",
+   "aliasNormalized": "luwr",
+   "language": "pl",
+   "source": "wikidata_label",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "museum route: plwiki REST wikibase_item Q19675 (the Louvre Museum article)",
+   "bucket": null
+  }
+ ],
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "soft",
+   "detail": "classification collision: \"Louvre\" → Louvre (Paris), not Louvre Palace",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key louvre|paris: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 48 accepted (3 rejected); 47 classification rows, 44 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "costUsd": 0.043964,
+ "judge": {
+  "model": "claude-haiku-5-5 (curator), WebFetch checks by curator",
+  "wikipedia_checked": [
+   "Le Louvre",
+   "Louvre",
+   "Luwr",
+   "Palaco Luvro",
+   "Palatul Luvru",
+   "Palác Louvre",
+   "Лувр"
+  ],
+  "checked_at": "2026-12-15"
+ },
+ "collisions": [
+  {
+   "alias": "Louvre",
+   "points_to": "Louvre (Paris), Q19675 classification row (museum)"
+  },
+  {
+   "alias": "Louvre|paris (guide key)",
+   "points_to": "EN guide row with a different payload, not written; probably the museum guide (to confirm)"
+  }
+ ],
+ "duplicate_guides": [],
+ "bare_count": 41,
+ "city_only_count": 3
+}

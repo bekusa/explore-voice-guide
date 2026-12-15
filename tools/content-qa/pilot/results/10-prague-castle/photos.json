@@ -1,0 +1,146 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/b25de18d30dd76337199168366efb263818ca089.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/bd5746868164ec56718aaba8c05648299e622262.jpg"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/b25de18d30dd76337199168366efb263818ca089.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg/3840px-Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+   "file": "Karlův_most_Praha,_Staré_Město_20170810_007.jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "info": {
+    "file": "Karlův most Praha, Staré Město 20170810 007.jpg",
+    "width": 6016,
+    "height": 4016,
+    "date": "2017-08-04",
+    "author": "Tilman2007",
+    "licence": "CC BY-SA 4.0",
+    "categories": [
+     "CC-BY-SA-4.0",
+     "Charles Bridge",
+     "GFDL",
+     "License migration redundant",
+     "Self-published work",
+     "Uploaded with pattypan",
+     "Views of Prague Castle from Smetanovo nábřeží"
+    ]
+   },
+   "year": 2017,
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 345977
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/bd5746868164ec56718aaba8c05648299e622262.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "unresolved",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 1280,
+   "bytes": 444328,
+   "reason": ">400000 bytes, no Wikimedia source"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/8e90d741797fb4c450a4a0d8b4d9bc863c72be88.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/b25de18d30dd76337199168366efb263818ca089.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/54d8edc99df7243007be85033c9d2accc53be1ce.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/b25de18d30dd76337199168366efb263818ca089.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/1d33581adc947645ebbf83863e95de5bf4eca6c7.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "drawing_or_art",
+   "reason": "curator: engraving"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/e948e22b4e5eac715c29003731ceab74e27f2212.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "historical_photo",
+   "reason": "curator: historical photo"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/7971b6331689ac081d4c49e6423ab2b66a1fbac4.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "historical_photo",
+   "reason": "curator: historical print"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "unresolved: https://lokaliphotos.blob.core.windows.net/attractions/bd5746868164ec56718aaba8c05648299e622262.jpg — >400000 bytes, no Wikimedia source",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/8e90d741797fb4c450a4a0d8b4d9bc863c72be88.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/b25de18d30dd76337199168366efb263818ca089.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/54d8edc99df7243007be85033c9d2accc53be1ce.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/b25de18d30dd76337199168366efb263818ca089.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/1d33581adc947645ebbf83863e95de5bf4eca6c7.jpg — curator: engraving",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/e948e22b4e5eac715c29003731ceab74e27f2212.jpg — curator: historical photo",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/7971b6331689ac081d4c49e6423ab2b66a1fbac4.jpg — curator: historical print",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.129105
+}

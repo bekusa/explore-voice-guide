@@ -1,0 +1,88 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "soft",
+   "level": 1,
+   "detail": "4 list item(s) carry an off pin (max 3.22 km)"
+  },
+  {
+   "check": "hours",
+   "severity": "hard",
+   "detail": "narikala fortress|tbilisi: Google says CLOSED_TEMPORARILY with a matching pin — verify whether the place itself is closed → REVIEW"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "verdictHint": "REVIEW",
+ "coords": {
+  "before": {
+   "lat": 41.68777778,
+   "lng": 44.80861111
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 41.68777778,
+    "lng": 44.80861111
+   },
+   "osm": {
+    "lat": 41.6877288,
+    "lng": 44.8091111
+   },
+   "enwiki": {
+    "lat": 41.68777778,
+    "lng": 44.80861111
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0.03,
+  "listItemsOff": [
+   {
+    "listId": "ffe8737b-2fb3-440f-ba69-af793a79b473",
+    "language": "en",
+    "index": 0,
+    "km": 3.22
+   },
+   {
+    "listId": "5bceba63-6637-4348-b719-9036839242f3",
+    "language": "ka",
+    "index": 0,
+    "km": 3.22
+   },
+   {
+    "listId": "df93dd82-d814-41d4-ba55-741879f1360f",
+    "language": "hy",
+    "index": 0,
+    "km": 3.22
+   },
+   {
+    "listId": "8a11f7c7-3acb-4dd3-b977-82fd822c89f5",
+    "language": "ru",
+    "index": 0,
+    "km": 3.22
+   }
+  ]
+ },
+ "hours": {
+  "rows": 2,
+  "wrong": [],
+  "ok": [
+   "narikala fortress|tbilisi"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Narikala Fortress, Tbilisi"
+}

@@ -1,0 +1,6 @@
+{"n":11,"unit_key":"valley of the kings|luxor","name":"Valley of the Kings","city":"Luxor","qid":"Q133423","verdict":"FIXED (dry run)","reviewer":"confirm (did not re-open URLs; minor wording note)",
+"text":{"patched":true,"level":2,"words":[1064,1062],"gate1":"ok (soft paragraph_length_off:8)","examples":["Deir el-Medina 'over the ridge to the west' → to the south","workers walked daily → slept in a ridge camp during shifts","'blue ceilings with yellow stars' → 'night-sky ceilings'"],"desc_patch":"outside_desc said tombs 'contain the mummies and treasures of Ramesses II and Seti I' — robbed, mummies in Cairo"},
+"duplicate":{"other_key":"valley of the kings|","choice":"keep luxor payload; bare key homonym-unsafe (Tibet namesake); 'valley of the kings|deir el-medina' misfiled city → re-key"},
+"geo":{"coords":"kept","hours":"2 Google rows plausible"},
+"photos":{"slides_before":6,"final":3,"hero_today":"1995 faded 860x605 scan (pilot test case confirmed)","hero_after":"modern sunrise view (1280 px)","removed":["500 px copy of the 1995 scan","map","drawing"],"note":"1995 scan kept as slide 3 only (vision/metadata could not judge its quality)"},
+"aliases":{"accepted":109,"city_only":30,"homonym":"bare 'Valley of the Kings' forms city-only (Tibet namesake) — now enforced in code"}}

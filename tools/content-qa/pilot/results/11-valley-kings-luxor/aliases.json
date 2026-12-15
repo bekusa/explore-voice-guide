@@ -1,0 +1,1110 @@
+{
+  "unit_key": "valley of the kings|luxor",
+  "qid": "Q133423",
+  "unit_text": "Valley of the Kings, Luxor",
+  "accepted": [
+    {
+      "alias": "Valley of the Gates of the Kings",
+      "aliasNormalized": "valley of the gates of the kings",
+      "language": "en",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Krallar Vadisi",
+      "aliasNormalized": "krallar vadisi",
+      "language": "tr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Firavunlar vadisi",
+      "aliasNormalized": "firavunlar vadisi",
+      "language": "tr",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Долина Царей",
+      "aliasNormalized": "долина цареи",
+      "language": "ru",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Tal der Könige",
+      "aliasNormalized": "tal der konige",
+      "language": "de",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Tal der Pharaonen",
+      "aliasNormalized": "tal der pharaonen",
+      "language": "de",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "vallée des Rois",
+      "aliasNormalized": "vallee des rois",
+      "language": "fr",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "also names another place"
+    },
+    {
+      "alias": "Valle de los Reyes",
+      "aliasNormalized": "valle de los reyes",
+      "language": "es",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Valle dei Re",
+      "aliasNormalized": "valle dei re",
+      "language": "it",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vale dos Reis",
+      "aliasNormalized": "vale dos reis",
+      "language": "pt",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "وادي الملوك",
+      "aliasNormalized": "وادي الملوك",
+      "language": "ar",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "帝王谷陵墓群",
+      "aliasNormalized": "帝王谷陵墓群",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "王家の谷",
+      "aliasNormalized": "王家の谷",
+      "language": "ja",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "왕가의 계곡",
+      "aliasNormalized": "왕가의 계곡",
+      "language": "ko",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "왕들의 계곡",
+      "aliasNormalized": "왕들의 계곡",
+      "language": "ko",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "왕가의 골짜기",
+      "aliasNormalized": "왕가의 골짜기",
+      "language": "ko",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "राजाओं की घाटी",
+      "aliasNormalized": "राजाओं की घाटी",
+      "language": "hi",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Dolina Królów",
+      "aliasNormalized": "dolina krolow",
+      "language": "pl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Долина царів",
+      "aliasNormalized": "долина царів",
+      "language": "uk",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "עמק המלכים",
+      "aliasNormalized": "עמק המלכים",
+      "language": "he",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "دره پادشاهان",
+      "aliasNormalized": "دره پادشاهان",
+      "language": "fa",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "دره‌ی پادشاهان",
+      "aliasNormalized": "دره‌ی پادشاهان",
+      "language": "fa",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "دره ی پادشاهان",
+      "aliasNormalized": "دره ی پادشاهان",
+      "language": "fa",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "درهٔ پادشاهان",
+      "aliasNormalized": "درهٔ پادشاهان",
+      "language": "fa",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vallei der Koningen",
+      "aliasNormalized": "vallei der koningen",
+      "language": "nl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Dal der Koningen",
+      "aliasNormalized": "dal der koningen",
+      "language": "nl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vallei van de Koningen",
+      "aliasNormalized": "vallei van de koningen",
+      "language": "nl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Koningsvallei",
+      "aliasNormalized": "koningsvallei",
+      "language": "nl",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Konungarnas dal",
+      "aliasNormalized": "konungarnas dal",
+      "language": "sv",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Királyok völgye",
+      "aliasNormalized": "kiralyok volgye",
+      "language": "hu",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Kuninkaiden laakso",
+      "aliasNormalized": "kuninkaiden laakso",
+      "language": "fi",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Thung lũng các vị Vua",
+      "aliasNormalized": "thung lung cac vi vua",
+      "language": "vi",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Thung lũng của các vị vua",
+      "aliasNormalized": "thung lung cua cac vi vua",
+      "language": "vi",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Thung lũng các Vua",
+      "aliasNormalized": "thung lung cac vua",
+      "language": "vi",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Thung lũng các ông hoàng",
+      "aliasNormalized": "thung lung cac ong hoang",
+      "language": "vi",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vall dels Reis",
+      "aliasNormalized": "vall dels reis",
+      "language": "ca",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Долина краљева",
+      "aliasNormalized": "долина краљева",
+      "language": "sr",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Valea Regilor",
+      "aliasNormalized": "valea regilor",
+      "language": "ro",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Lembah Para Raja",
+      "aliasNormalized": "lembah para raja",
+      "language": "id",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Lembah Raja-Raja",
+      "aliasNormalized": "lembah raja-raja",
+      "language": "id",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Kongernes Dal",
+      "aliasNormalized": "kongernes dal",
+      "language": "da",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Wadi el Muluk",
+      "aliasNormalized": "wadi el muluk",
+      "language": "da",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Wadi el-Muluk",
+      "aliasNormalized": "wadi el-muluk",
+      "language": "da",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Долина на царете",
+      "aliasNormalized": "долина на царете",
+      "language": "bg",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Долината на Царете",
+      "aliasNormalized": "долината на царете",
+      "language": "bg",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vallei van die Konings",
+      "aliasNormalized": "vallei van die konings",
+      "language": "af",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "وادى الملوك",
+      "aliasNormalized": "وادى الملوك",
+      "language": "arz",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Valle de los Reis",
+      "aliasNormalized": "valle de los reis",
+      "language": "ast",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Батшалар үҙәне",
+      "aliasNormalized": "батшалар үҙәне",
+      "language": "ba",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Даліна Цароў",
+      "aliasNormalized": "даліна цароу",
+      "language": "be",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but 'Valley of the Kings' is used for another location (Qonggyai County) in the app"
+    },
+    {
+      "alias": "Traoñienn ar Rouaned",
+      "aliasNormalized": "traonienn ar rouaned",
+      "language": "br",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but could be confused with other Valley of the Kings"
+    },
+    {
+      "alias": "Dolina kraljeva",
+      "aliasNormalized": "dolina kraljeva",
+      "language": "bs",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Dyffryn y Brenhinoedd",
+      "aliasNormalized": "dyffryn y brenhinoedd",
+      "language": "cy",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Κοιλάδα των Βασιλέων",
+      "aliasNormalized": "κοιλαδα των βασιλεων",
+      "language": "el",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Valo de la Reĝoj",
+      "aliasNormalized": "valo de la regoj",
+      "language": "eo",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Kuningate org",
+      "aliasNormalized": "kuningate org",
+      "language": "et",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Erregeen harana",
+      "aliasNormalized": "erregeen harana",
+      "language": "eu",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Gleann na Ríthe",
+      "aliasNormalized": "gleann na rithe",
+      "language": "ga",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Val dos Reis",
+      "aliasNormalized": "val dos reis",
+      "language": "gl",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Արքաների հովիտ",
+      "aliasNormalized": "արքաների հովիտ",
+      "language": "hy",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Valles Regum",
+      "aliasNormalized": "valles regum",
+      "language": "la",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' in Latin - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Dall vun de Kinneken",
+      "aliasNormalized": "dall vun de kinneken",
+      "language": "lb",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Karalių slėnis",
+      "aliasNormalized": "karaliu slenis",
+      "language": "lt",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Valdnieku ieleja",
+      "aliasNormalized": "valdnieku ieleja",
+      "language": "lv",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Долина на кралевите",
+      "aliasNormalized": "долина на кралевите",
+      "language": "mk",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Kongedalen",
+      "aliasNormalized": "kongedalen",
+      "language": "nn",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Kongenes dal",
+      "aliasNormalized": "kongenes dal",
+      "language": "nn",
+      "source": "wikidata_alias",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Konganes Dal",
+      "aliasNormalized": "konganes dal",
+      "language": "nn",
+      "source": "wikidata_alias",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Wabi Biban el-Moluk",
+      "aliasNormalized": "wabi biban el-moluk",
+      "language": "nn",
+      "source": "wikidata_alias",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Arabic/Egyptian name for Valley of the Kings - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Vath deus Reis",
+      "aliasNormalized": "vath deus reis",
+      "language": "oc",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Údolie kráľov",
+      "aliasNormalized": "udolie kralov",
+      "language": "sk",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "Dolina kraljev",
+      "aliasNormalized": "dolina kraljev",
+      "language": "sl",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "மன்னர்களின் சமவெளி",
+      "aliasNormalized": "மன்னர்களின் சமவெளி",
+      "language": "ta",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "หุบเขากษัตริย์",
+      "aliasNormalized": "หุบเขากษัตริย์",
+      "language": "th",
+      "source": "wikidata_label",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): Direct translation of 'Valley of the Kings' - refers to the same place in Egypt, but ambiguous due to same name elsewhere"
+    },
+    {
+      "alias": "The Valley of the Kings",
+      "aliasNormalized": "the valley of the kings",
+      "language": "th",
+      "source": "wikidata_alias",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): bare English form of the place name shared with the Tibetan Valley of the Kings (Qonggyai County, Q750107); curator override"
+    },
+    {
+      "alias": "Lambak ng mga Hari",
+      "aliasNormalized": "lambak ng mga hari",
+      "language": "tl",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "وادی ملوک",
+      "aliasNormalized": "وادی ملوک",
+      "language": "ur",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "טאל פון די מלכים",
+      "aliasNormalized": "טאל פון די מלכים",
+      "language": "yi",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "טאָל פֿון די מלכים",
+      "aliasNormalized": "טאָל פֿון די מלכים",
+      "language": "yi",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Ìfonífojì àwọn Ọba",
+      "aliasNormalized": "ifonifoji awon oba",
+      "language": "yo",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "রাজাদের উপত্যকা",
+      "aliasNormalized": "রাজাদের উপত্যকা",
+      "language": "bn",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Údolí králů",
+      "aliasNormalized": "udoli kralu",
+      "language": "cs",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Lugina e Mbretërve",
+      "aliasNormalized": "lugina e mbreterve",
+      "language": "sq",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Siong han mga Hadi",
+      "aliasNormalized": "siong han mga hadi",
+      "language": "war",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "രാജാക്കന്മാരുടെ താഴ്വര",
+      "aliasNormalized": "രാജാക്കന്മാരുടെ താഴ്വര",
+      "language": "ml",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Dooxada Boqortooyada",
+      "aliasNormalized": "dooxada boqortooyada",
+      "language": "so",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Bonde la Wafalme",
+      "aliasNormalized": "bonde la wafalme",
+      "language": "sw",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Lohasahan'ny Mpanjaka",
+      "aliasNormalized": "lohasahan'ny mpanjaka",
+      "language": "mg",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Ndagwurugwu ndị eze",
+      "aliasNormalized": "ndagwurugwu ndi eze",
+      "language": "ig",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Bab el-molok",
+      "aliasNormalized": "bab el-molok",
+      "language": "ig",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Bab el-molouk",
+      "aliasNormalized": "bab el-molouk",
+      "language": "ig",
+      "source": "wikidata_alias",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Shohlar Vodiysi",
+      "aliasNormalized": "shohlar vodiysi",
+      "language": "uz",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Glion ny Reeghyn",
+      "aliasNormalized": "glion ny reeghyn",
+      "language": "gv",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vale Wa yo",
+      "aliasNormalized": "vale wa yo",
+      "language": "ht",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "رازن ہِنٛز وادی",
+      "aliasNormalized": "رازن ہِنٛز وادی",
+      "language": "ks",
+      "source": "wikidata_label",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Biban el Moluk",
+      "aliasNormalized": "biban el moluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Vally of kings",
+      "aliasNormalized": "vally of kings",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): bare English form of the place name shared with the Tibetan Valley of the Kings (Qonggyai County, Q750107); curator override"
+    },
+    {
+      "alias": "Kings Valley",
+      "aliasNormalized": "kings valley",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): bare English form of the place name shared with the Tibetan Valley of the Kings (Qonggyai County, Q750107); curator override"
+    },
+    {
+      "alias": "Valley of Kings",
+      "aliasNormalized": "valley of kings",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": true,
+      "routing": "city_only",
+      "reason": "ambiguous (city-qualified only): bare English form of the place name shared with the Tibetan Valley of the Kings (Qonggyai County, Q750107); curator override"
+    },
+    {
+      "alias": "Wadyein",
+      "aliasNormalized": "wadyein",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": "tied by curator: en.wikipedia redirect resolves to Q133423"
+    },
+    {
+      "alias": "Wadi Biban el Muluk",
+      "aliasNormalized": "wadi biban el muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Biban el-Muluk",
+      "aliasNormalized": "biban el-muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Biban el Muluk",
+      "aliasNormalized": "biban el muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Wādī al Mulūk",
+      "aliasNormalized": "wadi al muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Wādī Abwāb al Mulūk",
+      "aliasNormalized": "wadi abwab al muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Wadi el-Biban el-Muluk",
+      "aliasNormalized": "wadi el-biban el-muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Wadi Biban al-Muluk",
+      "aliasNormalized": "wadi biban al-muluk",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Valley of the Tombs of the Kings",
+      "aliasNormalized": "valley of the tombs of the kings",
+      "language": "en",
+      "source": "wp_redirect",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    },
+    {
+      "alias": "Valley of the Kings, Luxor",
+      "aliasNormalized": "valley of the kings, luxor",
+      "language": "en",
+      "source": "form_variant",
+      "ambiguous": false,
+      "routing": "bare_and_city",
+      "reason": null
+    }
+  ],
+  "rejected": [
+    {
+      "alias": "Tumbas reales que faltan en el Valle de los Reyes",
+      "aliasNormalized": "tumbas reales que faltan en el valle de los reyes",
+      "language": "es",
+      "source": "wikidata_alias",
+      "reason": "judge: This phrase means 'Royal tombs missing in the Valley of the Kings' — it describes a subset or concept related to the valley (missing tombs), not a name for the Valley of the Kings itself. It refers to a part/aspect of the place, not the whole."
+    },
+    {
+      "alias": "帝王谷",
+      "aliasNormalized": "帝王谷",
+      "language": "zh",
+      "source": "wikidata_label",
+      "reason": "too short"
+    },
+    {
+      "alias": "国王谷",
+      "aliasNormalized": "国王谷",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "reason": "too short"
+    },
+    {
+      "alias": "王陵谷",
+      "aliasNormalized": "王陵谷",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "reason": "too short"
+    },
+    {
+      "alias": "王谷",
+      "aliasNormalized": "王谷",
+      "language": "zh",
+      "source": "wikidata_alias",
+      "reason": "too short"
+    },
+    {
+      "alias": "West Valley of the Kings",
+      "aliasNormalized": "west valley of the kings",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: The West Valley (also known as Valley of the Monkeys) is a distinct sub-valley branching off from the main Valley of the Kings — it is a part of the broader valley complex, not the whole. Additionally, there is a 'Valley of the Kings' in Qonggyai County (Tibet) in the app's similar names, adding potential ambiguity."
+    },
+    {
+      "alias": "East Valley of the Kings",
+      "aliasNormalized": "east valley of the kings",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "judge: The East Valley is the main branch of the Valley of the Kings and overlaps heavily with common usage, but it technically designates only the eastern portion — a part of the whole. A traveller could also confuse it with the Qonggyai 'Valley of the Kings' listed in similar names."
+    },
+    {
+      "alias": "KV12, Valley of the Kings",
+      "aliasNormalized": "kv12, valley of the kings",
+      "language": null,
+      "source": "user_log",
+      "reason": "judge: KV12 is a specific individual tomb within the Valley of the Kings. This name refers to that particular tomb (a part of the valley), not the Valley of the Kings as a whole."
+    },
+    {
+      "alias": "Tombe de Ramsès VI",
+      "aliasNormalized": "tombe de ramses vi",
+      "language": "fr",
+      "source": "user_log",
+      "reason": "judge: French for 'Tomb of Ramesses VI' (KV9) — a specific individual tomb located inside the Valley of the Kings. It is a distinct sub-place (part of the valley), not the valley itself."
+    },
+    {
+      "alias": "Tombe de Ramsès III",
+      "aliasNormalized": "tombe de ramses iii",
+      "language": "fr",
+      "source": "user_log",
+      "reason": "judge: French for 'Tomb of Ramesses III' (KV11) — a specific individual tomb located inside the Valley of the Kings. It is a distinct sub-place (part of the valley), not the valley itself."
+    },
+    {
+      "alias": "Valley of the Baboons",
+      "aliasNormalized": "valley of the baboons",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "part: names the West Valley sub-valley of the Valley of the Kings complex (Wikipedia redirect resolves to the whole valley, but the name denotes a part); rejected by curator"
+    },
+    {
+      "alias": "Valley of the Monkeys",
+      "aliasNormalized": "valley of the monkeys",
+      "language": "en",
+      "source": "wp_redirect",
+      "reason": "part: names the West Valley sub-valley of the Valley of the Kings complex (Wikipedia redirect resolves to the whole valley, but the name denotes a part); rejected by curator"
+    }
+  ],
+  "collisions": [
+    {
+      "alias": "valley of kings",
+      "points_to": "Valley of the Kings, Luxor (existing bare cached_classifications row, same place; bare route is homonym-unsafe)"
+    },
+    {
+      "alias": "valley of the kings",
+      "points_to": "Valley of the Kings, Luxor (existing bare classification row; homonym-unsafe, not written by this run)"
+    }
+  ],
+  "duplicate_guides": [
+    {
+      "key": "valley of the kings|",
+      "note": "EN editors row, different payload (Egyptian content, title Valley of the Kings, 5486-char script vs canonical 6068); audit both, keep better"
+    },
+    {
+      "key": "valley of the kings|deir el-medina",
+      "note": "wrong-city key with payload identical to canonical; misfiled (city is a village), level 2"
+    }
+  ],
+  "namesake_not_duplicate": "valley of the kings|qonggyai county (Q750107, Tibet) — different place, excluded from duplicates",
+  "findings": [
+    {
+      "check": "aliases",
+      "severity": "info",
+      "detail": "aliases: 111 accepted (10 rejected); 82 classification rows, 138 guide alias keys written",
+      "applied": false
+    },
+    {
+      "check": "aliases",
+      "severity": "hard",
+      "detail": "2 EN editors row(s) under this unit's names carry a different payload (duplicate guide)",
+      "applied": false
+    }
+  ],
+  "costUsd": 0.089533
+}

@@ -1,0 +1,3 @@
+{"n":13,"unit_key":"sarpi beach|","name":"Sarpi Beach","city":"Sarpi (Adjara)","qid":null,"verdict":"REVIEW","reason":"no QID resolved (Wikidata/Wikipedia lookups rate-limited; no exact item found) — PROMPT: no QID → REVIEW, nothing written",
+"photos":{"slides":0,"paolo_sarpi_engraving":"no longer present anywhere (old defect already gone)","other_rows":["'|poti||sarpi' is a raw lh3.googleusercontent URL (expiring, not mirrored to Azure) under a wrong city","'|sarpi||gonio fortress' rows belong to Gonio Fortress"]},
+"code_gaps":["no name-based photo search when QID is missing","photo-key lookup only exact '||<name>'"]}

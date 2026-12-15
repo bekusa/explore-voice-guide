@@ -1,0 +1,3 @@
+{"unit_key":"louvre|","accepted":88,"rejected":95,"collisions":[{"alias":"Louvre","points_to":"Louvre (Paris)"},{"alias":"Museo Louvre","points_to":"Louvre (Paris)"}],"duplicate_guides":["muzej louvre|paris"],"cost_usd":0.21,
+"code_bugs":["aliases.ts: 'generic type words only' reason printed on bare names without type words (ka ლუვრი, ru Лувр)","aliases.ts: accepted=true kept on an alias whose classification collides (Museo Louvre)"],
+"note":"ambiguous local-script names left rejected (not tied this run); ka, ar, ru, ja, ko, th, zh, he, el tied to Q19675 via local wiki"}

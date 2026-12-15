@@ -1,0 +1,231 @@
+{
+  "unit_key": "pergamon acropolis|bergama",
+  "unit_text": "Pergamon Acropolis, Bergama",
+  "qid": "Q69567912",
+  "mode": "CF_DRY_RUN=1 (nothing written to app tables)",
+  "qid_verdict": {
+    "verdict": "keep Q69567912",
+    "reason": "Q69567912 'Acropolis of Pergamon' (instance of Q131668, description 'Acropolis in Ancient Greece', coords 39.13216, 27.18421) matches the hilltop guide and the enrichment coords 39.1319, 27.1844. Q18986 'Pergamon' is the ancient city (UNESCO, enwiki/dewiki/trwiki 'Pergamon', part of Q64705007), a parent of the acropolis; the guide is about the upper city, so it is not Q18986.",
+    "parent_qid": "Q18986 (never an alias of this unit)"
+  },
+  "wikipedia_checks": [
+    {
+      "check": "en REST summary Acropolis_of_Pergamon",
+      "result": "HTTP 404"
+    },
+    {
+      "check": "tr REST summary Pergamon_Akropolü",
+      "result": "HTTP 404"
+    },
+    {
+      "check": "Wikidata Q69567912 labels/aliases",
+      "result": "en label 'Acropolis of Pergamon'; de 'Zitadelle Pergamon'; tr 'Bergama Akropolü'; de alias 'Kale Kapisi'; no enwiki/dewiki/trwiki sitelink"
+    },
+    {
+      "check": "Wikidata Q18986",
+      "result": "enwiki/dewiki/trwiki 'Pergamon'; en aliases Pergamum, Pergamos, Mint of Pergamum"
+    }
+  ],
+  "accepted": [
+    {
+      "alias": "Bergama Akropolü",
+      "aliasNormalized": "bergama akropolu",
+      "language": "tr",
+      "source": "wikidata_label",
+      "form": "bare",
+      "reason": "Wikidata tr label of Q69567912"
+    },
+    {
+      "alias": "Zitadelle Pergamon",
+      "aliasNormalized": "zitadelle pergamon",
+      "language": "de",
+      "source": "wikidata_label",
+      "form": "bare",
+      "reason": "Wikidata de label of Q69567912"
+    },
+    {
+      "alias": "Pergamon Acropolis, bergama",
+      "aliasNormalized": "pergamon acropolis, bergama",
+      "language": "en",
+      "source": "form_variant",
+      "form": "city_qualified",
+      "reason": "city-qualified form of the canonical name"
+    },
+    {
+      "alias": "Acropolis of Pergamon, Bergama",
+      "aliasNormalized": "acropolis of pergamon",
+      "language": "en",
+      "source": "wikidata_label",
+      "form": "city_qualified",
+      "reason": "Wikidata en label of the QID, but 'Acropolis' is generic across Greek citadels: pipeline ambiguous=true, curator keeps city-qualified only (no bare key)."
+    },
+    {
+      "alias": "Pergamon Akropolü, Bergama",
+      "aliasNormalized": "pergamon akropolu",
+      "language": "tr",
+      "source": "db_list",
+      "form": "city_qualified",
+      "reason": "tr list item name of this place in the app (name_en 'Pergamon Acropolis'); not a Wikidata label, no trwiki article; 'Pergamon' is shared with the ancient city and the Berlin museum, so city-qualified only"
+    }
+  ],
+  "rejected": [
+    {
+      "alias": "Kale Kapisi",
+      "language": "de",
+      "source": "wikidata_alias",
+      "reason": "same QID but 'Kale Kapısı' (Castle Gate) is generic across Turkish fortresses; judge rejected"
+    },
+    {
+      "alias": "bergama",
+      "language": null,
+      "source": "db_classification",
+      "reason": "equals the city name"
+    },
+    {
+      "alias": "pergamon",
+      "language": null,
+      "source": "db_classification",
+      "reason": "parent Q18986 (ancient city) / Berlin Pergamon Museum namesake; judge rejected; existing classification row points it at this place (see collisions)"
+    },
+    {
+      "alias": "pergamum",
+      "language": null,
+      "source": "db_classification",
+      "reason": "Latin spelling of Pergamon = Q18986 (parent); judge rejected; existing classification row points it at this place (see collisions)"
+    }
+  ],
+  "pergamon_museum_check": "Q165177 Pergamon Museum (Berlin) did not appear among candidates and is not accepted.",
+  "collisions": [
+    {
+      "alias": "pergamon",
+      "points_to": "Q18986 Pergamon (ancient city); existing cached_classifications row 'pergamon' -> Pergamon Acropolis, Bergama (wrong target, needs REVIEW, not edited)"
+    },
+    {
+      "alias": "pergamum",
+      "points_to": "Q18986 Pergamon (ancient city); existing cached_classifications row 'pergamum' -> Pergamon Acropolis, Bergama (wrong target, not edited)"
+    },
+    {
+      "alias": "Pergamon Museum",
+      "points_to": "Q165177 (Berlin), never accepted"
+    }
+  ],
+  "duplicate_guides": [
+    "pergamon acropolis|bergama",
+    "pergamon acropolis|"
+  ],
+  "duplicate_guides_note": "Same EN payload (md5 fbc8c2c0...) in the city bucket and the '' bucket of this one unit; no other guide with a different name carries this payload.",
+  "counts": {
+    "accepted": 5,
+    "bare": 2,
+    "city_only": 3,
+    "rejected": 4
+  },
+  "key_aliases_proposed": [
+    "Bergama Akropolü",
+    "Zitadelle Pergamon",
+    "Pergamon Acropolis, Bergama",
+    "Acropolis of Pergamon, Bergama",
+    "Pergamon Akropolü, Bergama"
+  ],
+  "cost_usd": 0.024941,
+  "pipeline_output": {
+    "accepted": [
+      {
+        "alias": "Acropolis of Pergamon",
+        "aliasNormalized": "acropolis of pergamon",
+        "language": "en",
+        "source": "wikidata_label",
+        "accepted": true,
+        "ambiguous": true,
+        "reason": "ambiguous (city-qualified only): Direct English name for the same place, but 'Acropolis' is a generic term used for many ancient Greek citadels worldwide"
+      },
+      {
+        "alias": "Bergama Akropolü",
+        "aliasNormalized": "bergama akropolu",
+        "language": "tr",
+        "source": "wikidata_label",
+        "accepted": true,
+        "ambiguous": false,
+        "reason": null
+      },
+      {
+        "alias": "Zitadelle Pergamon",
+        "aliasNormalized": "zitadelle pergamon",
+        "language": "de",
+        "source": "wikidata_label",
+        "accepted": true,
+        "ambiguous": false,
+        "reason": null
+      },
+      {
+        "alias": "Pergamon Acropolis, bergama",
+        "aliasNormalized": "pergamon acropolis, bergama",
+        "language": "en",
+        "source": "form_variant",
+        "accepted": true,
+        "ambiguous": false,
+        "reason": null
+      },
+      {
+        "alias": "Pergamon Akropolü",
+        "aliasNormalized": "pergamon akropolu",
+        "language": "tr",
+        "source": "db_list",
+        "accepted": true,
+        "ambiguous": true,
+        "reason": "also names another place"
+      }
+    ],
+    "rejected": [
+      {
+        "alias": "Kale Kapisi",
+        "aliasNormalized": "kale kapisi",
+        "language": "de",
+        "source": "wikidata_alias",
+        "accepted": false,
+        "ambiguous": false,
+        "reason": "judge: Listed as a Wikidata alias for Pergamon Acropolis, so it does refer to this place. However, 'Kale Kapısı' means 'Castle Gate' in Turkish — an extremely generic name shared by countless fortified sites across Turkey and the broader region. A traveler typing this name alone could easily mean a different site entirely."
+      },
+      {
+        "alias": "bergama",
+        "aliasNormalized": "bergama",
+        "language": null,
+        "source": "db_classification",
+        "accepted": false,
+        "ambiguous": false,
+        "reason": "equals city"
+      },
+      {
+        "alias": "pergamon",
+        "aliasNormalized": "pergamon",
+        "language": null,
+        "source": "db_classification",
+        "accepted": false,
+        "ambiguous": false,
+        "reason": "judge: Pergamon refers to the ancient city/kingdom as a whole, of which the acropolis is only one part. A traveler using this name would most likely mean the broader archaeological site, the ancient city, or even the Pergamon Museum in Berlin. It is not specific to the acropolis hill itself."
+      },
+      {
+        "alias": "pergamum",
+        "aliasNormalized": "pergamum",
+        "language": null,
+        "source": "db_classification",
+        "accepted": false,
+        "ambiguous": false,
+        "reason": "judge: Pergamum is the Latin spelling of Pergamon and carries the same meaning — the ancient city/kingdom, not specifically the acropolis. It refers to a broader entity of which the acropolis is just one component, and could also be associated with the Pergamon Museum or other Pergamon-related sites."
+      }
+    ],
+    "findings": [
+      {
+        "check": "aliases",
+        "severity": "info",
+        "detail": "aliases: 5 accepted (4 rejected); 3 classification rows, 8 guide alias keys written",
+        "applied": false
+      }
+    ],
+    "costUsd": 0.024941
+  },
+  "code_notes": [
+    "aliases.ts ~line 78: target_guide_aliases gets every accepted alias, including ambiguous ones, so a generic bare name can reach the factory dedup table for this QID; filter !a.ambiguous there too.",
+    "aliases.ts ~line 53 and ~131: the judge band confidence 0.6-0.8 is silently set accepted=false with 'judge: ...' reason, with no unsure flag, so the curator cannot see those candidates as unsure as the rulebook requires."
+  ]
+}

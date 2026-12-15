@@ -1,0 +1,62 @@
+{
+ "action": "filled",
+ "level": 1,
+ "findings": [
+  {
+   "check": "coords",
+   "severity": "soft",
+   "level": 1,
+   "detail": "missing coordinates; fill from wikidata+osm+enwiki",
+   "after": "29.017821,91.679769",
+   "evidenceUrl": "https://www.wikidata.org/wiki/Q750107"
+  },
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "no place-details row"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": null,
+  "after": {
+   "lat": 29.017821,
+   "lng": 91.679769
+  },
+  "sources": {
+   "wikidata": {
+    "lat": 29.017821,
+    "lng": 91.679769
+   },
+   "osm": {
+    "lat": 29.0164298,
+    "lng": 91.6839625
+   },
+   "enwiki": {
+    "lat": 29.01,
+    "lng": 91.68
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 1,
+  "action": "filled",
+  "thresholdM": 10000,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 0,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Valley of the Kings (Tombs of the Tibetan Kings), Qonggyai County"
+}

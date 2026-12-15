@@ -1,0 +1,478 @@
+{
+ "accepted": [
+  {
+   "alias": "Celsus Library",
+   "aliasNormalized": "celsus library",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ცელსუსის ბიბლიოთეკა",
+   "aliasNormalized": "ცელსუსის ბიბლიოთეკა",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsus Kütüphanesi",
+   "aliasNormalized": "celsus kutuphanesi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Библиотека Цельса",
+   "aliasNormalized": "библиотека цельса",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsusbibliothek",
+   "aliasNormalized": "celsusbibliothek",
+   "language": "de",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Bibliothek von Ephesos",
+   "aliasNormalized": "bibliothek von ephesos",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "bibliothèque de Celsus",
+   "aliasNormalized": "bibliotheque de celsus",
+   "language": "fr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteca de Celso",
+   "aliasNormalized": "biblioteca de celso",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteca di Celso",
+   "aliasNormalized": "biblioteca di celso",
+   "language": "it",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteca di Efeso",
+   "aliasNormalized": "biblioteca di efeso",
+   "language": "it",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "مكتبة سيلسوس",
+   "aliasNormalized": "مكتبة سيلسوس",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "塞尔苏斯图书馆",
+   "aliasNormalized": "塞尔苏斯图书馆",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ケルスス図書館",
+   "aliasNormalized": "ケルスス図書館",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ケルススの図書館",
+   "aliasNormalized": "ケルススの図書館",
+   "language": "ja",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "켈수스 도서관",
+   "aliasNormalized": "켈수스 도서관",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteka Celsusa",
+   "aliasNormalized": "biblioteka celsusa",
+   "language": "pl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Бібліотека Цельсія",
+   "aliasNormalized": "бібліотека цельсія",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ספריית קלסוס",
+   "aliasNormalized": "ספריית קלסוס",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "کتابخانه سلسوس",
+   "aliasNormalized": "کتابخانه سلسوس",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Efes Kelsus Kitabxanası",
+   "aliasNormalized": "efes kelsus kitabxanasi",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsus-biblioteek",
+   "aliasNormalized": "celsus-biblioteek",
+   "language": "af",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteca de Cels",
+   "aliasNormalized": "biblioteca de cels",
+   "language": "ca",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsuksen kirjasto",
+   "aliasNormalized": "celsuksen kirjasto",
+   "language": "fi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsuse raamatukogu",
+   "aliasNormalized": "celsuse raamatukogu",
+   "language": "et",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Efesose raamatukogu",
+   "aliasNormalized": "efesose raamatukogu",
+   "language": "et",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ephesose raamatukogu",
+   "aliasNormalized": "ephesose raamatukogu",
+   "language": "et",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Perpustakaan Celsus",
+   "aliasNormalized": "perpustakaan celsus",
+   "language": "id",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Βιβλιοθήκη του Κέλσου",
+   "aliasNormalized": "βιβλιοθηκη του κελσου",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Библиотека на Целс",
+   "aliasNormalized": "библиотека на целс",
+   "language": "bg",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Библиотеката на Целс",
+   "aliasNormalized": "библиотеката на целс",
+   "language": "bg",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Bibliotheek van Celsus",
+   "aliasNormalized": "bibliotheek van celsus",
+   "language": "nl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Thư viện Celsus",
+   "aliasNormalized": "thu vien celsus",
+   "language": "vi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celzova knjižnica",
+   "aliasNormalized": "celzova knjiznica",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteca de Celsu",
+   "aliasNormalized": "biblioteca de celsu",
+   "language": "ast",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ցելսուսի գրադարան",
+   "aliasNormalized": "ցելսուսի գրադարան",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteko de Efezo",
+   "aliasNormalized": "biblioteko de efezo",
+   "language": "eo",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteko de Celso",
+   "aliasNormalized": "biblioteko de celso",
+   "language": "eo",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Laburaren Celsus",
+   "aliasNormalized": "laburaren celsus",
+   "language": "ha",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsus liburutegia",
+   "aliasNormalized": "celsus liburutegia",
+   "language": "eu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biblioteka e Celsusit",
+   "aliasNormalized": "biblioteka e celsusit",
+   "language": "sq",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsus könyvtára",
+   "aliasNormalized": "celsus konyvtara",
+   "language": "hu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Celsova knihovna",
+   "aliasNormalized": "celsova knihovna",
+   "language": "cs",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "کتب خانہ کلسوس",
+   "aliasNormalized": "کتب خانہ کلسوس",
+   "language": "ur",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Library of Ephesus",
+   "aliasNormalized": "library of ephesus",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): While historically used as alternative name and redirects to this location, the name alone could ambiguously refer to any library in Ephesus"
+  },
+  {
+   "alias": "Library of Celsus, efes",
+   "aliasNormalized": "library of celsus, efes",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": "curator: city string 'efes' is an outlier; 149 guide rows and the Ephesus classification rows use 'Selçuk'. Bucket should be 'selcuk'."
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Библиотека Цельсия",
+   "aliasNormalized": "библиотека цельсия",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "curator: genitive of Celsius (the temperature scale); ruwiki article is 'Библиотека Цельса'. Wrong name for this item; rejected."
+  },
+  {
+   "alias": "Целзијусова библиотека",
+   "aliasNormalized": "целзијусова библиотека",
+   "language": "sr",
+   "source": "wikidata_label",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "curator: Wikidata sr label built on the Celsius spelling; srwiki article is 'Целсова библиотека' (Q744406). Does not tie to the QID's local-language title; rejected."
+  }
+ ],
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key biblioteca de celso|: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 47 accepted (0 rejected); 46 classification rows, 58 guide alias keys written",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "1 EN editors row(s) under this unit's names carry a different payload (duplicate guide)",
+   "applied": false
+  }
+ ],
+ "costUsd": 0.043093,
+ "curator": {
+  "unit_key": "library of celsus|efes",
+  "qid": "Q744406",
+  "counts": {
+   "accepted": 45,
+   "bare": 43,
+   "city_only": 2,
+   "rejected": 2
+  },
+  "unsure_items": [],
+  "wikipedia_tie": "Wikidata Q744406 sitelinks: enwiki 'Library of Celsus', trwiki 'Celsus Kütüphanesi', srwiki 'Целсова библиотека', ruwiki 'Библиотека Цельса'. Coordinates 37.939, 27.341.",
+  "collisions": [],
+  "collision_check": "cached_classifications: no rows for any accepted alias string (Latin, Georgian, Cyrillic, CJK, Arabic checked). Only a substring hit on 'celsus' is Basilica of Saints Nazarius and Celsus (Carcassonne), unrelated.",
+  "duplicate_guides": [
+   "library of celsus|efes",
+   "library of celsus|efeso",
+   "biblioteca de celso|"
+  ],
+  "duplicate_detail": {
+   "library of celsus|efes": "EN editors md5 cb07a40b594b0e3e29df031ada30ba1a (2026-10-13)",
+   "library of celsus|efeso": "EN editors md5 d35267ebe6e94d75ac6cacfba20c9d99 (2026-10-17), different script, same QID",
+   "biblioteca de celso|": "EN editors md5 6418cce66bee7a25fead0a6e4a9bcdc0 (2026-10-17) plus pt-br row; Spanish-name key for the same QID, different payload"
+  },
+  "city_verdict": "selcuk",
+  "city_verdict_reason": "Ephesus is an archaeological site inside the Selçuk district (İzmir). The app's convention is 'selcuk' (149 cached_guides rows, Ephesus classifications city 'Selçuk'). 'efes' (2 rows) and 'efeso' (1 row) are outliers.",
+  "cost_usd": 0.043093,
+  "dry_run": true
+ }
+}

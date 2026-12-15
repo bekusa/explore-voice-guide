@@ -1,0 +1,258 @@
+{
+ "unit_key": "valley of the kings|luxor",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "script": "Listen for a moment. Under the hot sun, the valley is almost silent. Gravel crunches under your shoes. A fly hums near your ear. The pale limestone cliffs reflect the sunlight, so the light is bright even in the shade. Very little grows here. The air smells of dust and warm stone. This is a valley of rock, heat and quiet, and that quiet was part of its purpose.\n\nYou are on the West Bank of the Nile, across the river from modern Luxor. In ancient times this city was called Thebes. The Egyptians linked the east bank with the living and the rising sun. The west bank, where the sun went down each evening, was the land of the dead. For about five centuries of the New Kingdom, Egypt's pharaohs chose this dry side valley for their final resting places.\n\nWhy here, after the age of the pyramids? A pyramid announced a burial to everyone, including thieves. Egypt's earlier royal tombs had been robbed again and again. So the kings of the New Kingdom tried a different idea. They cut their tombs deep into the rock, in a remote valley, and built their temples for worship separately, out on the plain near the river. The tomb was hidden. The temple was public.\n\nNow lift your eyes to the highest peak above the valley. Its shape looks a little like a pyramid, formed by nature rather than by human hands. Today it is called al-Qurn, which means the horn. Many scholars think the peak made this valley feel sacred. The ancient Egyptians connected the summit with a cobra goddess named Meretseger. Her name is usually translated as she who loves silence. She was believed to guard the tombs below.\n\nThe people who actually built these tombs did not live in the valley. They lived just over the ridge, in the village now called Deir el-Medina. It was a planned settlement for a skilled community of quarrymen, plasterers, scribes, draughtsmen and painters. They reached the valley on paths over the hills, and during a working shift they often slept in a camp on the ridge. Parts of those footpaths can still be followed today. When you think about these tombs, picture those families too.\n\nHere is something most visitors never hear. The villagers of Deir el-Medina left behind an enormous paper trail. They did not write mainly on papyrus. They used ostraca, which are flakes of limestone and broken pottery. On them, scribes noted work rosters, food rations, loans, and even why a man missed work. Some excuses mention illness, family matters, or brewing beer. Thousands of these notes have survived, and they give us everyday voices from ancient Egypt.\n\nThose same records tell a dramatic story. During the reign of Ramesses the Third, the workmen's grain rations arrived late, again and again. The workers stopped work and protested. A papyrus now kept in Turin, in Italy, records the event. It is often described as the earliest strike in recorded history. So the valley where pharaohs were buried also holds a story about ordinary workers who demanded their wages.\n\nAs you walk, notice the small doorways cut into the slopes. Each one carries a code made of letters and a number, such as K V 62. K V simply stands for Kings' Valley. The numbers follow the order in which the tombs were recorded in modern times, not the order in which they were built. More than sixty tombs and pits have been numbered here. Not all of them belong to kings. Some were made for queens, princes or high officials, and some are small, plain chambers.\n\nThe most famous number is 62, the tomb of Tutankhamun. The British archaeologist Howard Carter found it in 1922, and its burial goods were still largely in place. Here is the surprise: it is a small tomb for a king. Tutankhamun probably died young, before a larger tomb could be prepared. His tomb also survived partly by luck. Later builders cut a much bigger tomb nearby for Ramesses the Sixth. The stone chips and debris from that work helped cover the smaller entrance.\n\nWhen you go down into a tomb, the noise of the valley fades quickly. A long corridor slopes into the rock. The walls are covered with rows of figures, columns of hieroglyphs, and ceilings painted with the night sky. These are not scenes from the king's daily life. They are religious texts and maps for a journey. Ancient Egyptians believed the sun travelled through a dangerous underworld every night, and the king hoped to travel with it and be reborn at dawn.\n\nNotice how unfinished some walls look. In several tombs you can see outline sketches, sometimes with corrections drawn over them, where painters never filled in the colour. These marks show the working method step by step. A draughtsman drew the first lines. A senior artist corrected them. Then the carvers and painters followed. When a king died suddenly, work simply stopped, and the half-finished wall stayed exactly as it was.\n\nThe hiding strategy did not fully work. Ancient papyri describe official trials of tomb robbers in the later New Kingdom. Over time, priests moved many royal mummies away from their damaged tombs to keep them safe. They gathered them together in secret group burials. In the nineteenth century, archaeologists found these hidden caches, with many famous kings inside. Today, a number of those royal mummies are displayed in a museum in Cairo, not here.\n\nModern life brings new challenges. Every visitor adds breath, humidity and warmth to these narrow passages. Over time, that can harm the ancient paint. This is one reason why tombs open and close in rotation. It is also why replicas have been made for some of the most delicate spaces. When you see a tomb closed, think of it as a rest period. The goal is to keep these walls readable for centuries more.\n\nBefore you leave, stand still near one of the entrances and look around once more. Look at the bare cliffs, the bright gravel, and the dark doorways in the rock. Over the ridge to the south lies the workmen's village. Their footsteps once crossed these same hills every working day. As you walk back toward the gate, listen to the crunch of stone beneath your feet. It is the same sound they heard.",
+  "key_facts": [
+   "Royal burial ground for New Kingdom pharaohs of ancient Thebes",
+   "Tomb builders lived nearby in the village of Deir el-Medina",
+   "More than sixty tombs carry numbers like KV62",
+   "Howard Carter found Tutankhamun's tomb here in 1922",
+   "A papyrus records workers striking under Ramesses the Third"
+  ],
+  "look_for": [
+   "The pyramid-shaped peak of al-Qurn above the valley",
+   "KV number signs at each tomb entrance",
+   "Burial chamber ceilings painted with the night sky",
+   "Outline sketches and corrections on unfinished walls",
+   "Long corridors sloping down into the limestone"
+  ],
+  "tips": [
+   "Arrive early, before the valley's reflected heat becomes intense",
+   "Bring water and a hat, since the valley floor has very little shade",
+   "Check at the gate which tombs are open today",
+   "Some tombs, including Tutankhamun's, need a separate ticket",
+   "Ask on site about current photography rules inside tombs"
+  ],
+  "title": "Valley of the Kings",
+  "estimated_duration_seconds": 430
+ },
+ "desc_patch": {
+  "outside_desc": "Royal burial ground of New Kingdom pharaohs, cut into limestone cliffs on the west bank of the Nile. More than 60 rock-cut tombs were made here for rulers including Tutankhamun, Ramesses II and Seti I. Their walls are painted with scenes of the king's journey through the underworld.",
+  "insider_desc": "Come early in the morning, before the tour groups arrive. Check at the gate which tombs are open that day. KV9, the tomb of Ramesses V and VI, has richly decorated ceilings, and the tomb of Seti I, which needs a separate ticket, has some of the finest reliefs in the valley.",
+  "applies_to": "enrichment row listId 3e8eabca (query 'valley of the kings', en, index 0); optionally also the Luxor list item f765290b index 1 whose insider_desc has parentheses"
+ },
+ "duplicate_choice": {
+  "keep": "valley of the kings|luxor",
+  "duplicate": "valley of the kings|",
+  "reason": "Bare-key EN row cbb87819 (Egypt) is weaker: 'imagine' purple prose, 'ta dehent' given as the peak's ancient name but a goddess left unnamed, unhedged 'sixty-three tombs' plus 'over five thousand objects' and 'solid gold coffin over a hundred kilograms' not in pack, '1600 to 1000 BC' spelled oddly. The bare key is homonym-unsafe: a Tibet payload (Tombs of the Tibetan Kings, row 6c20c158, city 'qonggyai county') also answers to 'valley of the kings'. Keep the factory luxor payload (patched); route the bare key to it only via the Q133423 resolver, never as a blanket alias. 'valley of the kings|deir el-medina' (60667eb9) is the same payload in a wrong city bucket: re-key to luxor. Nothing written."
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Identity OK: Valley of the Kings, West Bank of Luxor, Egypt, Q133423; coords 25.7408,32.6022 match. Payload also sits under the misfiled city bucket 'deir el-medina' (row 60667eb9) with the same md5; recommend re-keying it to luxor.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Wrong direction: Deir el-Medina lies south of the Valley of the Kings, not west (coords 25.728N vs 25.741N, same longitude).",
+   "before": "Somewhere over that ridge to the west, the workmen's village waits.",
+   "after": "Over the ridge to the south lies the workmen's village.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "quote": "the village of Deir el-Medina, located in a small wadi between this valley and the Valley of the Queens, facing Thebes."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Workers did not walk to the valley each working day; during shifts they slept in a camp on the ridge. Reframed.",
+   "before": "On working days, many of them walked to the valley along a path over the hills.",
+   "after": "They reached the valley on paths over the hills, and during a working shift they often slept in a camp on the ridge.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Deir_el-Medina",
+   "quote": "stayed overnight in a camp overlooking the Mortuary Temple of Hatshepsut"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Red sketch / black correction colours NOT_IN_EVIDENCE in enwiki VoK, KV57, Art of ancient Egypt; generalized to sketches and corrections (KV57 supports). Script and look_for.",
+   "before": "red outline sketches, sometimes corrected in black ink",
+   "after": "outline sketches, sometimes with corrections drawn over them",
+   "evidence_url": "https://en.wikipedia.org/wiki/KV57",
+   "quote": "An unfinished scene showing sketching, corrections, and the start of carving"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Blue ceilings with yellow stars NOT_IN_EVIDENCE; generalized to night-sky ceilings, supported by Book of the Heavens. Script and look_for.",
+   "before": "deep blue ceilings scattered with yellow stars",
+   "after": "ceilings painted with the night sky",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "quote": "The ceilings of the burial chambers were decorated (from the burial of Seti I onwards) with what became formalised as the Book of the Heavens"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Meretseger NOT_IN_EVIDENCE in pack; verified tier 2. Kept.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Meretseger",
+   "quote": "Meretseger's name means \"She Who Loves Silence\""
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Strike under Ramesses III with late rations verified tier 2 (Deir el-Medina article, year 29 of Ramesses III); Turin papyrus in pack. 'family festival' softened to 'family matters' to match source.",
+   "before": "a family festival",
+   "after": "family matters",
+   "evidence_url": "https://en.wikipedia.org/wiki/Deir_el-Medina",
+   "quote": "so exasperated by delays in supplies that they threw down their tools and walked off the job"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Factcheck: 0 CONTRADICTED, 7 NOT_IN_EVIDENCE (all resolved above or kept as hedged: 'Tutankhamun probably died young' is hedged common scholarship). All other claims SUPPORTED.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "chips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "look_for: Wilkinson painted KV numbers over entrances in 1827; today visitors see KV number signs. Reworded.",
+   "before": "KV numbers painted beside each tomb entrance",
+   "after": "KV number signs at each tomb entrance",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "quote": "In 1827, Wilkinson painted KV numbers over the entrances to the 21 tombs that lay open in the East Valley at that time"
+  },
+  {
+   "check": "chips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "look_for: corridors are straight only in later tombs; earlier ones bend. 'straight' dropped.",
+   "before": "Steep corridors sloping straight down into the limestone",
+   "after": "Long corridors sloping down into the limestone",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "quote": "In the earlier tombs, the corridors turn 90 degrees at least once"
+  },
+  {
+   "check": "chips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "tip made place-specific; other tips OK: no prices/hours; tomb rotation handled by 'check at the gate'; separate KV62 ticket supported by evidence (time-sensitive but no price).",
+   "before": "Carry plenty of water and wear a wide-brimmed hat",
+   "after": "Bring water and a hat, since the valley floor has very little shade",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Personification/metaphor removed in 3 sentences (P1 cliffs 'throw the light back at you', P12 'returned kings to the light', P14 'village waits'). 3/14 paragraphs touched, under 30%. Flesch 63, median sentence 11, no banned words.",
+   "before": "The pale limestone cliffs throw the light back at you, so bright that you squint even in the shade. | modern discoveries of these hidden caches returned many famous kings to the light.",
+   "after": "The pale limestone cliffs reflect the sunlight, so the light is bright even in the shade. | archaeologists found these hidden caches, with many famous kings inside.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 2,
+   "detail": "desc_patch: outside_desc said tombs 'contain the mummies and treasures of' Ramesses II and Seti I; their mummies were moved to caches and are in Cairo, the tombs were robbed. insider_desc: ticket-bundle claim (time-sensitive), parentheses. Both rewritten. The Luxor list item EN desc also has parentheses ('Tomb KV62 (Tutankhamun)').",
+   "before": "Over 60 rock-cut tombs contain the mummies and treasures of rulers including Tutankhamun, Ramesses II, and Seti I.",
+   "after": "More than 60 rock-cut tombs were made here for rulers including Tutankhamun, Ramesses II and Seti I.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "quote": "Almost all of the tombs seem to have been opened and robbed in antiquity"
+  }
+ ],
+ "style_before": {
+  "words": 1064,
+  "paragraphs": 14,
+  "sentences": 92,
+  "medianSentence": 11,
+  "over30": [],
+  "shareOver22": 0.021739130434782608,
+  "commasPerSentence": 0.6739130434782609,
+  "flesch": 63,
+  "banned": [],
+  "paragraphWords": [
+   72,
+   72,
+   72,
+   76,
+   77,
+   77,
+   69,
+   88,
+   83,
+   83,
+   70,
+   77,
+   74,
+   74
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "style_after": {
+  "words": 1062,
+  "paragraphs": 14,
+  "sentences": 92,
+  "medianSentence": 11,
+  "over30": [],
+  "shareOver22": 0.03260869565217391,
+  "commasPerSentence": 0.6739130434782609,
+  "flesch": 63,
+  "banned": [],
+  "paragraphWords": [
+   69,
+   72,
+   72,
+   76,
+   84,
+   76,
+   69,
+   88,
+   83,
+   82,
+   70,
+   74,
+   74,
+   73
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "cost_usd": 0.024547
+}

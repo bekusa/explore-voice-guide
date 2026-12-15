@@ -1,0 +1,309 @@
+{
+ "unit_key": "valley of the kings|qonggyai county",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "script": "Listen first. Wind moves across the valley floor, dry and steady, carrying the smell of dust and juniper smoke. Underfoot, the ground is pale and gravelly, and the air is thin enough that every step feels slower than it should. Around you rise broad, flat-topped mounds of earth, softened by centuries of weather. At first they look like low natural hills... and then you notice how regular they are.\n\nYou are standing among the Tombs of the Tibetan Kings, near the town of Chongye in Qonggyai County. In English the site is also known as the Valley of the Kings, or the Chongye Valley. This is a royal burial ground, and the people buried here built one of the great empires of medieval Asia.\n\nThis region is known as the Yarlung area, in the south of Tibet. Tibetan tradition treats it as a cradle of the nation. Long before Lhasa became the centre of power, the early kings of Tibet came from these valleys. Their dynasty is often called the Yarlung dynasty, after the river valley that runs nearby.\n\nThe tombs here are generally dated to the period of the Tibetan Empire, roughly the seventh to the ninth centuries. In those years, Tibetan armies reached far beyond the plateau. Their kings negotiated with Tang China, fought over trade routes in Central Asia, and married into neighbouring royal houses. Back home, they chose this quiet valley as their resting place.\n\nLook at the shape of the mounds. They are not pointed like pyramids. Most are wide, with steep sides and a flat summit, built largely from packed earth. Wind and rain have rounded the edges, and grass grows in patches on the slopes. Scholars still debate exactly which king lies in which mound. Different counts give different totals. Most sources speak of eight, nine or ten mounds that can still be identified, spread over the lower slopes of Mure Mountain.\n\nThe most important tomb is linked by tradition to Songtsen Gampo. He is the king remembered as the unifier of Tibet in the seventh century. Tibetan histories credit him with bringing Buddhism into the royal court, and with marriages to a Nepalese princess and a Chinese princess from the Tang court. His tomb is said to be the largest of the mounds, near the north bank of the Chongye River.\n\nHere is a detail many visitors miss. On top of this largest mound stands a small temple dedicated to Songtsen Gampo. It was rebuilt in 1983, with restored murals. A statue of the king sits at the centre of the altar. Beside him stand statues of his Chinese wife, Princess Wencheng, and his Nepalese wife, Bhrikuti. Among the ministers shown nearby is Thonmi Sambhota, who is held to be the founder of Tibetan writing. So this is not only an archaeological site. It is also a place of Buddhist devotion.\n\nAccording to the old Tibetan annals, Songtsen Gampo lies in a silver coffin, in a chamber deep under the mound. Smaller chambers around it are said to hold treasure, including his armour and horses and riders made of gold. These stories are part of written tradition, and they are colourful. However, this tomb has never been formally excavated, and some scholars doubt that the king was buried here at all. Much of what lies inside remains a matter of legend rather than confirmed archaeology.\n\nAs you walk, look for a tall stone pillar, or stele, near the tomb of King Tride Songtsen, who ruled until 815. The stele is just over seven metres high. Near the top you can see a carved sun and moon, and two dragons rise along its sides. Below them, fifty-nine lines of Old Tibetan praise the king. They say that his power was great and that kings in all four directions submitted to him. It is the best-preserved stone inscription of the Tibetan Empire, and today it stands inside a protective pavilion.\n\nNot far away, near the foot of Mure Mountain, another large mound is linked by Tibetan histories to King Dusong Mangpoje. In front of it sits a pair of stone lions, each about one and a half metres tall. They face the burial mound, with their heads raised and their manes falling in rows behind their heads. Their style marks them as early stone lions. Wind and frost have worn their features, so it can take a moment to read their shape.\n\nNow look at how the mounds are laid out. Some scholars see two rows running from north to south, set out roughly in the order of the royal line. The western row is said to hold Songtsen Gampo and several of his successors, including Trisong Detsen. The eastern row includes the tombs of two princes who never formally took the throne. Their mounds are smaller, which fits their lower rank.\n\nThis is a good moment to pause and simply look. The colours here are subtle — ochre earth, grey stone, green barley fields in season, and a deep, dry blue sky. Light at this altitude is sharp. In the late afternoon, shadows stretch across the mounds and make their outlines much easier to read. In the middle of the day, everything can look flat and bleached.\n\nAlso remember your body. The altitude is high, and the climb up the main tomb is steeper than it looks. Walk slowly, drink water, and stop when you need to. If you join pilgrims circling a sacred place, the custom in Tibetan Buddhism is to walk clockwise, keeping the shrine on your right.\n\nBefore you leave, stand still for a moment on one of the paths between the mounds. Feel the wind again, and listen to the flags snapping somewhere above you. Kings who shaped the history of Asia are resting under this quiet earth. As you walk back towards the road, look over your shoulder once more. From a distance, the tombs fade back into the hills... just as they have for more than a thousand years.",
+  "key_facts": [
+   "Royal tombs of the Tibetan Empire, roughly seventh to ninth centuries",
+   "Main tomb traditionally assigned to King Songtsen Gampo",
+   "Most sources identify eight to ten royal burial mounds here",
+   "Listed as a protected national monument of China since 1961",
+   "Yarlung region is regarded as the cradle of Tibetan kingship"
+  ],
+  "look_for": [
+   "Small temple sitting on top of the main royal tomb",
+   "Flat-topped earthen mounds with steep, weathered sides",
+   "Tall stele with Old Tibetan text inside its pavilion",
+   "Pair of early stone lions facing a royal burial mound",
+   "Statues of Songtsen Gampo and his two wives in the temple"
+  ],
+  "tips": [
+   "Walk slowly and drink water because of the high altitude",
+   "Visit in late afternoon when shadows define the mounds",
+   "Circle the temple on the main mound clockwise, following pilgrim custom",
+   "Bring sun protection; the high-altitude light is very strong",
+   "Ask the caretakers before taking photos inside the temple"
+  ],
+  "title": "Valley of the Kings (Tombs of the Tibetan Kings)"
+ },
+ "desc_patch": {
+  "apply": false,
+  "reason": "Current outside_desc/insider_desc come from the Luxor list item (query 'valley of the kings', en and fr); editing them would break the Egyptian place. Needs a city-scoped enrichment item for Qonggyai County.",
+  "outside_desc": "Burial ground of the kings of the Tibetan Empire, near the town of Chongye in southern Tibet. Eight to ten flat-topped earthen mounds from the seventh to ninth centuries stand on the lower slopes of Mure Mountain. The largest is linked to Songtsen Gampo and carries a rebuilt temple on top.",
+  "insider_desc": "Look for the tall stele of King Tride Songtsen with fifty-nine lines of Old Tibetan, and the pair of early stone lions facing the mound linked to Dusong Mangpoje."
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "info",
+   "level": 0,
+   "detail": "Guide is about the Tibetan royal tombs at Chongye, Q750107; title and city correct. Two Egypt comparisons removed from the script per orchestrator rule, see facts findings.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "The Valley of the Kings ... or Chongye Valley is a valley in Qonggyai County, Tibet"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Unevidenced Egypt naming claim removed; replaced with evidenced alternative names",
+   "before": "Some visitors call this place the Valley of the Kings, borrowing the name from Egypt. The comparison is not quite right, but it carries the right idea.",
+   "after": "In English the site is also known as the Valley of the Kings, or the Chongye Valley.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "The Valley of the Kings (Tibetan: བོད་རྗེ་པང་སོ, Wylie: bod rje bang so) or Chongye Valley is a valley in Qonggyai County"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Tomb count CONTRADICTED (confirmed: sources give 8, 9 or 10)",
+   "before": "there are more than a dozen recognised tombs scattered across the slopes.",
+   "after": "Most sources speak of eight, nine or ten mounds that can still be identified, spread over the lower slopes of Mure Mountain.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "It is the location of eight tumuli ... Other sources, however, have indicated that there are actually nine mounds rather than eight or ten."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Bangso Marpo / Red Tomb name not in any source; replaced with location of largest mound (script + key_fact)",
+   "before": "His tomb is often called Bangso Marpo, which means the Red Tomb.",
+   "after": "His tomb is said to be the largest of the mounds, near the north bank of the Chongye River.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "The largest of the mounds, located near the north bank of the Qonggyai (Chonggye) River, has a reconstructed 13th-century temple dedicated to Songtsen Gampo."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Unquoted current-status lines (pilgrims climbing, butter lamps, offerings) replaced with evidenced temple facts",
+   "before": "Pilgrims climb up to it and walk around it. ... You may see butter lamps, prayer flags, or small offerings",
+   "after": "It was rebuilt in 1983, with restored murals. A statue of the king sits at the centre of the altar...",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "The temple was rebuilt with restored murals in 1983 and is maintained by three monks. Gampo's statue sits in the centre of the temple's altar"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Courtiers-guarding claim unevidenced; Egyptian comparison removed; replaced with annals content and non-excavation",
+   "before": "courtiers were assigned to guard the king's memory ... not been fully excavated in the way that Egyptian tombs were.",
+   "after": "Smaller chambers around it are said to hold treasure, including his armour and horses and riders made of gold. ... this tomb has never been formally excavated",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "given that it has not been formally excavated ... on the right side were knights and battle horses made of solid gold"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Stele: 'earliest written Tibetan' unevidenced, 'in the open air' contradicted by protective pavilion; made specific from tier-2 zhwiki",
+   "before": "They are among the earliest surviving examples of written Tibetan, carved more than a thousand years ago and still standing in the open air.",
+   "after": "It is the best-preserved stone inscription of the Tibetan Empire, and today it stands inside a protective pavilion.",
+   "evidence_url": "https://zh.wikipedia.org/wiki/藏王墓",
+   "quote": "该碑是西藏吐蕃时期碑刻中保存最完整者 ... 碑身正面上端刻日、月形象，其下是横排的古藏文59行 ... 如今这块碑已新建碑亭加以保护"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Stone lions: Persia-to-China diffusion claim unevidenced, removed; lions placed at Dusong Mangpoje mound per zhwiki",
+   "before": "Lions as guardians appear across Asia, from Persia to China. Here, on the Tibetan plateau, they show how far ideas travelled along the routes this empire controlled.",
+   "after": "In front of it sits a pair of stone lions, each about one and a half metres tall. They face the burial mound...",
+   "evidence_url": "https://zh.wikipedia.org/wiki/藏王墓",
+   "quote": "陵前还有一对石狮。石狮高1.55米 ... 石狮面朝陵丘坐立，昂首挺胸，鬃毛成列垂在脑后 ... 是早期石狮的风格"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Fortress on ridge above Chongye not in tier 1/2 evidence (only 'ancient castle', citation needed); paragraph replaced with evidenced two-row layout",
+   "before": "Above the town of Chongye, on a ridge, you can see the ruins of an old fortress.",
+   "after": "Some scholars see two rows running from north to south, set out roughly in the order of the royal line.",
+   "evidence_url": "https://zh.wikipedia.org/wiki/藏王墓",
+   "quote": "根据有些学者调查，陵墓分为东西两行，自北向南，基本按藏王世系排列"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "key_fact 'stele near one tomb' replaced by heritage listing to avoid repeating look_for",
+   "before": "An Old Tibetan inscribed stele stands near one tomb",
+   "after": "Listed as a protected national monument of China since 1961",
+   "evidence_url": "https://de.wikipedia.org/wiki/Gräber_der_tibetischen_Könige",
+   "quote": "Die Gräber stehen seit 1961 auf der Liste der Denkmäler der Volksrepublik China in Tibet."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "key_fact replaced: Bangso Marpo unevidenced",
+   "before": "Songtsen Gampo's tomb is called Bangso Marpo, the Red Tomb",
+   "after": "Most sources identify eight to ten royal burial mounds here",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "eight tumuli, which are believed to be the burial mounds of eight to ten Tibetan rulers"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Fortress chip unevidenced, replaced with temple statues",
+   "before": "Fortress ruins along the ridge above Chongye town",
+   "after": "Statues of Songtsen Gampo and his two wives in the temple",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "Gampo's statue sits in the centre of the temple's altar, surrounded by statues of his Chinese wife, Wencheng, and his Nepalese wife, Bhrikuti"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Stele chip made findable and current (pavilion)",
+   "before": "Old Tibetan script carved on the weathered stone stele",
+   "after": "Tall stele with Old Tibetan text inside its pavilion",
+   "evidence_url": "https://zh.wikipedia.org/wiki/藏王墓",
+   "quote": "如今这块碑已新建碑亭加以保护"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Lions chip reworded to match source: pair facing the mound",
+   "before": "Worn stone lions guarding the royal burial ground",
+   "after": "Pair of early stone lions facing a royal burial mound",
+   "evidence_url": "https://zh.wikipedia.org/wiki/藏王墓",
+   "quote": "陵前还有一对石狮 ... 石狮面朝陵丘坐立"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Tip pointing to unevidenced fortress ruins replaced with courtesy tip tied to the caretaker monks",
+   "before": "Combine the visit with the fortress ruins above Chongye",
+   "after": "Ask the caretakers before taking photos inside the temple",
+   "evidence_url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings_(Tibet)",
+   "quote": "The temple was rebuilt with restored murals in 1983 and is maintained by three monks."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "'hilltop shrine' clarified to the temple on the main mound",
+   "before": "Circle the hilltop shrine clockwise, following pilgrim custom",
+   "after": "Circle the temple on the main mound clockwise, following pilgrim custom",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Metrics pass before and after; gate1 soft paragraph_length_off pre-existing (13 of 14 paragraphs under 75 words before, 8 after); untouched paragraphs 1,3,4,12,13,14 kept",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "hard",
+   "level": 3,
+   "detail": "desc_patch NOT applied: the unit's enrichment list item, coords 25.7408,32.6022 and hero photos are the Egyptian Valley of the Kings in Luxor, joined by name only. Real coords 29.0178,91.6798 per Wikidata P625. Proposed Tibet descs given; they need a Qonggyai-scoped enrichment item, never overwrite the Luxor item. Hand to geo-verifier and photo-curator.",
+   "before": "Royal burial ground of New Kingdom pharaohs, carved into limestone cliffs west of the Nile...",
+   "after": "see desc_patch.proposed",
+   "evidence_url": "https://www.wikidata.org/wiki/Q750107",
+   "quote": "cemetery in Qonggyai County, Shannan, Tibet, China"
+  }
+ ],
+ "style_before": {
+  "words": 904,
+  "paragraphs": 14,
+  "sentences": 67,
+  "medianSentence": 13,
+  "over30": [],
+  "shareOver22": 0.05970149253731343,
+  "commasPerSentence": 0.8805970149253731,
+  "flesch": 63,
+  "banned": [],
+  "paragraphWords": [
+   69,
+   62,
+   55,
+   60,
+   71,
+   63,
+   72,
+   67,
+   68,
+   56,
+   67,
+   66,
+   53,
+   75
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "style_after": {
+  "words": 1002,
+  "paragraphs": 14,
+  "sentences": 72,
+  "medianSentence": 14,
+  "over30": [],
+  "shareOver22": 0.027777777777777776,
+  "commasPerSentence": 0.9027777777777778,
+  "flesch": 65,
+  "banned": [],
+  "paragraphWords": [
+   69,
+   55,
+   55,
+   60,
+   80,
+   70,
+   90,
+   84,
+   93,
+   82,
+   70,
+   66,
+   53,
+   75
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "gate1": {
+  "hard": [],
+  "soft": [
+   "paragraph_length_off:8"
+  ]
+ },
+ "cost_usd": 0.0417
+}

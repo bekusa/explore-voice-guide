@@ -1,0 +1,347 @@
+{
+ "unit_key": "florence cathedral|",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Florence Cathedral",
+  "script": "Look up. Far above the rooftops of Florence, a great dome rises into the sky. Its curve is wide, and its tiles are the deep red of clay. You can see it from many parts of the city, floating over the houses like a hill of brick. This is the dome of Florence Cathedral. The people who live here do not use its long name. They simply call it the Duomo.\n\nThe full name of the church is Santa Maria del Fiore. That means Saint Mary of the Flower. No one is sure which flower is meant. It may be the lily, the symbol of Florence, or a nod to the old name of the city, Fiorenza. Work on the building began in 1296. The first designer was an architect named Arnolfo di Cambio. The old cathedral on this site had grown too small and was falling apart, so the city wanted something far larger.\n\nThe plan was bold. The people of Florence wanted a church greater than the new cathedrals of their rivals, such as Pisa and Siena. They wanted to show the wealth and pride of their city in stone. But their ambition left them with a problem. The design called for a huge dome above the center of the church. By 1380 the long nave was finished. Yet no one knew how to build a dome that wide.\n\nThe opening was simply too large. A normal dome of that time needed a wooden frame underneath to hold the stone while it was built. The dome had to span about 44 meters, starting about 52 meters above the floor. There was not enough timber in all of Tuscany for a frame that size. So the center of the church stayed open for decades. The grand plan seemed impossible to complete.\n\nIn 1418 the wool merchants' guild, which paid for the work, held a competition for the dome. The two main rivals were both goldsmiths, Lorenzo Ghiberti and Filippo Brunelleschi. Brunelleschi won. He studied the ancient dome of the Pantheon in Rome for ideas. He built the dome as two shells, one inside the other, with a hollow space between. Both shells were made of brick, which is lighter than stone. He laid some of the bricks in a herringbone pattern, set at an angle. This helped hold each fresh layer in place while the mortar was still wet.\n\nWork on the dome ran from 1420 to 1436. It was the first eight-sided dome built without a temporary wooden frame, something many had thought could not be done. When it was finished, it was the largest brick dome in the world. It still is, even today. More than four million bricks were laid to make it. Brunelleschi also invented new lifting machines to raise the heavy loads. With its lantern on top, the dome reaches about 114 meters high.\n\nIn 1436, after the dome was closed, the cathedral was finally consecrated. Pope Eugene the Fourth led the ceremony. About one hundred and forty years had passed since the first stone was laid. The date was 25 March, which was New Year's Day in the old Florentine calendar. A new piece of music by the composer Guillaume Dufay was sung that day. The dome soon became the symbol of Florence.\n\nThe top of the dome still needed its crown, a small marble tower called the lantern. Brunelleschi designed it, but he died in 1446, soon after the work began. His friend Michelozzo completed it in 1461. In 1469 the sculptor Verrocchio set a gilded copper ball and cross on top. A young Leonardo da Vinci was then an apprentice in his workshop. In 1600 lightning struck the ball and it fell. A larger one replaced it two years later.\n\nWalk up close to the outside walls. They are covered, from top to bottom, in colored marble. There is green marble from the town of Prato, white marble from the quarries of Carrara, and soft pink marble from the Maremma. The three colors are cut into bands and shapes across the whole surface. Standing near, the patterns almost seem to move. The new front of the church uses the same colors, so it matches Giotto's bell tower and the Baptistery next door.\n\nThe front of the church, the facade, looks ancient, but it is not. The first front was never finished, and in the sixteenth century it was torn down. For almost three hundred years the front stayed bare. The one you see today was built in the late nineteenth century and completed in 1887. The designer was Emilio De Fabris. He worked in an old style on purpose, so that the new front would match the rest of the church.\n\nNow step inside. After the bright marble outside, the space feels dim, long, and mostly bare. Your eyes adjust slowly. You walk toward the center, beneath the dome, and look straight up. The whole inner surface is painted. It shows the Last Judgment, with rows of saints and sinners, some rising toward heaven and some falling toward hell. Giorgio Vasari began this painting in 1572, and Federico Zuccari finished it in 1579.\n\nBefore you leave, turn around and look at the inside wall above the main door. There is a large round clock, painted by Paolo Uccello in 1443. It has only one hand, and portraits of four prophets or evangelists in its corners. It counts the hours the old Italian way, with the day ending at sunset. This way of counting time was used until the eighteenth century. It is one of the few clocks from that time still in working order.\n\nIf your legs are willing, you can climb to the very top. Hundreds of steps wind upward through the space between the two shells of the dome. The stairs grow steep and tight. On the way you pass close to the inside of the outer shell, where Brunelleschi built nine rings of masonry to hold it together. Then you step out at the summit. The wind is cool and steady. The whole city lies spread below you, red roofs and green hills, with the river running through it all. Below your feet is the dome that no one could build, until Brunelleschi did.",
+  "key_facts": [
+   "Construction began in 1296 under Arnolfo di Cambio",
+   "Brunelleschi raised the brick dome from 1420 to 1436",
+   "Still the largest masonry dome ever built",
+   "Consecrated in 1436 by Pope Eugene the Fourth",
+   "Marble facade completed much later, in 1887"
+  ],
+  "look_for": [
+   "The Last Judgment frescoes filling the dome's interior",
+   "Paolo Uccello's one-handed clock above the main door",
+   "Bands of green, white, and pink marble",
+   "Masonry rings of the outer shell, seen during the dome climb"
+  ],
+  "tips": [
+   "Check the official site for dome climb booking rules",
+   "Expect hundreds of steep, narrow steps on the dome climb",
+   "Dress modestly, since this is a working cathedral",
+   "See Brunelleschi's dome model in the cathedral museum behind the church"
+  ]
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Guide is about Florence Cathedral (Q191739) in Florence; title matches; place exists. Guide key has empty city bucket; city 'Florence' confirmed by classification and place details.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Facade start year: enwiki says work 1876-1887 (design won 1871), itwiki says construction began 1871. Sources conflict on start, agree on 1887; generalized.",
+   "before": "The one you see today was built much more recently, in the nineteenth century, between 1871 and 1887.",
+   "after": "The one you see today was built in the late nineteenth century and completed in 1887.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "In 1864, a competition held to design a new façade was won by Emilio De Fabris (1808–1883) in 1871. Work began in 1876 and was completed in 1887."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "key_fact facade years, same conflict",
+   "before": "Marble facade finished much later, 1871 to 1887",
+   "after": "Marble facade completed much later, in 1887",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "Work began in 1876 and was completed in 1887."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Arithmetic: 1296 to 1436 is 140 years, not almost 150 (gate3 wrongly SUPPORTED).",
+   "before": "Almost one hundred and fifty years had passed since the first stone was laid.",
+   "after": "About one hundred and forty years had passed since the first stone was laid.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "The building of this vast project was to last 140 years"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Lily stated as fact; itwiki says meaning of 'fiore' is uncertain. Reframed.",
+   "before": "The flower is the lily, the old symbol of Florence.",
+   "after": "No one is sure which flower is meant. It may be the lily, the symbol of Florence, or a nod to the old name of the city, Fiorenza.",
+   "evidence_url": "https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore",
+   "quote": "Ambiguo è il significato del \"fiore\": forse è un riferimento al giglio dell'Annunciazione dell'Angelo alla Madonna, forse allo stemma di Firenze o all'origine stessa del nome latino"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Hold the whole population' not in any evidence; replaced with evidenced reason (old church too small and crumbling, rivalry with Pisa and Siena).",
+   "before": "He planned a church so large that it could hold the whole population of the city at one time.",
+   "after": "The old cathedral on this site had grown too small and was falling apart, so the city wanted something far larger.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "was crumbling with age, according to the 14th-century Nuova Cronica of Giovanni Villani, and was no longer large enough to serve the growing population of the city"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Double shell presented as Brunelleschi's new idea; evidence says Neri di Fioravanti's 1367 model already had it. 'Years in Rome' and 'not a trained builder' unevidenced; reduced to Pantheon study; added 1418 competition.",
+   "before": "He was not even a trained builder. He had spent years in Rome, studying the ancient ruins and how they stood. His idea was new. He designed a dome made of two shells",
+   "after": "He studied the ancient dome of the Pantheon in Rome for ideas. He built the dome as two shells",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "Brunelleschi looked to the great dome of the Pantheon in Rome for solutions. ... Brunelleschi chose to follow such a design and employed a double shell"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Unevidenced dramatisation removed (rain and snow falling into the church; Florentines calling it a wonder; 'promise' closing).",
+   "before": "Rain and snow fell straight into the unfinished church. / they called it a wonder / You are standing on his promise now.",
+   "after": "removed / Below your feet is the dome that no one could build, until Brunelleschi did.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Uccello clock 'runs backward' not in enwiki, itwiki or reachable official site; removed, replaced with evidenced hora italica detail.",
+   "before": "And it runs backward, against the direction we expect a clock to move.",
+   "after": "It has only one hand, and portraits of four prophets or evangelists in its corners. It counts the hours the old Italian way, with the day ending at sunset.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "This one-handed liturgical clock shows the 24 hours of the hora italica (\"Italian time\"), a period of time ending with sunset at 24 hours."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "463 steps NOT_IN_EVIDENCE (enwiki full article, itwiki; duomo.firenze.it unreachable from this session). Generalized; climb between the shells kept (evidenced).",
+   "before": "Four hundred and sixty-three steps wind upward, squeezed into the narrow gap between the two shells of the dome.",
+   "after": "Hundreds of steps wind upward through the space between the two shells of the dome.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "nine masonry rings, which can be observed today from the space between the two domes"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Gate3 CONFIRMED by tier 2: pink/red marble from the Maremma (enwiki says Siena; itwiki says Maremma) - kept, false-positive risk avoided.",
+   "before": "soft pink marble from the Maremma",
+   "after": "unchanged",
+   "evidence_url": "https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore",
+   "quote": "marmo bianco di Carrara, verde di Prato, rosso di Maremma"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Length contract: 852 words was below the 900 minimum. Added one evidenced paragraph on the lantern, Verrocchio's ball and the 1600 lightning strike, plus evidenced sentences (1418 competition, dome span, 114 m height, 25 March date, Dufay, matching bell tower and Baptistery, hora italica until the eighteenth century, Vasari 1572 and 1579).",
+   "before": "852 words, 12 paragraphs",
+   "after": "1046 words, 13 paragraphs",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "The lantern was finally completed by Brunelleschi's friend Michelozzo in 1461. The conical roof was crowned with a gilt copper ball and cross, containing holy relics, by Verrocchio in 1469."
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Chip claim 'runs backward' unevidenced",
+   "before": "Paolo Uccello's one-handed clock that runs backward",
+   "after": "Paolo Uccello's one-handed clock above the main door",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "Above the main door is the colossal clock face with fresco portraits of four Prophets or Evangelists by Paolo Uccello (1443)."
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Herringbone visible on the climb not evidenced; replaced with masonry rings evidenced as visible between the domes.",
+   "before": "Herringbone brickwork visible during the dome climb",
+   "after": "Masonry rings of the outer shell, seen during the dome climb",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "creating nine masonry rings, which can be observed today from the space between the two domes"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Booking requirement unverifiable (official site unreachable); generalized.",
+   "before": "Reserve the dome climb well in advance",
+   "after": "Check the official site for dome climb booking rules",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "463 steps unevidenced; generalized.",
+   "before": "Prepare for 463 steps and tight passages",
+   "after": "Expect hundreds of steep, narrow steps on the dome climb",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Specific dress-code rule unverifiable; generalized to modest dress at a working cathedral.",
+   "before": "Cover shoulders and knees to enter the church",
+   "after": "Dress modestly, since this is a working cathedral",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "The cathedral is the mother church and seat of the Archdiocese of Florence"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Combined-ticket claim unverifiable and time-sensitive; replaced with evidenced place-specific tip.",
+   "before": "See the Baptistery and bell tower on one ticket",
+   "after": "See Brunelleschi's dome model in the cathedral museum behind the church",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "he constructed a wooden and brick model with the help of Donatello and Nanni di Banco, a model which is still displayed in the Museo dell'Opera del Duomo"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Metrics already passed (median 11, Flesch 71, no banned words). Purple lines in paragraphs 3, 7 and 12 plainer ('bold, almost reckless', 'Few of those who began the work could have imagined this day', 'standing on his promise'). Gate1 soft paragraph_length_off fell from 10 to 4.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "hard",
+   "level": 2,
+   "detail": "outside_desc: facade 'took six centuries to complete' misleading (19th-century Gothic Revival facade); '44,000 square feet' of marble floor unevidenced.",
+   "before": "The Gothic facade in white, green and pink marble took six centuries to complete. The cathedral floor holds 44,000 square feet of intricate inlaid marble patterns.",
+   "after": "Its walls are faced in white, green and pink marble, and its Gothic Revival facade was completed only in 1887.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "quote": "features an elaborate 19th-century Gothic Revival western façade by Emilio De Fabris"
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 2,
+   "detail": "insider_desc: 463 steps unevidenced; generalized. Same claim in the Turkish list item (1 translated list) - listed for Beka, not edited.",
+   "before": "Climb the 463 steps inside the dome itself",
+   "after": "Climb the hundreds of steps inside the dome itself",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Duplicate guide duomo|florence (title 'Duomo', 722 words, 11 paragraphs, below contract, heavy purple prose, several unverified claims such as a 1492 lightning plaque and 600 square metres of fresco vs 3,600). Keep florence cathedral| payload; write it to duomo|florence (city bucket only: 'Duomo' is ambiguous, never the '' bucket). Losing key = level 2.",
+   "before": "duomo|florence md5 f4d1486703145fdaeb5768b4acfd12c2",
+   "after": "patched florence cathedral| payload",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 852,
+  "paragraphs": 12,
+  "sentences": 75,
+  "medianSentence": 11,
+  "over30": [],
+  "shareOver22": 0.04,
+  "commasPerSentence": 0.6933333333333334,
+  "flesch": 71,
+  "banned": [],
+  "paragraphWords": [
+   72,
+   64,
+   74,
+   63,
+   77,
+   71,
+   60,
+   61,
+   70,
+   68,
+   66,
+   106
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "style_after": {
+  "words": 1046,
+  "paragraphs": 13,
+  "sentences": 88,
+  "medianSentence": 12,
+  "over30": [],
+  "shareOver22": 0.022727272727272728,
+  "commasPerSentence": 0.6136363636363636,
+  "flesch": 71,
+  "banned": [],
+  "paragraphWords": [
+   71,
+   84,
+   76,
+   71,
+   98,
+   80,
+   70,
+   79,
+   82,
+   79,
+   72,
+   81,
+   103
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "desc_patch": {
+  "outside_desc": "The Duomo dominates Florence's skyline with Brunelleschi's terracotta-tiled dome, still the largest masonry dome ever built. The cathedral was begun in 1296 and consecrated in 1436. Its walls are faced in white, green and pink marble, and its Gothic Revival facade was completed only in 1887.",
+  "insider_desc": "Climb the hundreds of steps inside the dome itself rather than the separate bell tower. You pass through the gap between the inner and outer shells and emerge at the lantern, with the city spreading below in all directions.",
+  "level": 2,
+  "translated_lists_affected": 1
+ },
+ "duplicate_choice": {
+  "keep": "florence cathedral|",
+  "lose": "duomo|florence",
+  "reason": "loser 722 words/11 paragraphs (fails length contract), purple prose, unverified claims; write winner payload to duomo|florence city bucket only",
+  "level": 2
+ },
+ "gate1": {
+  "hard": [],
+  "soft": [
+   "paragraph_length_off:4"
+  ]
+ },
+ "cost_usd": 0.024822
+}

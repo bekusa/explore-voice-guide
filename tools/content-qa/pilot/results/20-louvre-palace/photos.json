@@ -1,0 +1,185 @@
+{
+ "final": [
+  "https://upload.wikimedia.org/wikipedia/commons/7/7e/Paris_-_palais_du_Louvre_-_2026-09-16_12-31-46_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/2/28/Cour_Napol%C3%A9on_at_night_-_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/3/3a/Louvre_aile_Richelieu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "https://upload.wikimedia.org/wikipedia/commons/1/11/Pavillon_Sully_2012-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ ],
+ "slides": [
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Paris_-_palais_du_Louvre_-_2026-09-16_12-31-46_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Paris - palais du Louvre - 2026-09-16 12-31-46 007.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Paris - palais du Louvre - 2026-09-16 12-31-46 007.jpg",
+    "width": 6960,
+    "height": 4640,
+    "date": "2026-07-19",
+    "author": "Matthias_Süßen",
+    "licence": "CC BY-SA 4.0",
+    "categories": []
+   },
+   "verdict": "add",
+   "year": 2026,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cour_Napol%C3%A9on_at_night_-_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Cour Napoléon at night - Louvre.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Cour Napoléon at night - Louvre.jpg",
+    "width": 3048,
+    "height": 1209,
+    "date": "2007-02-24",
+    "author": "Benh LIEU SONG",
+    "licence": "CC BY 2.5",
+    "categories": [
+     "Blue hour in Paris",
+     "Buildings during blue hour in France",
+     "CC-BY-2.5",
+     "CC-BY-SA-3.0-migrated",
+     "Cour Napoléon from the northwest",
+     "Created with Hugin",
+     "Featured pictures on Wikipedia, Arabic",
+     "Featured pictures on Wikipedia, Chinese"
+    ]
+   },
+   "verdict": "add",
+   "year": 2007,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Louvre_aile_Richelieu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Louvre aile Richelieu.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Louvre aile Richelieu.jpg",
+    "width": 3181,
+    "height": 2006,
+    "date": "2012-04-01",
+    "author": "Jebulon",
+    "licence": "CC0",
+    "categories": [
+     "CC-Zero",
+     "Files with coordinates missing SDC location of creation (48° N, 2° E)",
+     "France photographs taken on 2012-04-01",
+     "Palais du Louvre in 2012",
+     "Quality images",
+     "Quality images by Jebulon",
+     "Quality images of the Palais du Louvre",
+     "Self-published work"
+    ]
+   },
+   "verdict": "add",
+   "year": 2012,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Pavillon_Sully_2012-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Pavillon Sully 2012-05-25.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Pavillon Sully 2012-05-25.jpg",
+    "width": 2062,
+    "height": 3002,
+    "date": "2012-05-25",
+    "author": "Jebulon",
+    "licence": "CC0",
+    "categories": [
+     "CC-Zero",
+     "Facade of the Pavillon Sully (Louvre)",
+     "Files with coordinates missing SDC location of creation (48° N, 2° E)",
+     "France photographs taken on 2012-05-25",
+     "Quality images",
+     "Quality images by Jebulon"
+    ]
+   },
+   "verdict": "add",
+   "year": 2012,
+   "vision": "modern_photo_of_subject"
+  },
+  {
+   "blob": null,
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/Paris_-_Jardin_des_Tuileries_-_Lorenzo_Ottone_-_Le_Nil_-_PA00085992_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Paris - Jardin des Tuileries - Lorenzo Ottone - Le Nil - PA00085992 - 001.jpg",
+   "origin": "candidate",
+   "proven": true,
+   "info": {
+    "file": "Paris - Jardin des Tuileries - Lorenzo Ottone - Le Nil - PA00085992 - 001.jpg",
+    "width": 4752,
+    "height": 3168,
+    "date": "2012-04-30",
+    "author": "Thesupermat",
+    "licence": "CC BY-SA 3.0",
+    "categories": [
+     "Base Mérimée",
+     "CC-BY-SA-3.0",
+     "Cultural heritage monuments in France with known IDs",
+     "Files by User:Thesupermat",
+     "Files by User:Thesupermat/QI",
+     "Files by User:Thesupermat/Wikilovesmonuments2012",
+     "France photographs taken on 2012-04-30",
+     "Images from Wiki Loves Monuments 2012"
+    ]
+   },
+   "verdict": "remove",
+   "year": 2012,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: statue (Le Nil) in Tuileries garden, not the palace"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 2,
+   "detail": "add: Paris - palais du Louvre - 2026-09-16 12-31-46 007.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Paris%20-%20palais%20du%20Louvre%20-%202026-09-16%2012-31-46%20007.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Cour Napoléon at night - Louvre.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Cour%20Napol%C3%A9on%20at%20night%20-%20Louvre.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Louvre aile Richelieu.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Louvre%20aile%20Richelieu.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "info",
+   "level": 1,
+   "detail": "add: Pavillon Sully 2012-05-25.jpg — modern_photo_of_subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon%20Sully%202012-05-25.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: Paris - Jardin des Tuileries - Lorenzo Ottone - Le Nil - PA00085992 - 001.jpg — curator: statue (Le Nil) in Tuileries garden, not the palace",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Paris%20-%20Jardin%20des%20Tuileries%20-%20Lorenzo%20Ottone%20-%20Le%20Nil%20-%20PA00085992%20-%20001.jpg",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.042568
+}

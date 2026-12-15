@@ -1,0 +1,297 @@
+{
+ "unit_key": "metekhi church|",
+ "qid": "Q20577625",
+ "qid_verdict": "confirmed: Church of the Nativity of the Mother of God 'Metekhi' (en: Metekhi Church), on Metekhi Cliff above the Mtkvari, Avlabari, Tbilisi; coords 41.690129,44.811252 match the unit. Not the Metekhi district or bridge.",
+ "accepted": [
+  {
+   "alias": "მეტეხის ღვთისმშობლის შობის ტაძარი",
+   "aliasNormalized": "მეტეხის ღვთისმშობლის შობის ტაძარი",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "მეტეხის ტაძარი",
+   "aliasNormalized": "მეტეხის ტაძარი",
+   "language": "ka",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metehi Kilisesi",
+   "aliasNormalized": "metehi kilisesi",
+   "language": "tr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Храм Метехи",
+   "aliasNormalized": "храм метехи",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metechi-Kirche",
+   "aliasNormalized": "metechi-kirche",
+   "language": "de",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "église de Metekhi",
+   "aliasNormalized": "eglise de metekhi",
+   "language": "fr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Église de la dormition de Metekhi",
+   "aliasNormalized": "eglise de la dormition de metekhi",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Iglesia de Metekhi",
+   "aliasNormalized": "iglesia de metekhi",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metekhi教堂",
+   "aliasNormalized": "metekhi教堂",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "メテヒ教会",
+   "aliasNormalized": "メテヒ教会",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metechi",
+   "aliasNormalized": "metechi",
+   "language": "pl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Polish name for Metekhi Church, but 'Metechi' alone could refer to the broader historic area or other uses of the name without the word 'church'"
+  },
+  {
+   "alias": "Храм Метехі",
+   "aliasNormalized": "храм метехі",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "کلیسای متخی",
+   "aliasNormalized": "کلیسای متخی",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metexi kilsəsi",
+   "aliasNormalized": "metexi kilsəsi",
+   "language": "az",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Метехи ҡорамы",
+   "aliasNormalized": "метехи ҡорамы",
+   "language": "ba",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metehijska cerkev",
+   "aliasNormalized": "metehijska cerkev",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "كنيسه متخى",
+   "aliasNormalized": "كنيسه متخى",
+   "language": "arz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Մետեխի վանք",
+   "aliasNormalized": "մետեխի վանք",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Մետեխի Սուրբ Աստվածածնի վերափոխման եկեղեցի",
+   "aliasNormalized": "մետեխի սուրբ աստվածածնի վերափոխման եկեղեցի",
+   "language": "hy",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Մետեխի Սուրբ Աստվածածին եկեղեցի",
+   "aliasNormalized": "մետեխի սուրբ աստվածածին եկեղեցի",
+   "language": "hy",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Església de Metekhi",
+   "aliasNormalized": "esglesia de metekhi",
+   "language": "ca",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Church of Metekhi",
+   "aliasNormalized": "church of metekhi",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Metekhi",
+   "aliasNormalized": "metekhi",
+   "language": "en",
+   "source": "form_variant",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): English form variant - commonly used for the church, but 'Metekhi' alone could refer to the historic district or area without specifying the church"
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "Մետեխ",
+   "aliasNormalized": "մետեխ",
+   "language": "hy",
+   "source": "wikidata_alias",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "UNSURE 0.72 resolved: hy.wiki title 'Մետեխ' has no article (missing). Wikidata hy alias of Q20577625, but the bare name denotes the Metekhi area/cliff/district, a part or parent of the church. Rejected; city-qualified use only if needed."
+  },
+  {
+   "alias": "Церковь Метехи",
+   "aliasNormalized": "церковь метехи",
+   "language": "ru",
+   "source": "user_log",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "user_log: not tied to Q20577625 (ru.wiki/fr.wiki title missing; fr article for the QID is Église de Metekhi)."
+  },
+  {
+   "alias": "Église Metekhi",
+   "aliasNormalized": "eglise metekhi",
+   "language": "fr",
+   "source": "user_log",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "user_log: not tied to Q20577625 (ru.wiki/fr.wiki title missing; fr article for the QID is Église de Metekhi)."
+  },
+  {
+   "alias": "მეტეხის ეკლესია",
+   "aliasNormalized": "მეტეხის ეკლესია",
+   "language": "ka",
+   "source": "db_list",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "not tied: ka.wiki title missing (and no redirect); not in Wikidata ka label/aliases (ka alias is only მეტეხის ტაძარი); not in article text. db_list list item coords 41.7151,44.791 are ~3 km from the church (41.6901,44.8111)."
+  },
+  {
+   "alias": "Մետեխի եկեղեցի",
+   "aliasNormalized": "մետեխի եկեղեցի",
+   "language": "hy",
+   "source": "db_list",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "not tied: not in Wikidata hy labels/aliases (hy aliases are Մետեխ, Մետեխի Սուրբ Աստվածածնի վերափոխման եկեղեցի, Մետեխի Սուրբ Աստվածին եկեղեցի); not found in hy article text."
+  },
+  {
+   "alias": "梅特基教堂",
+   "aliasNormalized": "梅特基教堂",
+   "language": "zh-cn",
+   "source": "db_list",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "not tied: Wikidata has no zh-cn label or alias for Q20577625 (zh label is Metekhi教堂); no article text check possible."
+  },
+  {
+   "alias": "მეტეხის ღვთისმშობლის მიძინების ტაძარი",
+   "aliasNormalized": "მეტეხის ღვთისმშობლის მიძინების ტაძარი",
+   "language": "ka",
+   "source": "curator_proposal",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "not tied: ka.wiki title missing (redirect only); ka article body and Wikidata ka label use შობის (Nativity), not მიძინების (Dormition)."
+  }
+ ],
+ "collisions": [
+  {
+   "alias": "Metekhi",
+   "points_to": "bare name shared with Metekhi bridge and Metekhi equestrian statue keys (not verified QIDs); therefore city-qualified only"
+  }
+ ],
+ "duplicate_guides": [],
+ "cost_usd": 0.042169,
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 26 accepted (3 rejected); 24 classification rows, 8 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "dry_run": true,
+ "wikipedia_checks": "Wikidata Q20577625 via Special:EntityData; en/ka REST summaries; fr/ru/hy action API. Tool-mediated fetches, paced >=4 s."
+}

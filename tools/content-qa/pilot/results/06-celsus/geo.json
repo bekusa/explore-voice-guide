@@ -1,0 +1,52 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [
+  {
+   "check": "hours",
+   "severity": "info",
+   "detail": "library of celsus|efeso: address \"Atatürk, 35920 Selçuk/İzmir, Türkiye\" does not name efes"
+  }
+ ],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 37.93913889,
+   "lng": 27.34075
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 37.939138888889,
+    "lng": 27.34075
+   },
+   "osm": null,
+   "enwiki": {
+    "lat": 37.93913889,
+    "lng": 27.34075
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 1000,
+  "osmBoundsUsed": false,
+  "osmVia": "none",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 1,
+  "wrong": [],
+  "ok": [
+   "library of celsus|efeso"
+  ],
+  "osmOpeningHours": null
+ },
+ "mapsQuery": "Library of Celsus, Efes"
+}

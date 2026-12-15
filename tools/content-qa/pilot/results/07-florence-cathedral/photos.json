@@ -1,0 +1,57 @@
+{
+ "unit_key": "florence cathedral|",
+ "slides_before": 2,
+ "slides_after_proposed": 3,
+ "hero_today": "1a7ae06a...jpg (Il Duomo, Gary Campbell-Hall)",
+ "hero_would_change": false,
+ "slides": [
+  {
+   "order": 1,
+   "url": "https://lokaliphotos.blob.core.windows.net/attractions/1a7ae06adc41de4333daea599ff817003c363f90.jpg",
+   "file": "Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg",
+   "verdict": "keep+shrink",
+   "reason": "clear overall view with dome; already 1280 wide, 453729 B > 400 KB so FilePath rendition only if smaller",
+   "viewed": true
+  },
+  {
+   "order": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Clock_24_hours_Florence_Cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Firenze - Cattedrale di Santa Maria del Fiore - 2026-05-13 23-04-02 001.jpeg",
+   "verdict": "add",
+   "reason": "facade with rose window, modern CC BY-SA 4.0 (Luca1011); film-grain, backlit but fine",
+   "viewed": true
+  },
+  {
+   "order": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/CampanileGiotto-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file": "Clock 24 hours Florence Cathedral.jpg",
+   "verdict": "add",
+   "reason": "interior detail (Uccello clock, CC0), category Santa Maria del Fiore Clock",
+   "viewed": true
+  }
+ ],
+ "rejected": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg/1280px-Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+   "file": "1280px thumb of Il Duomo",
+   "verdict": "remove",
+   "reason": "byte-identical duplicate of slide 1",
+   "viewed": true
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/CampanileGiotto-01.jpg",
+   "file": "CampanileGiotto-01.jpg",
+   "verdict": "skip (tool said add)",
+   "reason": "aerial view of the separate Giotto campanile, cathedral not the subject",
+   "viewed": true
+  }
+ ],
+ "would_shrink": 1,
+ "shortage": false,
+ "all_kept_viewed": true,
+ "cost_usd": 0.043367,
+ "notes": [
+  "Tool marked CampanileGiotto-01 as add though subject is the campanile (QID tie via category 'viewed from dome' only)",
+  "Gallery slide with thumb.wikimedia.org URL listed as separate slide; duplicate detection works but 'shrink' proposed for a blob already 1280 px wide (only byte size >400KB)"
+ ]
+}

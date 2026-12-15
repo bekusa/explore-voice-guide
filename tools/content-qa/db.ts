@@ -43,3 +43,19 @@ export async function backupTable(table: string, tag: string): Promise<string> {
   if (!DRY_RUN) await db.rpc("qa_backup_table", { p_source: table, p_target: name });
   return name;
 }
+
+/** Row count via HEAD + Content-Range. `select=count` times out on cached_guides (statement timeout),
+ *  so try exact first and fall back to the planner estimate (reported as "~N"). */
+export async function countRows(table: string, filter = ""): Promise<string> {
+  const URL_BASE = (process.env.EXTERNAL_SUPABASE_URL ?? "https://dwyajguhgyjbgkpzjaln.supabase.co").replace(/\/+$/, "");
+  const KEY = process.env.EXTERNAL_SUPABASE_SERVICE_ROLE_KEY ?? "proxy";
+  for (const mode of ["exact", "planned"] as const) {
+    const res = await fetch(`${URL_BASE}/rest/v1/${table}?select=*${filter ? "&" + filter : ""}`, {
+      method: "HEAD",
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, Prefer: `count=${mode}`, Range: "0-0" },
+    });
+    const total = (res.headers.get("content-range") ?? "").split("/")[1];
+    if (res.ok && total && total !== "*") return mode === "exact" ? total : `~${total}`;
+  }
+  return "?";
+}

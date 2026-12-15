@@ -1,0 +1,6 @@
+{"n":3,"unit_key":"duden waterfall|","name":"Düden Waterfalls","city":"Antalya","qid":"Q2666468","verdict":"FIXED (dry run)","reviewer":"confirm",
+"text":{"patched":true,"level":2,"findings":{"identity":1,"facts":8,"look_for":1,"key_facts":1,"tips":1,"style":1,"consistency":2},"words":[967,1106],"gate1":"ok","note":"8/13 paragraphs touched but mostly one-noun removals; editor patched instead of REGENERATE (generator lacks Lower-falls evidence) — rule decision for Beka"},
+"geo":{"coords":"kept — first code version wanted to move the pin 13 km to the Upper falls; fixed: item has 2 P625 points","hours":"no row; no OSM hours"},
+"photos":{"slides_before":1,"slides_after":4,"added":["Lower falls into the sea (2023)","Düden river 2023","Upper falls (renders rotated — EXIF check needed)"],"would_shrink":1,"viewed":"hero only; Commons 429 blocked viewing candidates"},
+"aliases":{"accepted":28,"overruled":["Katarraktes (generic Greek noun)"]},
+"open":["insider_desc in the list item still says 'walkway behind the curtain of water' — text editor patch covers only the guide payload, not outside/insider_desc","estimated_duration_seconds recomputed by normalizeGuidePayload at write"]}

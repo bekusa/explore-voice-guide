@@ -1,0 +1,1446 @@
+{
+ "accepted": [
+  {
+   "alias": "Santa Sophia",
+   "aliasNormalized": "santa sophia",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Direct alternate name for Hagia Sophia, but 'Santa Sophia' is a generic dedication to Saint Sophia that could refer to other churches with this name in different citie"
+  },
+  {
+   "alias": "St. Sophia Basilica",
+   "aliasNormalized": "st. sophia basilica",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Refers to Hagia Sophia specifically, but 'Saint Sophia Basilica' or similar forms are shared by multiple churches worldwide"
+  },
+  {
+   "alias": "Church of Saint Sophia",
+   "aliasNormalized": "church of saint sophia",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Direct reference to Hagia Sophia, but this is a highly generic dedication name shared by many churches globally - a traveler could easily confuse it with other Saint S"
+  },
+  {
+   "alias": "Church of the Holy Wisdom",
+   "aliasNormalized": "church of the holy wisdom",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Literal translation of Hagia Sophia (Holy Wisdom), but this is a generic description that could apply to other churches with similar dedications"
+  },
+  {
+   "alias": "Hagia Sophia Mosque",
+   "aliasNormalized": "hagia sophia mosque",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya",
+   "aliasNormalized": "ayasofya",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Great Church",
+   "aliasNormalized": "great church",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Historical designation for Hagia Sophia in Byzantine times, but 'Great Church' is a generic descriptor that could refer to other prominent churches"
+  },
+  {
+   "alias": "Hagia Sophia Grand Mosque",
+   "aliasNormalized": "hagia sophia grand mosque",
+   "language": "en",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "აია-სოფიას ტაძარი",
+   "aliasNormalized": "აია-სოფიას ტაძარი",
+   "language": "ka",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aya Sofya",
+   "aliasNormalized": "aya sofya",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya Müzesi",
+   "aliasNormalized": "ayasofya muzesi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya Camii",
+   "aliasNormalized": "ayasofya camii",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Ayasofya Katedrali",
+   "aliasNormalized": "ayasofya katedrali",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya-i Kebir Camii",
+   "aliasNormalized": "ayasofya-i kebir camii",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya Kilisesi",
+   "aliasNormalized": "ayasofya kilisesi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofyayı Kebir Camii Şerifi",
+   "aliasNormalized": "ayasofyayi kebir camii serifi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya-i Kebîr Câmi-i Şerîfi",
+   "aliasNormalized": "ayasofya-i kebir cami-i serifi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya Bazilikası",
+   "aliasNormalized": "ayasofya bazilikasi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kutsal Bilgelik Kilisesi",
+   "aliasNormalized": "kutsal bilgelik kilisesi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Büyük Ayasofya Camii",
+   "aliasNormalized": "buyuk ayasofya camii",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Kalın Minareler",
+   "aliasNormalized": "kalin minareler",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Azize Sofya Kilisesi",
+   "aliasNormalized": "azize sofya kilisesi",
+   "language": "tr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Собор Святой Софии",
+   "aliasNormalized": "собор святои софии",
+   "language": "ru",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Russian name meaning 'Cathedral of Holy Sophia'; specifically refers to Istanbul's Hagia Sophia but 'Cathedral of Holy Sophia' could refer to other famous cathedrals w"
+  },
+  {
+   "alias": "Собор Святой Софии — Премудрости Божией",
+   "aliasNormalized": "собор святои софии — премудрости божиеи",
+   "language": "ru",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Sophienkirche",
+   "aliasNormalized": "sophienkirche",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): German name for Hagia Sophia, but 'Sophienkirche' is a common name for churches dedicated to Saint Sophia in German-speaking regions, so it could refer to other church"
+  },
+  {
+   "alias": "Hagia Sofia",
+   "aliasNormalized": "hagia sofia",
+   "language": "de",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Sainte-Sophie",
+   "aliasNormalized": "sainte-sophie",
+   "language": "fr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): French translation of Hagia Sophia; however, Sainte-Sophie is a generic dedication shared by multiple churches worldwide"
+  },
+  {
+   "alias": "basilique Sainte-Sophie",
+   "aliasNormalized": "basilique sainte-sophie",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): French: Basilica of Saint Sophia; generic description shared by multiple basilicas"
+  },
+  {
+   "alias": "basilique de Constantinople",
+   "aliasNormalized": "basilique de constantinople",
+   "language": "fr",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Santa Sofía",
+   "aliasNormalized": "santa sofia",
+   "language": "es",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Spanish: Saint Sophia; generic dedication shared by many churches worldwide"
+  },
+  {
+   "alias": "Santa Madre Sofía",
+   "aliasNormalized": "santa madre sofia",
+   "language": "es",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Spanish variant meaning Saint Mother Sophia; still generic and potentially ambiguous"
+  },
+  {
+   "alias": "Agia Sofia",
+   "aliasNormalized": "agia sofia",
+   "language": "it",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "also names another place"
+  },
+  {
+   "alias": "Basílica de Santa Sofia",
+   "aliasNormalized": "basilica de santa sofia",
+   "language": "pt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Portuguese: Basilica of Saint Sophia; generic description that could refer to multiple churches"
+  },
+  {
+   "alias": "آيا صوفيا",
+   "aliasNormalized": "آيا صوفيا",
+   "language": "ar",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "كنيسة آيا صوفيا",
+   "aliasNormalized": "كنيسة آيا صوفيا",
+   "language": "ar",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "جامع آيا صوفيا",
+   "aliasNormalized": "جامع آيا صوفيا",
+   "language": "ar",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "كاتدرائية آيا صوفيا",
+   "aliasNormalized": "كاتدرائية آيا صوفيا",
+   "language": "ar",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "阿亚索菲亚",
+   "aliasNormalized": "阿亚索菲亚",
+   "language": "zh",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "圣索菲亚",
+   "aliasNormalized": "圣索菲亚",
+   "language": "zh",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Chinese: Saint Sophia; generic dedication that could theoretically refer to other buildings named after this saint"
+  },
+  {
+   "alias": "アヤソフィア",
+   "aliasNormalized": "アヤソフィア",
+   "language": "ja",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "아야 소피아",
+   "aliasNormalized": "아야 소피아",
+   "language": "ko",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "हागिया सोफ़िया",
+   "aliasNormalized": "हागिया सोफ़िया",
+   "language": "hi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Софійський собор",
+   "aliasNormalized": "софіиськии собор",
+   "language": "uk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Ukrainian: Sophia Cathedral; generic term that could refer to other Sophia cathedrals, though historically this refers to Istanbul"
+  },
+  {
+   "alias": "איה סופיה",
+   "aliasNormalized": "איה סופיה",
+   "language": "he",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ایاصوفیه",
+   "aliasNormalized": "ایاصوفیه",
+   "language": "fa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Santa Sofiya d'Istambul",
+   "aliasNormalized": "santa sofiya d'istambul",
+   "language": "an",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ايا صوفيا",
+   "aliasNormalized": "ايا صوفيا",
+   "language": "arz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aja Sofija",
+   "aliasNormalized": "aja sofija",
+   "language": "bs",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ajasofija",
+   "aliasNormalized": "ajasofija",
+   "language": "bs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Džamija Aja Sofija",
+   "aliasNormalized": "dzamija aja sofija",
+   "language": "bs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Chrám Boží moudrosti",
+   "aliasNormalized": "chram bozi moudrosti",
+   "language": "cs",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Αγία Σοφία",
+   "aliasNormalized": "αγια σοφια",
+   "language": "el",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Αγια-Σοφιά",
+   "aliasNormalized": "αγια-σοφια",
+   "language": "el",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Μεγάλη Εκκλησία",
+   "aliasNormalized": "μεγαλη εκκλησια",
+   "language": "el",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Means 'Great Church' - generic term that could refer to other churches, though historically used for Hagia Sophia"
+  },
+  {
+   "alias": "Ναός της Αγίας του Θεού Σοφίας",
+   "aliasNormalized": "ναος της αγιας του θεου σοφιας",
+   "language": "el",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ægisif",
+   "aliasNormalized": "aegisif",
+   "language": "is",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Айя София",
+   "aliasNormalized": "аия софия",
+   "language": "kk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Sofijos soboras",
+   "aliasNormalized": "sofijos soboras",
+   "language": "lt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Svētā Sofija",
+   "aliasNormalized": "sveta sofija",
+   "language": "lv",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Софийн цогчин дуган",
+   "aliasNormalized": "софиин цогчин дуган",
+   "language": "mn",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "हागिया सोफिया",
+   "aliasNormalized": "हागिया सोफिया",
+   "language": "mr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aya Sophia",
+   "aliasNormalized": "aya sophia",
+   "language": "ms",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ဟာဂီယာ ဆိုဖီယာ",
+   "aliasNormalized": "ဟာဂီယာ ဆိုဖီယာ",
+   "language": "my",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "آیا صوفیا",
+   "aliasNormalized": "آیا صوفیا",
+   "language": "pnb",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aya Sophiya",
+   "aliasNormalized": "aya sophiya",
+   "language": "qu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagija Sofija",
+   "aliasNormalized": "hagija sofija",
+   "language": "sl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Аја Софија",
+   "aliasNormalized": "аја софија",
+   "language": "sr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ஹேகியா சோபியா",
+   "aliasNormalized": "ஹேகியா சோபியா",
+   "language": "ta",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ئاياسوڧيا",
+   "aliasNormalized": "ئاياسوڧيا",
+   "language": "ug",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "האגיא סאפיא",
+   "aliasNormalized": "האגיא סאפיא",
+   "language": "yi",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Айя Суфия",
+   "aliasNormalized": "аия суфия",
+   "language": "tt",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Sofiya ibodatxonasi",
+   "aliasNormalized": "sofiya ibodatxonasi",
+   "language": "uz",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ह्यागिया सोफिया",
+   "aliasNormalized": "ह्यागिया सोफिया",
+   "language": "ne",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Szophia",
+   "aliasNormalized": "hagia szophia",
+   "language": "hu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Црква Света Софија",
+   "aliasNormalized": "црква света софија",
+   "language": "mk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ئایاسۆفیا",
+   "aliasNormalized": "ئایاسۆفیا",
+   "language": "ckb",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ਹਾਗੀਆ ਸੋਫੀਆ",
+   "aliasNormalized": "ਹਾਗੀਆ ਸੋਫੀਆ",
+   "language": "pa",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ഹേജിയ സോഫിയ",
+   "aliasNormalized": "ഹേജിയ സോഫിയ",
+   "language": "ml",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ഹഗിയ സോഫിയ",
+   "aliasNormalized": "ഹഗിയ സോഫിയ",
+   "language": "ml",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Айыы Суоппуйа собора",
+   "aliasNormalized": "аиыы суоппуиа собора",
+   "language": "sah",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Сафійскі сабор",
+   "aliasNormalized": "сафіискі сабор",
+   "language": "be",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Sophie Kiɖeɖeu Keɖeyaɣ wondu ɖɩɣa",
+   "aliasNormalized": "sophie kiɖeɖeu keɖeyaɣ wondu ɖɩɣa",
+   "language": "kbp",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Айя-София",
+   "aliasNormalized": "аия-софия",
+   "language": "bxr",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "圣索菲亚大教堂",
+   "aliasNormalized": "圣索菲亚大教堂",
+   "language": "wuu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ሃጊያ ሶፊያ",
+   "aliasNormalized": "ሃጊያ ሶፊያ",
+   "language": "am",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sofia (Istanbûl)",
+   "aliasNormalized": "hagia sofia (istanbul)",
+   "language": "fy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Храм Божой Премудрости",
+   "aliasNormalized": "храм божои премудрости",
+   "language": "rue",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "آیاصوفیا",
+   "aliasNormalized": "آیاصوفیا",
+   "language": "ur",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ایا صوفیا",
+   "aliasNormalized": "ایا صوفیا",
+   "language": "ur",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "آیا صوفیہ",
+   "aliasNormalized": "آیا صوفیہ",
+   "language": "ur",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ایا صوفیہ",
+   "aliasNormalized": "ایا صوفیہ",
+   "language": "ur",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Сийлахь Софин Килс",
+   "aliasNormalized": "сиилахь софин килс",
+   "language": "ce",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Սուրբ Սոֆիայի տաճար",
+   "aliasNormalized": "սուրբ սոֆիայի տաճար",
+   "language": "hy",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ս. Սոֆիա տաճար (Կ. Պոլիս)",
+   "aliasNormalized": "ս. սոֆիա տաճար (կ. պոլիս)",
+   "language": "hyw",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Айя-Софья",
+   "aliasNormalized": "аия-софья",
+   "language": "ky",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "აია-სოფიაშ ოხიდა",
+   "aliasNormalized": "აია-სოფიაშ ოხიდა",
+   "language": "xmf",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ހާޖިޔާ ސޯފިޔާ",
+   "aliasNormalized": "ހާޖިޔާ ސޯފިޔާ",
+   "language": "dv",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "আয়া সোফিয়া",
+   "aliasNormalized": "আয়া সোফিয়া",
+   "language": "bn",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ฮายาโซฟีอา",
+   "aliasNormalized": "ฮายาโซฟีอา",
+   "language": "th",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sofia din Istanbul",
+   "aliasNormalized": "hagia sofia din istanbul",
+   "language": "ro",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Biserica Sfânta Sofia din Istanbul",
+   "aliasNormalized": "biserica sfanta sofia din istanbul",
+   "language": "ro",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Moscheea Ayasofya",
+   "aliasNormalized": "moscheea ayasofya",
+   "language": "ro",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Catedrala Sfânta Sofia din Constantinopol",
+   "aliasNormalized": "catedrala sfanta sofia din constantinopol",
+   "language": "ro",
+   "source": "wikidata_alias",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Santez-Sofia (Istanbul)",
+   "aliasNormalized": "santez-sofia (istanbul)",
+   "language": "br",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aya Sopia",
+   "aliasNormalized": "aya sopia",
+   "language": "su",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "اياصوفيه",
+   "aliasNormalized": "اياصوفيه",
+   "language": "ps",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayaa sofiya",
+   "aliasNormalized": "ayaa sofiya",
+   "language": "so",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Marangatu Sofía",
+   "aliasNormalized": "marangatu sofia",
+   "language": "gn",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Meuseujid Aya Sophia",
+   "aliasNormalized": "meuseujid aya sophia",
+   "language": "ace",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "හජියා සොෆියා",
+   "aliasNormalized": "හජියා සොෆියා",
+   "language": "si",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "হাজিয়া চ'ফিয়া",
+   "aliasNormalized": "হাজিয়া চ'ফিয়া",
+   "language": "as",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ая София",
+   "aliasNormalized": "ая софия",
+   "language": "rsk",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aya Sofia",
+   "aliasNormalized": "aya sofia",
+   "language": "sq",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): While this correctly identifies the Istanbul landmark, 'Aya Sofia' or 'Ayasofya' is a common name and 'Sophia' churches exist elsewhere, so a traveller might be uncert"
+  },
+  {
+   "alias": "Santa Sofía de Istambul",
+   "aliasNormalized": "santa sofia de istambul",
+   "language": "gl",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "हाइया सोफिया",
+   "aliasNormalized": "हाइया सोफिया",
+   "language": "new",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sofia, Istanbul",
+   "aliasNormalized": "hagia sofia, istanbul",
+   "language": "mad",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "آيا صوفيہ",
+   "aliasNormalized": "آيا صوفيہ",
+   "language": "sd",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "హగియా సోఫియా",
+   "aliasNormalized": "హగియా సోఫియా",
+   "language": "te",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aedes Sanctae Sophiae",
+   "aliasNormalized": "aedes sanctae sophiae",
+   "language": "la",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Latin: 'Building/Temple of Holy Sophia' - generic enough that Sophia churches existed elsewhere historically; without Istanbul context, could be ambiguous"
+  },
+  {
+   "alias": "IHagia Sophia",
+   "aliasNormalized": "ihagia sophia",
+   "language": "zu",
+   "source": "wikidata_label",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Great Church of Saint Sophia",
+   "aliasNormalized": "great church of saint sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Generic description ('Great Church', 'Saint Sophia') shared by multiple historical sites; a traveller could plausibly mean another place with similar dedication"
+  },
+  {
+   "alias": "Ayia Sophia",
+   "aliasNormalized": "ayia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Greek spelling variant; while this primarily refers to Istanbul's building, 'Ayia Sophia' or similar names exist for other churches, creating potential ambiguity"
+  },
+  {
+   "alias": "Ayia Sofia",
+   "aliasNormalized": "ayia sofia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Greek variant spelling; similar ambiguity as above - multiple Sophia churches could share this name"
+  },
+  {
+   "alias": "Sancta Sophia",
+   "aliasNormalized": "sancta sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Latin: 'Holy Sophia' - a generic dedication applied to multiple churches historically; ambiguous without location context"
+  },
+  {
+   "alias": "Haghia sophia",
+   "aliasNormalized": "haghia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Ayasofya museum",
+   "aliasNormalized": "ayasofya museum",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Haigia sophia",
+   "aliasNormalized": "haigia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Aghia Sofia",
+   "aliasNormalized": "aghia sofia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Greek form of the name; while it refers to the same building, 'Aghia Sofia' or 'Church of Holy Wisdom' could ambiguously refer to other churches dedicated to Sophia el"
+  },
+  {
+   "alias": "Agia sophia",
+   "aliasNormalized": "agia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Shortened Greek form; could refer to various churches dedicated to Sophia, though most likely the Istanbul one"
+  },
+  {
+   "alias": "Haghia Sofia",
+   "aliasNormalized": "haghia sofia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sophia, Constantinople",
+   "aliasNormalized": "hagia sophia, constantinople",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Haggia sophia",
+   "aliasNormalized": "haggia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Sancta Sapientia",
+   "aliasNormalized": "sancta sapientia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Church of Holy Wisdom",
+   "aliasNormalized": "church of holy wisdom",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Generic English translation of the name; 'Church of Holy Wisdom' could theoretically refer to other churches with similar dedications"
+  },
+  {
+   "alias": "Aghia Sophia",
+   "aliasNormalized": "aghia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Greek form of the name; while it refers to the Istanbul building, 'Aghia Sophia' is used for other churches dedicated to Sophia"
+  },
+  {
+   "alias": "Haggia Sofia",
+   "aliasNormalized": "haggia sofia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Great Church of the Holy Wisdom",
+   "aliasNormalized": "great church of the holy wisdom",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Descriptive English name for the building; 'Church of Holy Wisdom' is generic and could apply to others"
+  },
+  {
+   "alias": "The Sweaty Column",
+   "aliasNormalized": "the sweaty column",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sophia (Constantinople)",
+   "aliasNormalized": "hagia sophia (constantinople)",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sophia, Istanbul",
+   "aliasNormalized": "hagia sophia, istanbul",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Hagia Sophia (Istanbul)",
+   "aliasNormalized": "hagia sophia (istanbul)",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Theodosian Hagia Sophia",
+   "aliasNormalized": "theodosian hagia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Church of God's Holy Wisdom",
+   "aliasNormalized": "church of god's holy wisdom",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): Generic English descriptive translation; could theoretically apply to other churches"
+  },
+  {
+   "alias": "აია-სოფიას",
+   "aliasNormalized": "აია-სოფიას",
+   "language": "ka",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Սուրբ Սոֆիա",
+   "aliasNormalized": "սուրբ սոֆիա",
+   "language": "hy",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "হাগিয়া সোফিয়া",
+   "aliasNormalized": "হাগিয়া সোফিয়া",
+   "language": "bn",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "聖索菲亞大教堂",
+   "aliasNormalized": "聖索菲亞大教堂",
+   "language": "zh-tw",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Света София",
+   "aliasNormalized": "света софия",
+   "language": "bg",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "하기아 소피아",
+   "aliasNormalized": "하기아 소피아",
+   "language": "ko",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ฮาเกียโซเฟีย",
+   "aliasNormalized": "ฮาเกียโซเฟีย",
+   "language": "th",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ஹகியா சோபியா",
+   "aliasNormalized": "ஹகியா சோபியா",
+   "language": "ta",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "Свята Софія",
+   "aliasNormalized": "свята софія",
+   "language": "uk",
+   "source": "db_list",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "ayasofaya",
+   "aliasNormalized": "ayasofaya",
+   "language": null,
+   "source": "db_classification",
+   "accepted": true,
+   "ambiguous": false,
+   "reason": null
+  },
+  {
+   "alias": "sainte sophie",
+   "aliasNormalized": "sainte sophie",
+   "language": null,
+   "source": "db_classification",
+   "accepted": true,
+   "ambiguous": true,
+   "reason": "ambiguous (city-qualified only): French name 'Sainte Sophie' (Holy Sophia) is a generic dedication shared by multiple churches worldwide. However, when used alone without geographic qualifier, it typi"
+  }
+ ],
+ "rejected": [
+  {
+   "alias": "„Света София“",
+   "aliasNormalized": "„света софия“",
+   "language": "bg",
+   "source": "wikidata_label",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: no verdict"
+  },
+  {
+   "alias": "Constantinian Hagia Sophia",
+   "aliasNormalized": "constantinian hagia sophia",
+   "language": "en",
+   "source": "wp_redirect",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: Refers to the first (destroyed) church built by Constantine I; the current building is the Theodosian structure (Q12506 is the current building)"
+  },
+  {
+   "alias": "ہاگیا صوفیہ",
+   "aliasNormalized": "ہاگیا صوفیہ",
+   "language": "ur",
+   "source": "db_list",
+   "accepted": false,
+   "ambiguous": false,
+   "reason": "judge: no verdict"
+  }
+ ],
+ "findings": [
+  {
+   "check": "aliases",
+   "severity": "soft",
+   "detail": "classification collision: \"Sophienkirche\" → Sophienkirche (Dresden), not Hagia Sophia",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key ayasofya|: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "hard",
+   "detail": "duplicate guide under alias key hagia szophia|: different payload — audit both, keep the better one (ALIASES §2)",
+   "applied": false
+  },
+  {
+   "check": "aliases",
+   "severity": "info",
+   "detail": "aliases: 154 accepted (3 rejected); 119 classification rows, 50 guide alias keys written",
+   "applied": false
+  }
+ ],
+ "costUsd": 0.155208
+}

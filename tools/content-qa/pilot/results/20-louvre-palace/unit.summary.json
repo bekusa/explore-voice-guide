@@ -1,0 +1,5 @@
+{"n":20,"unit_key":"louvre palace|paris","name":"Louvre Palace","city":"Paris","qid":"Q1075988","verdict":"FIXED (dry run)","reviewer":"confirm (3 sources re-opened)",
+"text":{"patched":true,"level":2,"words":[1166,1174],"gate1":"ok","examples":["2 paragraphs about the MUSEUM (Mona Lisa, 1911 theft) replaced with palace history (Henry IV's Grand Design, Grande Galerie 1595; Finance Ministry 1871; Grand Louvre 1981)","'pink and white arch' → rose-marble reliefs 1806-1808","unverified ticket/entrance tips replaced"]},
+"geo":{"coords":"missing → fill (L1)"},
+"photos":{"slides_before":0,"final":4,"added":["pyramid + façade 2026 (hero)","Cour Napoléon at night","Richelieu wing","Pavillon Sully"],"rejected":"Le Nil statue (Tuileries) that vision had passed"},
+"aliases":{"accepted":44,"museum_names":"rejected","overruled":["bare Louvre/Luwr/Лувр (resolve to the museum)","Colonnade (a part)"],"fix":"namesake check uses other units' key names"}}

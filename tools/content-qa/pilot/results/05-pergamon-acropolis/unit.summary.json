@@ -1,0 +1,7 @@
+{"n":5,"unit_key":"pergamon acropolis|bergama","name":"Pergamon Acropolis","city":"Bergama","qid":"Q69567912","verdict":"FIXED (dry run)","reviewer":"confirm",
+"qid":"was unresolved (Wikipedia REST 429 + no enwiki title); new WDQS fallback found 'Acropolis of Pergamon'; curator confirmed vs parent Q18986",
+"text":{"patched":true,"level":2,"findings":{"identity":1,"facts":8,"look_for":2,"tips":1,"style":1,"consistency":1},"words":[947,1108],"gate1":"ok","examples":["parchment-invention story reframed as legend (enwiki: 'not true')","Philetaerus 'made the money his own' → deserted Lysimachus, ruler from 281 BC"]},
+"geo":{"coords":"kept (only 1 source; OSM not found)"},
+"photos":{"slides_before":2,"slides_after":4,"hero_today":"Pergamon Altar in BERLIN (b/w) — WRONG PLACE (pilot test case confirmed)","added":"4 modern Commons photos of the acropolis (Giorgio Galeotti)"},
+"aliases":{"accepted":5,"collisions":["classification 'pergamon' and 'pergamum' → this unit, but they name the parent ancient city Q18986 (REVIEW)"],"pergamon_museum":"never accepted (homonym handled)"},
+"code_fixed":["evidence silently empty for QIDs without enwiki → parent P361 fallback, else fail","nameRepeats metric","ambiguous aliases kept out of target_guide_aliases"]}

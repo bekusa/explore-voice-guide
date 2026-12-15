@@ -1,0 +1,8 @@
+{"n":4,"unit_key":"istiklal street|istanbul","name":"Istiklal Street","city":"Istanbul","qid":"Q344348","verdict":"FIXED (dry run)","reviewer":"confirm (fast review, 33 s)",
+"text":{"patched":true,"level":2,"findings":{"identity":1,"facts":9,"style":3,"look_for":2,"key_facts":1,"tips":1,"consistency":2,"aliases":1},"words":[974,1092],"paragraphs":"11 → 12","gate1":"ok","desc_patch":"insider_desc mixed up the 1875 Tünel with the tram; outside_desc '3 million weekly' unsourced"},
+"duplicate":{"other_key":"avenue istiklal|","choice":"keep the patched istiklal street payload, write it to avenue istiklal| too (L2 for that key); the duplicate says 'nearly two kilometres' (1.4 km) and 'tram on original 1875 route' (false)"},
+"translations":"88 translated rows repeat L2 errors → delete under decision 10",
+"geo":{"coords":"kept","hours":"2 Google rows plausible","fix":"street/square now 'district' size class (2 km)"},
+"photos":{"slides_before":9,"slides_after":5,"removed":["near-identical re-encode of hero","byte-identical dup","hero listed twice","historical unproven photo"],"would_shrink":1,"all_viewed":true},
+"aliases":{"accepted":40,"overruled":["Beyoğlu Caddesi","Beyoğlu Avenue (parent district)"],"bug_fixed":"user logs matched by exact string → now normalizeName"},
+"gate3_quality":["SUPPORTED with a quote that lacks the claimed year/style","misses several checkable claims; never checks chips or descs"]}

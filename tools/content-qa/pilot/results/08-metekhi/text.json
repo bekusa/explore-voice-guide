@@ -1,0 +1,219 @@
+{
+ "unit_key": "metekhi church|",
+ "verdict_hint": "REGENERATE",
+ "regenerate_city": "Tbilisi",
+ "patch": null,
+ "desc_patch": {
+  "outside_desc": "Medieval church on the Metekhi Cliff above the Mtkvari River, across from the Old Town of Tbilisi. Built between 1278 and 1289 under King Demetrius II, it later served as a prison under the Russian Empire and as a Soviet youth theatre, and returned to worship in 1988. A statue of King Vakhtang Gorgasali stands beside it.",
+  "insider_desc": "Walk around the east end to see three rounded apses with carved stone rosettes. On the south wall, find the inscription of King Erekle II, who retook the fortress in 1748.",
+  "type": "Church",
+  "level": 2,
+  "note": "Independent of the guide regeneration; applies to en list item; ka/hy translated list items carry the same wrong outside_desc. Coordinates are for the geo-verifier."
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Place correct (Metekhi Church on Metekhi Cliff, Avlabari, Tbilisi; QID Q20577625 confirmed), title OK, but unit key has empty city; regenerate with city Tbilisi.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "length",
+   "severity": "hard",
+   "level": 3,
+   "detail": "Length contract fails: 722 words and 10 paragraphs (need 900-1500 words, 12-14 paragraphs).",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Wrong dating: existing church is largely the 1278-1289 building; later repairs were partial (pillars in brick 17th-18th c., south wall brick 18th c.). gate3 marked this SUPPORTED - false positive.",
+   "before": "The current structure dates largely from the late seventeenth century",
+   "after": "Much of the church dates from 1278 to 1289, under King Demetrius the Second; later kings repaired it with brick.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Much of the existing structure dates back to the Middle Ages and was built between 1278 and 1289 AD under the reign of King Demetrius II of Georgia"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Return to worship was 1988, before independence; the Soviet uses (NKVD camp, museum store, youth theatre from 1974) are omitted.",
+   "before": "returned to religious use only in the nineteen-nineties, after Georgian independence / key_fact: Returned to religious use after Georgian independence in 1991",
+   "after": "Returned to worship in 1988 after serving as a youth theatre",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "In 1974, the wall was demolished and the church was made a youth theater. ... Finally, the church was returned to worship in 1988."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Ottoman armies' destroying the church is unsupported; the source records Mongol destruction in 1235, gunpowder storage in 1658, and Erekle II retaking it 'from Turks' in 1748, not an Ottoman destruction.",
+   "before": "destroyed and rebuilt multiple times — by Mongol raids, Persian sieges, Ottoman armies",
+   "after": "destroyed in 1235 during the Mongol invasion and rebuilt between 1278 and 1289",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "it was destroyed in 1235 during the invasion of the Mongols, and rebuilt some time between 1278 and 1289, under the reign of Demetrius II"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Interior murals are not preserved at all, so 'ghostly traces of pigment' is invented; also look_for chip 'Traces of faded frescoes' fails.",
+   "before": "The frescoes ... have mostly flaked away, leaving only ghostly traces of pigment",
+   "after": "Remove; the old murals do not survive.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Interior murals were not preserved."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Statue orientation is self-contradictory: the Old Town lies west, across the river, from Metekhi on the left bank. Statue year 1967 not in evidence; kawiki only confirms the Gorgasali monument stands by the church.",
+   "before": "it faces east toward the old town",
+   "after": "generalize: it looks across the river toward the Old Town",
+   "evidence_url": "https://ka.wikipedia.org/wiki/მეტეხის_ღვთისმშობლის_შობის_ტაძარი",
+   "quote": "მეტეხის ეკლესია და გორგასალი ძეგლი"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Name etymology given as fact; kawiki lists three explanations (legend 'I broke the oath', Greek metochion, Old Georgian 'area around the palace'). Reframe as one explanation.",
+   "before": "The name itself means \"around the palace\"",
+   "after": "One explanation says the name means the area around the palace; legend gives another.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/მეტეხის_ღვთისმშობლის_შობის_ტაძარი",
+   "quote": "ძველ ქართულში ნიშნავს არემარეს სასახლის ირგვლივ"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Private chapel of kings and queens who ruled from here' presents tradition as fact; the source calls the Vakhtang court-church story oral tradition without evidence. Erekle II made it his court church after 1748 (supported).",
+   "before": "the church served as the private chapel for the kings and queens who ruled from here",
+   "after": "Legend has it that King Vakhtang Gorgasali founded a court church here; King Erekle the Second later made it his court church.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Oral tradition attributes construction of the church to the King Vakhtang I Gorgasali in the 5th century, who erected it as his court church"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Maxim Gorky as prisoner NOT_IN_EVIDENCE (not in en or ka article). 'Cells built into the cliff below the sanctuary' invented; source: the fortress became a prison and prisoners scratched names on the facade. Prison closed 1934 (kawiki).",
+   "before": "The writer Maxim Gorky spent time here ... cells built into the cliff below the sanctuary",
+   "after": "prisoners scratched their names on the church walls; the prison closed in 1934",
+   "evidence_url": "https://ka.wikipedia.org/wiki/მეტეხის_ღვთისმშობლის_შობის_ტაძარი",
+   "quote": "1934 წელს მეტეხის სატუსაღო გაუქმდა"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Domes of the Narikala Fortress' wrong - Narikala is a fortress with walls and towers; directions 'to your left' invented (rule: no invented layout).",
+   "before": "To your left, the domes of the Narikala Fortress rise above the ridge.",
+   "after": "Across the river, the walls of Narikala Fortress run along the ridge.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Sunday polyphonic chanting and 'extraordinary acoustics' NOT_IN_EVIDENCE; current active status only supported by the 1988 return to worship. Generalize to 'a working church; services are held'.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "hard",
+   "level": 2,
+   "detail": "About 8 of 10 paragraphs fail C: personification ('has watched over this bend'), invented sensory filler (warm stone, wild herbs, cats in doorways, 'shaped by hands that worked without power tools'), purple closers (P7 'valley turns gold', P8 'slow work of roots', P9 'harmonies that seem to come from the stone itself'). 5 sentences over 30 words, 34% over 22, Flesch 51.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Chips: 'Traces of faded frescoes' fails (murals not preserved); 'Carved cross in the stone parapet' invented; 'Wildflowers growing between cliff and foundation' not a place detail. Keep 'Four pillars supporting the dome' and 'Patches of older masonry' (south facade brick vs stone, evidenced). Evidenced replacements for regen: three convex apses on the east facade; ornamented cross on central apse architrave; rhombic rosettes on east/north facades; Erekle II inscription on the south facade; north portal with carved arch.",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Eastern facade has three convex apses, with central apse being the largest."
+  },
+  {
+   "check": "key_facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Returned to religious use after Georgian independence in 1991' CONTRADICTED (1988). 'Name means around the palace' needs reframing as one theory. Others OK.",
+   "before": "Returned to religious use after Georgian independence in 1991",
+   "after": "Returned to worship in 1988 after years as a youth theatre",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Finally, the church was returned to worship in 1988."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Tips generic and unverified: Sunday chanting, late-afternoon light, 'cobblestone terrace' shoes; 'walk down to the old town below' is misleading - the Old Town is across the river, reached over the Metekhi Bridge. No prices/hours. Regen should give place-specific tips (modest dress for an active Orthodox church, view of Narikala and Old Town from the terrace by the statue).",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "hard",
+   "level": 3,
+   "detail": "List item enrichment (en + ka + hy translated lists): outside_desc describes another place - 'rebuilt in the 1980s after Soviet demolition', 'bronze equestrian statue of Saint Nino', 'working cathedral', 'central Tbilisi'. The church survived Soviet demolition plans and the statue is of Vakhtang Gorgasali. type 'Cathedral' wrong. List coords 41.7151,44.791 are about 3 km off (geo-verifier). insider_desc 'new frescoes' unverified.",
+   "before": "Medieval church in central Tbilisi, rebuilt in the 1980s after Soviet demolition. The iconic bronze equestrian statue of Saint Nino on horseback dominates the square. A working cathedral and major pilgrimage site for Georgian Orthodox Christianity.",
+   "after": "see desc_patch",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Fortifications were destroyed in 1937, and the church was also planned to be demolished, but managed to survive due to local protest."
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Same errors repeat in the hy (and other) translated 'editors' rows and in the EN 'history' interest row (claims a fifth-century church as fact, 'last restored in the late twentieth century'). List for Beka; do not delete without decision.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 722,
+  "paragraphs": 10,
+  "medianSentence": 18,
+  "shareOver22": 0.34285714285714286,
+  "commasPerSentence": 1.3428571428571427,
+  "flesch": 51,
+  "banned": [],
+  "paragraphWords": [
+   62,
+   71,
+   75,
+   84,
+   82,
+   65,
+   77,
+   78,
+   60,
+   68
+  ],
+  "over30_count": 5
+ },
+ "style_after": null,
+ "cost_usd": 0.026785
+}
