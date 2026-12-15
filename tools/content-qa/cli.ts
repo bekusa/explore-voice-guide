@@ -73,6 +73,26 @@ export function styleMetrics(script: string, placeName = "") {
 
 const unitFromArgs = async () => loadUnit();
 
+/** Numbers in a sentence: digits ("1,446", "60") and simple spelled numbers ("fifty", "three hundred",
+ *  "two thousand"). Years and counts the contract spells out are compared on equal footing. */
+function numbersIn(t: string): number[] {
+  const out = new Set<number>();
+  for (const m of t.replace(/(\d),(\d{3})/g, "$1$2").matchAll(/\b\d+(?:\.\d+)?\b/g)) out.add(Number(m[0]));
+  const U: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+  const words = t.toLowerCase().replace(/-/g, " ").split(/[^a-z]+/);
+  let cur = 0, total = 0, any = false;
+  const flush = () => { if (any) out.add(total + cur); cur = 0; total = 0; any = false; };
+  for (const w of words) {
+    if (w in U) { cur += U[w]; any = true; }
+    else if (w === "hundred" && any) cur *= 100;
+    else if (w === "thousand" && any) { total += cur * 1000; cur = 0; }
+    else if (w === "and" && any) continue;
+    else flush();
+  }
+  flush();
+  return [...out].filter((n) => n > 1);
+}
+
 /** Evidence for the unit. A QID without an enwiki article used to return empty text silently and gate3
  *  then marked every claim NOT_IN_EVIDENCE (pilot 2026-12-14, Acropolis of Pergamon). Now: the item's
  *  enwiki title, else the parent's (P361 part-of) article, flagged as such; empty → fail loudly. */
@@ -120,6 +140,12 @@ switch (cmd) {
       const ct = norm(c.text ?? "");
       const cw = ct.split(" ").filter((w) => w.length > 3), gw = new Set(guideText.split(" "));
       if (cw.length >= 4 && cw.filter((w) => gw.has(w)).length / cw.length < 0.6) c.qa_flag = (c.qa_flag ? c.qa_flag + "," : "") + "claim_not_in_guide";
+      // Numbers: gate3 passed "fifty tons" against a "60 tons" quote and "three hundred meters" against
+      // 330/276 m. If the claim has a number and the quote has numbers but none equal → CONTRADICTED-candidate.
+      if (c.verdict === "SUPPORTED") {
+        const cn = numbersIn(c.text ?? ""), qn = numbersIn(c.evidence_quote ?? "");
+        if (cn.length && qn.length && !cn.some((n) => qn.includes(n))) { c.qa_flag = (c.qa_flag ? c.qa_flag + "," : "") + `number_mismatch(${cn.join("/")} vs ${qn.join("/")})`; c.verdict = "CONTRADICTED"; }
+      }
       if (c.verdict === "SUPPORTED" && (c.correction ?? "").trim()) { c.qa_flag = (c.qa_flag ? c.qa_flag + "," : "") + "correction_given"; c.verdict = "CONTRADICTED"; }
     }
     out(pf ? "factcheck.patch.json" : "factcheck.json", fc); break; }
