@@ -166,8 +166,8 @@ async function sizeCheck(slides: Slide[], sas: string | null, findings: Finding[
     const blobWidth = imageWidth(buf);
     // Near-identical re-encodes (pilot: 593,551 B vs 593,499 B, same picture, different md5): same
     // width and byte size within 0.1% → duplicate. A cheap stand-in for a perceptual hash.
-    const near = slides.find((o) => o !== s && o.bytes && (o as any).blobWidth === blobWidth && Math.abs(o.bytes - buf!.length) / o.bytes < 0.001 && o.verdict !== "remove");
-    if (near && blobWidth) { s.verdict = "remove"; s.reason = `near-identical copy of ${near.blob} (same width, bytes within 0.1%)`; continue; }
+    const near = slides.find((o) => o !== s && o.bytes && (o as any).blobWidth === blobWidth && Math.abs(o.bytes - buf!.length) / o.bytes < 0.005 && o.verdict !== "remove");
+    if (near && blobWidth) { s.verdict = "remove"; s.reason = `near-identical copy of ${near.blob} (same width, bytes within 0.5%)`; continue; }
     (s as any).blobWidth = blobWidth;
     // Resolution floor (PROMPT H.5: Wikimedia ≥ 800 px; Google photos are 600 px by design).
     const googleSrc = /googleusercontent|googleapis/.test(s.source ?? "");

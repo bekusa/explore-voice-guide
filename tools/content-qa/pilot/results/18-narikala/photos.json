@@ -1,0 +1,219 @@
+{
+ "final": [
+  "https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/a1a6da2dd47bdb31f6f0523fbb9925b282bd2390.jpg",
+  "https://lokaliphotos.blob.core.windows.net/attractions/2012b555ba0d78a33f96d4f841f2ccbc115cfd98.jpg"
+ ],
+ "slides": [
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg",
+   "source": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEq_wJZAkd1fFz_v1xxXZ7NvqvLwtyaLj8nA7g-bNLJMTglcMQRxyEDywoHBFeU-PmhggCpD5mLK0nX4D-5LOPk53TKG_oTqHfPLTC2O8toRlxnirT8BNC_6r_dE7r12ysCYJnqeg=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 600,
+   "bytes": 79254
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/a1a6da2dd47bdb31f6f0523fbb9925b282bd2390.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjDVJs1rAMMWKWbDgV4hy33GZ9Fi7tZjxWD4k32KDg02tL7kJiRrRCi1fd5Y0loewTvhu_Tn7yBp8KPu0ZPOJNP9lHlFDUz8quHij2B7L8goacXBy0Q2Cvt9LBkZd_hzaoDTtireusQZuUcVkA=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 600,
+   "bytes": 87595
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/2012b555ba0d78a33f96d4f841f2ccbc115cfd98.jpg",
+   "source": null,
+   "file": null,
+   "origin": "gallery",
+   "proven": true,
+   "verdict": "keep",
+   "vision": "modern_photo_of_subject",
+   "blobWidth": 960,
+   "bytes": 170594
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/82eaf2cbb2693764a8fc5ffcd1eaa53488f56202.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZO3_O3s5Vh_Ln129UQjTg22xT0cjtDilS-g56qp2ElDKTt5msyYFsIReNHRC37NmyVrxs8Ne1aCnH1buAKdsamaYmaIEFOkF70ALRvWj0jrJssGqHzqHCShaCCrs7A_w8ZXVIsJ1sipeOaLfHc=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/1339fae1b4dbcb68eef23d348cf0834cce9161fc.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZOYetuSJnkDV5btV4eMPalnviGwcD-9HSLJbDPJQIb3h4grJrvA6n8HqVEav-s2ytAah3czgMb8L6CzuX2I7f_EqMsNj1546o7ml6Is1RfbZlnOhZG6h7LIrPHsrhJoyiHkde_l5I03SiWA8OU=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/c1ec5ece51db7da6ab5ae30a39bae72094388f65.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZOCpbxK7sM-pco9cMT6OxR0W6I7oYc58AUXHOO5mcLU6iaboVFOy3U4yHZ9HG6dfNe4XriRrBQUnATmBR8BrOL-gtWJxlOmtaskPypnQ56DjVC6Ch0kEMPlV0Q0BzW9j9gzUSfktwFvlANeLJo=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d6d46ca8634b76c6e943e19d893a21ebcc45c27c.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AJRVUZO6aeNybmkHNXaZ4eOd9rbGfHYdqJW4MafDuXTCNO5OcgCA8ME4t5vlM40oz8clGlh3QbdvPzs1IZM8bxuNdNbzRIyggY0nTrF044d4VM5gQvsCW0Cw-55xW8IeoefsD3V1tx1y-0z7v8v-=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/cb1f2afb8ad14575c539adc01fd41867cc35b306.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjCMCQCxm7LIIOEK_XW9ubIBcXh2lxqUv-LkAoXzeWxvZH1yjL6Z-kQRuaI5TN0uDDRuSPTk687bpfUoyFoEJi9K4-26pwVXyLRx3EzQlXQ2Ndx8DDrHA_3jEv8urQnBHEEcenfWoAlZt0JRHi0=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "vision": "other_place",
+   "reason": "vision: other_place"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/a36032a9c98666114d41eeccef373d5b642cef23.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg/3840px-View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "file": "View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "info": {
+    "file": "View of Tbilisi from Tabori Church 2023-10-08-2.jpg",
+    "width": 4753,
+    "height": 3169,
+    "date": "Taken on 8 October 2023, 17:47:06",
+    "author": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "categories": [
+     "2023 in Tbilisi",
+     "Ballooning in Georgia (country)",
+     "Bridges photographed in 2023",
+     "CC-BY-SA-4.0",
+     "Cityscapes of Tbilisi",
+     "Files with coordinates missing SDC location of creation",
+     "Georgia (country) photographs taken on 2023-10-08",
+     "Kura, Tbilisi"
+    ]
+   },
+   "year": 2023,
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: city panorama from Tabori; Narikala not the subject"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/d8c7854b8f83024b3a2e96a754b9d2d58ade3785.jpg",
+   "source": "https://lh3.googleusercontent.com/place-photos/AG9NLjBXK_tt5ocx7sV_Jn2lJFeXFrGZMtNLwRTwMYeIaPaeJUj9j3NbNUhaBQ06u6uJwnFvshLUkhheQtRWPaOWc48rSj4RCEFibf-bmeHqQLHFSwvsdLuOhj0w0_tNC9N4M2_N_ydqboV7OgjK1Kk=s1600-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "curator: visual duplicate of slide 1 (same image, different bytes)"
+  },
+  {
+   "blob": "https://lh3.googleusercontent.com/grass-cs/ACvplmMeujIqmoHsdz7A2olc2YAZLjr-vDNgwwdpNlkskTvruLZA_RsY7phkjRjouxQrsPsWO2pfyyj6VYUTM7aKd_UYlCR5PuRLhtu2-5oP3Gfy9KqjghAKtENh65OSJRwfFYSlkMS4=s4800-w600",
+   "source": "https://lh3.googleusercontent.com/grass-cs/ACvplmMeujIqmoHsdz7A2olc2YAZLjr-vDNgwwdpNlkskTvruLZA_RsY7phkjRjouxQrsPsWO2pfyyj6VYUTM7aKd_UYlCR5PuRLhtu2-5oP3Gfy9KqjghAKtENh65OSJRwfFYSlkMS4=s4800-w600",
+   "file": null,
+   "origin": "single",
+   "proven": false,
+   "verdict": "remove",
+   "reason": "broken url (no response)"
+  },
+  {
+   "blob": "https://lokaliphotos.blob.core.windows.net/attractions/094653a2c7f0017065c80cc7a03c84506046f78f.jpg",
+   "source": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDsh1YMAL2HAI0p7T4Yv5RtcqxL-hLIUZb9Bp5En2I4ZlYcikzikDqr6Se3wxeH0zh4JhohsUq6iMpVfnDa439h_HdN7E0LggMRatpDlw4d8XydWyuYp5HMVNZ7jF0QS_sRrRo=s4800-w600",
+   "file": null,
+   "origin": "single",
+   "proven": true,
+   "verdict": "remove",
+   "vision": "modern_photo_of_subject",
+   "reason": "near-identical copy of https://lokaliphotos.blob.core.windows.net/attractions/a1a6da2dd47bdb31f6f0523fbb9925b282bd2390.jpg (same width, bytes within 0.1%)"
+  }
+ ],
+ "findings": [
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/82eaf2cbb2693764a8fc5ffcd1eaa53488f56202.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/1339fae1b4dbcb68eef23d348cf0834cce9161fc.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/c1ec5ece51db7da6ab5ae30a39bae72094388f65.jpg — byte-identical duplicate of https://lokaliphotos.blob.core.windows.net/attractions/31b1308a6c1a87815661bb2133b22b5b177980eb.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/d6d46ca8634b76c6e943e19d893a21ebcc45c27c.jpg — vision: other_place",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/cb1f2afb8ad14575c539adc01fd41867cc35b306.jpg — vision: other_place",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg — curator: city panorama from Tabori; Narikala not the subject",
+   "evidenceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/d8c7854b8f83024b3a2e96a754b9d2d58ade3785.jpg — curator: visual duplicate of slide 1 (same image, different bytes)",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lh3.googleusercontent.com/grass-cs/ACvplmMeujIqmoHsdz7A2olc2YAZLjr-vDNgwwdpNlkskTvruLZA_RsY7phkjRjouxQrsPsWO2pfyyj6VYUTM7aKd_UYlCR5PuRLhtu2-5oP3Gfy9KqjghAKtENh65OSJRwfFYSlkMS4=s4800-w600 — broken url (no response)",
+   "applied": false
+  },
+  {
+   "check": "photos",
+   "severity": "hard",
+   "level": 1,
+   "detail": "remove: https://lokaliphotos.blob.core.windows.net/attractions/094653a2c7f0017065c80cc7a03c84506046f78f.jpg — near-identical copy of https://lokaliphotos.blob.core.windows.net/attractions/a1a6da2dd47bdb31f6f0523fbb9925b282bd2390.jpg (same width, bytes within 0.1%)",
+   "applied": false
+  }
+ ],
+ "written": false,
+ "shortage": false,
+ "costUsd": 0.131003
+}
