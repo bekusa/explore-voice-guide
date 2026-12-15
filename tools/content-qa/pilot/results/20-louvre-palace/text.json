@@ -1,0 +1,231 @@
+{
+ "unit_key": "louvre palace|paris",
+ "verdict_hint": null,
+ "regenerate_city": null,
+ "patch": {
+  "title": "Louvre Palace",
+  "script": "Listen first. Gravel crunches underfoot, water from the fountains splashes against stone, and voices in a dozen languages drift across the courtyard. The pale limestone around you takes the colour of the sky. It is grey in the morning, honey in the late afternoon, and almost silver after rain. Before you think about paintings or famous names, notice the length of these walls. They run on and on, wing after wing. The whole complex covers about forty hectares, and almost every century since the Middle Ages has left a mark here.\n\nHere is the first surprise. This place did not begin as a palace at all. It began as a fortress. At the end of the twelfth century, King Philip Augustus built a stronghold here on the western edge of Paris. Its job was to guard the city and the river against attack from the west. It had thick walls, a moat, and a great round central tower called a keep. This was a military building, cold and practical. The elegant palace you see today grew slowly on top of it, layer by layer.\n\nNo one knows for certain where the name Louvre comes from. One old theory linked it to a Saxon word for castle, but scholars now reject that idea. Another links it to wolves, and to a place where hunting dogs were trained to chase them. A third points to a Latin word for red soil. Treat each one as a theory, not a settled fact. What is certain is that the name has outlived the fortress, the kings, and the courtiers.\n\nAnd the fortress is not entirely gone. In the 1980s, during major works on the museum, archaeologists dug beneath the Cour Carrée, the square courtyard at the eastern end of the complex. They uncovered the lower walls of the medieval fortress and the base of the keep. Today you can walk along these rough stones inside the museum, in the lower level of the Sully wing. Many visitors rush past on their way to the paintings. Do not. These walls are the oldest layer of the whole story.\n\nIn the fourteenth century, King Charles the Fifth turned the grim fortress into a more comfortable royal home. He added living rooms and decoration, and he kept a large library of manuscripts in one of the towers. The idea of the Louvre as a place for collected treasures starts here, long before any museum existed. After his time, the royal court often lived elsewhere, and the old castle became more and more out of date.\n\nThe great change came in the sixteenth century. King Francis the First, a passionate lover of Italian art, decided to tear down the old keep and build a modern palace in the Renaissance style. Renaissance means the rebirth of classical Greek and Roman ideas in art and building. The architect Pierre Lescot designed a new wing, and the sculptor Jean Goujon carved its figures. That wing still stands on the western side of the Cour Carrée. Look for its rich carvings, its columns, and its balanced, harmonious windows.\n\nLater kings kept building. In 1564, Queen Catherine de' Medici began a second palace a little to the west, called the Tuileries. King Henry the Fourth then took up a bold plan, later known as the Grand Design. He wanted to join the Louvre and the Tuileries into one single building. From 1595 he built the Grande Galerie, a very long wing on the side facing the river Seine. His plan was not finished for more than two and a half centuries. Each new ruler added another piece.\n\nWalk to the eastern face of the palace, and you will find something completely different — a long, calm row of paired columns. This is the colonnade built under Louis the Fourteenth in the seventeenth century. It is strict, grand, and very French in its order. Yet here is the twist. Not long after, in 1682, Louis moved his court to Versailles, outside Paris. The Louvre lost its king. For many years the palace was half finished, and artists, academies, and even ordinary tenants moved into its empty rooms.\n\nThen came the Revolution. In 1793, the new government opened the royal collection to the public as a museum. Paintings that had belonged to kings now belonged, at least in principle, to the people. It was a powerful political statement. Napoleon Bonaparte also built here. Under him, the Cour Carrée and the Colonnade wing were finally completed, in 1808 and 1809. The museum stayed, and today it fills most of the palace.\n\nLook west toward the gardens, and you will see a small triumphal arch with reliefs in rose marble. This is the Arc de Triomphe du Carrousel, built between 1806 and 1808 to celebrate Napoleon's victories. The famous arch on the Champs-Élysées is about twice its size and was finished many years later. Beyond it, the Tuileries Garden opens out. Once, the Tuileries Palace stood there and closed off this end of the Louvre. It burned during the uprising of the Paris Commune in 1871, and its ruins were later cleared. That is why the view now opens all the way down toward the Champs-Élysées.\n\nThe long northern and southern wings around the large courtyard took their final shape under Napoleon the Third, in the mid nineteenth century. His builders finally connected the old palace around the Cour Carrée with the Tuileries to the west. Notice the rows of statues on the facades around this courtyard. There are eighty-six of them, and they show celebrated figures from French history and culture. Few visitors look up long enough to notice them.\n\nFor more than a century after the fires of 1871, the palace was shared. The French Finance Ministry moved into the northern wing, because its own building nearby had burned. In 1981, President François Mitterrand proposed a project called the Grand Louvre. It moved the ministry out, so the museum could expand into that wing. The digging under the Cour Carrée that you heard about earlier was part of this same project.\n\nThe best-known result of the Grand Louvre is the glass pyramid. The Chinese-American architect I. M. Pei designed it, and it opened in 1989 as the museum's main entrance. Its construction set off years of lively debate. Some people said a modern glass shape did not belong in a royal courtyard. Today, it is hard to imagine the place without it. The pyramid brings daylight into the large hall below and gives the museum one clear main entrance.\n\nNow stand still for a moment. Look at the pyramid, then at the old stone behind it. A twelfth-century fortress, a Renaissance palace, a royal home abandoned for Versailles, a revolutionary museum, and a modern glass entrance all share this ground. As you walk away, glance back once at the long walls. Watch how the light changes on the stone. The palace has kept changing for more than eight hundred years. It is still changing, one visitor at a time.",
+  "key_facts": [
+   "Began as Philip Augustus's fortress in the late twelfth century",
+   "Pierre Lescot designed the Renaissance wing for Francis the First",
+   "Opened to the public as a museum in 1793",
+   "Louis the Fourteenth moved his court to Versailles in 1682",
+   "I. M. Pei's glass pyramid entrance opened in 1989"
+  ],
+  "look_for": [
+   "Jean Goujon's carved figures on the Lescot Wing facade",
+   "Rows of paired columns along the eastern colonnade",
+   "Statues of celebrated French figures on the Cour Napoléon facades",
+   "Rose marble reliefs of Napoleon's victories on the Carrousel arch",
+   "Lemercier's Pavillon de l'Horloge on the Cour Carrée's west wing"
+  ],
+  "tips": [
+   "See the medieval fortress walls displayed beneath the Sully wing",
+   "Walk the Cour Carrée early, before the main courtyard fills up",
+   "From the Louis the Fourteenth statue, look west along the Historic Axis",
+   "Walk round to the Place du Louvre for the full Colonnade view",
+   "Finish with a slow walk west through the Tuileries Garden"
+  ]
+ },
+ "desc_patch": null,
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Scope overlap with the Louvre Museum unit: paragraph 7 (Francis I, Leonardo, Mona Lisa) was a collection story with no palace evidence; replaced with Catherine de' Medici's Tuileries, Henry IV's Grand Design and the Grande Galerie from 1595.",
+   "before": "Francis also brought paintings from Italy, and one of them would become the most visited picture on earth. ... The Mona Lisa came into the royal collection through this connection.",
+   "after": "Later kings kept building. In 1564, Queen Catherine de' Medici began a second palace ... From 1595 he built the Grande Galerie, a very long wing on the side facing the river Seine.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "From early 1595 he directed the construction of the Grande Galerie"
+  },
+  {
+   "check": "identity",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Scope overlap: paragraph 13 (1911 Mona Lisa theft, Peruggia) is museum content and not in palace evidence; replaced with a palace paragraph on the Finance Ministry in the northern wing after 1871 and Mitterrand's 1981 Grand Louvre plan, placed before the pyramid paragraph for chronological order.",
+   "before": "In 1911, the Mona Lisa disappeared from the museum. A man named Vincenzo Peruggia ...",
+   "after": "For more than a century after the fires of 1871, the palace was shared. The French Finance Ministry moved into the northern wing ... In 1981, President François Mitterrand proposed a project called the Grand Louvre.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "In September 1981, newly elected French President François Mitterrand proposed the Grand Louvre plan to move the Finance Ministry out of the Richelieu Wing"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Unevidenced superlative replaced with the measured area.",
+   "before": "You are standing inside one of the largest palace complexes in Europe",
+   "after": "The whole complex covers about forty hectares",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "The complex occupies about 40 hectares with buildings distributed around three main open spaces"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Etymology: 'watchtower' theory and 'locals still enjoy' unsupported; restated the three documented theories as theories.",
+   "before": "Some scholars link it to an old word for a fortified place or a watchtower. Others connect it to wolves, perhaps from a time when wolf hunters gathered ...",
+   "after": "One old theory linked it to a Saxon word for castle, but scholars now reject that idea. Another links it to wolves ... A third points to a Latin word for red soil.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "David Hanser suggests instead that the word may come from French louveterie, a \"place where dogs were trained to chase wolves\"."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Napoleon's looted art and its return is museum-collection content, not in palace evidence; replaced with Napoleon's completion of the Cour Carrée and Colonnade wing.",
+   "before": "Later, Napoleon Bonaparte filled the galleries with art taken during his military campaigns. Much of that art was returned after his defeat.",
+   "after": "Napoleon Bonaparte also built here. Under him, the Cour Carrée and the Colonnade wing were finally completed, in 1808 and 1809.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "The Cour Carrée and Colonnade wing were completed in 1808–1809"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Arch: 'pink and white' and 'smaller and older' made precise from tier 2 evidence; added build dates.",
+   "before": "a small pink and white triumphal arch ... It is smaller and older than the famous arch on the Champs-Élysées.",
+   "after": "a small triumphal arch with reliefs in rose marble ... built between 1806 and 1808 ... The famous arch on the Champs-Élysées is about twice its size and was finished many years later.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Arc_de_Triomphe_du_Carrousel",
+   "quote": "The Étoile arch, at the far end of the Champs-Élysées, is about twice the size of the Arc du Carrousel."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Statues are on the Cour Napoléon facades, not the roofline; count added from tier 2; dropped figurative shadow sentence; 'joined together' made precise.",
+   "before": "Notice the rows of statues along the roofline and facades. They show famous French figures — writers, thinkers, and statesmen. ... On a bright day, their shadows move slowly across the stone.",
+   "after": "Notice the rows of statues on the facades around this courtyard. There are eighty-six of them, and they show celebrated figures from French history and culture.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Napoleon_III%27s_Louvre_expansion",
+   "quote": "the series of 86 statues of celebrated figures (hommes illustres) from French history and culture"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Many Parisians hated it' reframed to the documented debate; 'millions of visitors' removed.",
+   "before": "Many Parisians hated it at first.",
+   "after": "Its construction set off years of lively debate.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+   "quote": "The construction of the pyramid triggered many years of lively aesthetic and political debate."
+  },
+  {
+   "check": "style",
+   "severity": "hard",
+   "level": 1,
+   "detail": "Purple phrase removed in paragraph 4.",
+   "before": "and you can touch the history with your eyes.",
+   "after": "These walls are the oldest layer of the whole story.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Roofline statues chip corrected to the facades.",
+   "before": "Statues of famous French figures lining the rooftops",
+   "after": "Statues of celebrated French figures on the Cour Napoléon facades",
+   "evidence_url": "https://en.wikipedia.org/wiki/Napoleon_III%27s_Louvre_expansion",
+   "quote": "the series of 86 statues of celebrated figures (hommes illustres) from French history and culture"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'pink marble arch' imprecise: only the reliefs are rose marble.",
+   "before": "The pink marble Arc de Triomphe du Carrousel",
+   "after": "Rose marble reliefs of Napoleon's victories on the Carrousel arch",
+   "evidence_url": "https://en.wikipedia.org/wiki/Arc_de_Triomphe_du_Carrousel",
+   "quote": "bas-reliefs executed in rose marble"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Vague, unevidenced reflection chip replaced with an evidenced building detail.",
+   "before": "Reflections of old palace walls in the pyramid's glass",
+   "after": "Lemercier's Pavillon de l'Horloge on the Cour Carrée's west wing",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "Pavillon de l'Horloge, or Pavillon Sully ... or also Pavillon Lemercier after the architect Jacques Lemercier who first designed it in 1624"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Timed-entry booking is an unverified museum entry rule; replaced with a palace-specific, evidenced pointer.",
+   "before": "Book a timed entry slot in advance to avoid long queues",
+   "after": "From the Louis the Fourteenth statue, look west along the Historic Axis",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "The axis begins with the Louvre courtyard, at a point now symbolically marked by a lead copy of Bernini's equestrian statue of Louis XIV"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Carrousel underground entrance is a current-status access claim with no current source; replaced with a Colonnade viewing tip.",
+   "before": "Use the Carrousel underground entrance when the pyramid queue is long",
+   "after": "Walk round to the Place du Louvre for the full Colonnade view",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "the Rue de Rivoli to its north, and the Place du Louvre to its east"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'moat foundations' generalized to the evidenced medieval remains.",
+   "before": "Visit the medieval moat foundations in the Sully wing's lower level",
+   "after": "See the medieval fortress walls displayed beneath the Sully wing",
+   "evidence_url": "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "quote": "the footprint of the Medieval Louvre whose remains are displayed underground"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 1,
+   "detail": "Poetic phrasing made practical.",
+   "before": "Walk the Cour Carrée early for quiet stone and soft light",
+   "after": "Walk the Cour Carrée early, before the main courtyard fills up",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 0,
+   "detail": "No outside_desc/insider_desc in unit (enrichment null, no list items): desc_patch null. Title, chips 5/5/5, city Paris consistent. key_facts all confirmed, unchanged.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ],
+ "style_before": {
+  "words": 1166,
+  "paragraphs": 14,
+  "sentences": 90,
+  "medianSentence": 13,
+  "shareOver22": 0.078,
+  "commasPerSentence": 0.81,
+  "flesch": 61,
+  "over30": 0,
+  "banned": 0
+ },
+ "style_after": {
+  "words": 1174,
+  "paragraphs": 14,
+  "sentences": 91,
+  "medianSentence": 13,
+  "shareOver22": 0.055,
+  "commasPerSentence": 0.79,
+  "flesch": 62,
+  "over30": 0,
+  "banned": 0
+ },
+ "gate1_ok": true,
+ "cost_usd": 0.094,
+ "notes": [
+  "factcheck quote_not_in_pack: model quotes with '...' elisions fail the verbatim check (cli.ts:139 tests only q.slice(0,120) as one string); 9 of 9 flags here were elided-but-real quotes. Split on ellipsis and test each fragment.",
+  "Wikipedia api.php extracts and rest_v1 returned 'too many requests' for tier 2 curl; tier 2 done via WebFetch (fr palace page truncated at 100k chars)."
+ ]
+}

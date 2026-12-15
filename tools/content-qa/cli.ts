@@ -136,7 +136,10 @@ switch (cmd) {
     for (const c of (fc?.claims ?? fc ?? []) as any[]) {
       if (!c || typeof c !== "object") continue;
       const q = norm(c.evidence_quote ?? "");
-      if (q && (c.verdict === "SUPPORTED" || c.verdict === "CONTRADICTED") && !pack.includes(q.slice(0, 120))) { c.qa_flag = "quote_not_in_pack"; c.verdict_original = c.verdict; c.verdict = "NOT_IN_EVIDENCE"; }
+      // Quotes shortened with "..." / "…": every fragment (≥3 words) must be in the pack.
+      const frags = String(c.evidence_quote ?? "").split(/\.\.\.|…/).map(norm).filter((f) => f.split(" ").length >= 3);
+      const quoteOk = frags.length ? frags.every((f) => pack.includes(f.slice(0, 120))) : pack.includes(q.slice(0, 120));
+      if (q && (c.verdict === "SUPPORTED" || c.verdict === "CONTRADICTED") && !quoteOk) { c.qa_flag = "quote_not_in_pack"; c.verdict_original = c.verdict; c.verdict = "NOT_IN_EVIDENCE"; }
       const ct = norm(c.text ?? "");
       const cw = ct.split(" ").filter((w) => w.length > 3), gw = new Set(guideText.split(" "));
       if (cw.length >= 4 && cw.filter((w) => gw.has(w)).length / cw.length < 0.6) c.qa_flag = (c.qa_flag ? c.qa_flag + "," : "") + "claim_not_in_guide";
