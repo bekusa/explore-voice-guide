@@ -119,8 +119,10 @@ export async function judgeAliases(unit: Unit, cands: AliasRecord[]): Promise<{ 
     const namesakes: string[] = [];
     const namesakeNames = new Set<string>();
     for (const w of distinct) {
-      const rows = await db.select<{ name: string; city: string }>("qa_units", `select=name,city&name=ilike.*${encodeURIComponent(w)}*&unit_key=neq.${encodeURIComponent(unit.unitKey)}&limit=12`).catch(() => []);
-      for (const r of rows) { namesakes.push(r.city ? `${r.name} (${r.city})` : r.name); namesakeNames.add(normalizeName(stripThe(r.name))); }
+      const rows = await db.select<{ name: string; city: string; unit_key: string }>("qa_units", `select=name,city,unit_key&or=(name.ilike.*${encodeURIComponent(w)}*,unit_key.ilike.*${encodeURIComponent(w)}*)&unit_key=neq.${encodeURIComponent(unit.unitKey)}&limit=20`).catch(() => []);
+      // Both the display name and the KEY name ("louvre|" is the museum's key while its title is
+      // "Louvre Museum"): a bare "Louvre" for the palace must count as another unit's name.
+      for (const r of rows) { namesakes.push(r.city ? `${r.name} (${r.city})` : r.name); namesakeNames.add(normalizeName(stripThe(r.name))); namesakeNames.add(r.unit_key.split("|")[0]); }
     }
     // Deterministic: an alias that IS another unit's name (e.g. "Valley of the Kings" for both Luxor and
     // Qonggyai County) is ambiguous whatever the judge says.
