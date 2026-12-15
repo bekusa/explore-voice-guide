@@ -125,9 +125,15 @@ export async function buildUnit(seed: Seed): Promise<Unit> {
   ]);
   // Photo keys are scope|city|museum|name; keep only place scope ('') and 'gallery', exact name match.
   const photos = { single: [] as PhotoRow[], gallery: [] as PhotoRow[] };
+  // Homonym guard for photos (no coordinates on photo rows): if another unit shares a name, only this
+  // unit's own city buckets count; bare and other-city keys belong to the better-known namesake
+  // (pilot: the Tibetan Valley of the Kings inherited 6 Egyptian photos).
+  const twins = await db.select<{ unit_key: string }>("qa_units", `select=unit_key&unit_key=like.${encodeURIComponent(nameN + "|")}*&unit_key=neq.${encodeURIComponent(seed.unit_key)}&limit=3`).catch(() => []);
+  const ownCities = new Set(keys.map((k) => k.city).filter(Boolean).concat(cityN ? [cityN] : []));
   for (const p of photoRows) {
-    const [scope, , museum, n] = p.cache_key.split("|");
+    const [scope, pcity, museum, n] = p.cache_key.split("|");
     if (museum || !names.includes(n)) continue;
+    if (twins.length && !ownCities.has(pcity)) continue;
     if (scope === "") photos.single.push(p);
     else if (scope === "gallery") photos.gallery.push(p);
   }
