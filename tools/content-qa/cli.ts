@@ -106,7 +106,21 @@ switch (cmd) {
   case "factcheck": {
     // The factory's gate3 shows the model only CONFIG.evidenceChars (25k) of the pack; long articles
     // (Hagia Sophia ~300k, Louvre) then yield false NOT_IN_EVIDENCE. QA raises it in-process only.
-    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await evidenceFor(u); const pf = opt("--payload"); const payload = pf ? JSON.parse(readFileSync(pf, "utf8")) : u.enPayload; out(pf ? "factcheck.patch.json" : "factcheck.json", await factCheck(u.name, u.city, payload.patch ?? payload, ev)); break; }
+    { const { CONFIG } = await import("../content-factory/config"); (CONFIG as any).evidenceChars = Number(process.env.QA_EVIDENCE_CHARS ?? 120_000); } const u = await unitFromArgs(); if (!u.qid) throw new Error("no QID"); const ev = await evidenceFor(u); const pf = opt("--payload"); const payload = pf ? JSON.parse(readFileSync(pf, "utf8")) : u.enPayload; const g = payload.patch ?? payload; const fc: any = await factCheck(u.name, u.city, g, ev);
+    // Pilot 2026-12-14/15: gate3 returned SUPPORTED with quotes that are not in the pack (copied from the
+    // script, or merged/invented) and listed evidence sentences as guide claims. Verify both mechanically.
+    const norm = (t: string) => t.toLowerCase().replace(/[\u2018\u2019\u201c\u201d"']/g, "").replace(/\s+/g, " ").trim();
+    const pack = norm(ev.text + " " + JSON.stringify(ev.wikidata ?? {}));
+    const guideText = norm([g.script, ...(g.key_facts ?? []), ...(g.look_for ?? []), ...(g.tips ?? []), g.title ?? ""].join(" "));
+    for (const c of (fc?.claims ?? fc ?? []) as any[]) {
+      if (!c || typeof c !== "object") continue;
+      const q = norm(c.evidence_quote ?? "");
+      if (q && (c.verdict === "SUPPORTED" || c.verdict === "CONTRADICTED") && !pack.includes(q.slice(0, 120))) { c.qa_flag = "quote_not_in_pack"; c.verdict_original = c.verdict; c.verdict = "NOT_IN_EVIDENCE"; }
+      const ct = norm(c.text ?? "");
+      if (ct && !guideText.includes(ct.slice(0, 60)) && !guideText.includes(ct.split(" ").slice(0, 6).join(" "))) c.qa_flag = (c.qa_flag ? c.qa_flag + "," : "") + "claim_not_in_guide";
+      if (c.verdict === "SUPPORTED" && (c.correction ?? "").trim()) { c.qa_flag = (c.qa_flag ? c.qa_flag + "," : "") + "correction_given"; c.verdict = "CONTRADICTED"; }
+    }
+    out(pf ? "factcheck.patch.json" : "factcheck.json", fc); break; }
   case "style": { // style <unit_key> [--payload patch.json]  → metrics of the stored script, or of a draft patch
     const pf = opt("--payload");
     if (pf) { const p = JSON.parse(readFileSync(pf, "utf8")); out(`style.patch.${pf.split("/").pop()!.replace(/\W+/g, "_")}.json`, styleMetrics(p.script ?? p.patch?.script ?? "", opt("--name") ?? p.title ?? "")); break; }

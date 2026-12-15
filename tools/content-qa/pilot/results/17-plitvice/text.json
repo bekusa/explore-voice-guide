@@ -1,0 +1,194 @@
+{
+ "unit_key": "plitvice lakes national park|mtirala georgia",
+ "verdict_hint": "REGENERATE",
+ "regenerate_city": "Plitvička Jezera, Croatia",
+ "city_verdict": {
+  "text_has_wrong_town_sentence": false,
+  "bucket_city": "mtirala georgia",
+  "bucket_correct": false,
+  "correct_city": "Plitvička Jezera",
+  "correct_city_detail": "Plitvička Jezera municipality, Lika-Senj County, Croatia (about 90% of the park; 10% in Karlovac County); hr.wikipedia places the park between Slunj and Korenica, infobox nearest town Slunj",
+  "recommendation": "Re-key the guide (en + he rows, list items, alias keys) to city 'plitvička jezera' or regenerate under that city, then remove the misfiled 'mtirala georgia' key; first check whether a correctly keyed Plitvice guide already exists. Beka decides."
+ },
+ "patch": null,
+ "desc_patch": {
+  "outside_desc": "One of Croatia's oldest and largest national parks, and a UNESCO World Heritage site since 1979. Sixteen terraced lakes are linked by waterfalls and separated by natural travertine dams. Wooden paths cross the water through beech and fir forest. The water changes from azure to green, grey or blue with its minerals and the angle of sunlight.",
+  "insider_desc": "Summer brings the most visitors, and daily numbers are capped then, so check the official site before you go. Swimming is banned in every lake to protect the travertine.",
+  "level": 2,
+  "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+  "quotes": [
+   "Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia.",
+   "The colors change constantly depending on the quantity of minerals or organisms in the water and the angle of sunlight.",
+   "Since 2006, it has been strictly forbidden to bathe or swim in the lakes."
+  ]
+ },
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "hard",
+   "level": 3,
+   "detail": "Guide text is about the right place (Q189849, Croatia) and has no wrong-town sentence, but the row is keyed to city 'mtirala georgia' (Mtirala National Park, Adjara). Wikidata P17=Q224 Croatia, P131=Q57071 Lika-Senj County + Q58081 Karlovac County. Correct city: Plitvička Jezera municipality, Lika-Senj County, Croatia. Recommend re-key; Beka decides on removing the misfiled key (en + he rows).",
+   "before": "city=mtirala georgia",
+   "after": "city=Plitvička Jezera, Croatia",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "About 90% of this area is part of Lika-Senj County, while the remaining 10% is part of Karlovac County."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "CONTRADICTED (real error): elevation drop is 133 m, not nearly 150 m. Script P1 and key_facts[0].",
+   "before": "dropping nearly one hundred and fifty metres",
+   "after": "dropping about one hundred and thirty metres",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "The elevation drop from the first lake to the last is 133 m (436 ft)."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "gate3 said SUPPORTED but evidence says up to 13 mm a year; 'a centimeter or two' overstates. Script P2 and key_facts[1].",
+   "before": "Some of the dams grow a centimeter or two each year",
+   "after": "The barriers grow up to thirteen millimetres a year",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Yearly, the barriers are growing up to 13 millimeters in height."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Misleading/incomplete: the 1991 clash killed one on each side (police officer Josip Jović and rebel Rajko Vukadinović); script names only a police officer as 'the first casualty'. key_facts[3] same issue.",
+   "before": "left one police officer dead — the first casualty of the Croatian war",
+   "after": "the first armed clash of the Croatian War of Independence that ended in deaths; one man was killed on each side",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_incident",
+   "quote": "The clash resulted in one killed on each side."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'reopened to visitors in the late nineties' conflicts with the visitor table (238,401 visitors in 1996); UNESCO endangered listing 1992-1997.",
+   "before": "the park reopened to visitors in the late nineties",
+   "after": "visitors were back by 1996; UNESCO kept it on the endangered list from 1992 to 1997",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "1996 | 238,401"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Early tourism misdated/misattributed: accommodation existed from 1861, first tourist arrangement for Crown Princess Stéphanie in 1888, Gustav Janeček was a Czech from Zagreb (not 'a hotelier from the nearby town'); gate3 SUPPORTED it with a merged, non-verbatim quote.",
+   "before": "a hotelier from the nearby town built a guesthouse",
+   "after": "Gustav Janeček, a Czech from Zagreb, built a restaurant and accommodation",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Gustav Janeček, a Czech from Zagreb, built a restaurant and accommodation."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "NOT_IN_EVIDENCE specifics to generalize/remove on regeneration: 'one of the first protected areas in the Balkans'; 'hundreds of thousands of visitors each summer by the 1970s'; UNESCO citing 'ecological continuity of the beech-fir forests' (actual citation is beauty + travertine production); 'mined in places'; 'single season of drought can halt it'; 'absence of apex predators'; deer and wild boar; 'recovering' otter population (otter presence is tier-2 supported by hr.wikipedia).",
+   "before": "",
+   "after": "",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "\"outstanding natural beauty, and the undisturbed production of travertine (tufa) through chemical and biological action\""
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 3,
+   "detail": "Tip states a false rule: sunscreen is not banned in any source; only bathing/swimming is. gate3 'supported' it with a quote copied from the guide script itself.",
+   "before": "Swimming and sunscreen prohibited to protect travertine",
+   "after": "Swimming and bathing are banned in every lake",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Since 2006, it has been strictly forbidden to bathe or swim in the lakes."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Allow three to four hours for the lower lake circuit' is an unverified duration; list item says 4-6 hours. Generalize or replace with the evidenced summer visitor cap.",
+   "before": "Allow three to four hours for the lower lake circuit",
+   "after": "Summer visitor numbers are capped; check the official site first",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "the main restriction in their visit management plan is the number of daily visitors in the summer"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Submerged logs visible three metres below the boardwalk' is invented and not findable; 'Spray curtains where small waterfalls cross the path' not evidenced. Evidenced replacements: Stephanie's Island in Lake Kozjak; Milka Trnina waterfall between Milanovac and Gavanovac.",
+   "before": "Submerged logs visible three metres below the boardwalk",
+   "after": "Milka Trnina waterfall between Milanovac and Gavanovac lakes",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Milka Trnina Waterfall, between Milanovac and Gavanovac"
+  },
+  {
+   "check": "style",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Fails length/structure contract and style metrics: 11 paragraphs (min 12), median sentence 21 words, 35.6% of sentences over 22, 2 sentences over 30, Flesch 40. Purple prose in P0, P2 ('The travertine dams are alive', 'ancient and provisional'), P6 ('count the pebbles three metres down'), P8 ('a physical pressure in the chest', invented 10-metre spray). About 10 of 11 paragraphs fail (>30%) → REGENERATE, not patch.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "soft",
+   "level": 2,
+   "detail": "desc_patch: outside_desc says 'Croatia's oldest and largest national park'; source says 'one of the oldest and largest'. insider_desc claims lower lakes are quieter than the upper circuit and rain doubles waterfall volume, neither evidenced; rewritten from evidence.",
+   "before": "Croatia's oldest and largest national park",
+   "after": "One of Croatia's oldest and largest national parks",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia."
+  }
+ ],
+ "style_before": {
+  "words": 936,
+  "paragraphs": 11,
+  "sentences": 45,
+  "medianSentence": 21,
+  "over30": [
+   "It is a system of sixteen terraced lakes, linked by waterfalls and separated by natural dams of travertine — a porous li",
+   "The water shifts color as you walk: turquoise in the shallows where sunlight hits the travertine bed, deep emerald in th"
+  ],
+  "shareOver22": 0.35555555555555557,
+  "commasPerSentence": 1.2666666666666666,
+  "flesch": 40,
+  "banned": [],
+  "paragraphWords": [
+   52,
+   105,
+   90,
+   94,
+   80,
+   107,
+   111,
+   87,
+   75,
+   73,
+   62
+  ],
+  "nameRepeats": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "style_after": null,
+ "gate1_ok": null,
+ "cost_usd": 0.053397,
+ "tier2_sources": [
+  "https://en.wikipedia.org/wiki/Plitvice_Lakes_incident",
+  "https://hr.wikipedia.org/wiki/Nacionalni_park_Plitvi%C4%8Dka_jezera",
+  "https://www.wikidata.org/wiki/Q189849"
+ ]
+}
