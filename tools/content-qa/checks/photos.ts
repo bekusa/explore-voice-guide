@@ -123,9 +123,9 @@ async function candidates(unit: Unit): Promise<Map<string, CommonsInfo>> {
     if (unit.wiki.p373) for (const f of await commonsCategoryFiles(unit.wiki.p373)) files.add(f);
     for (const f of await commonsDepicting(unit.qid)) files.add(f);
   }
-  if (unit.wiki.enTitle) for (const m of await wpMediaList("en", unit.wiki.enTitle)) files.add(m.title.replace(/^File:/, ""));
+  if (unit.wiki.enTitle) for (const m of await wpMediaList("en", unit.wiki.enTitle)) m.title && files.add(m.title.replace(/^File:/, ""));
   const local = Object.entries(unit.wiki.sitelinks).find(([s]) => s !== "enwiki" && s.endsWith("wiki") && s.length <= 7);
-  if (local) for (const m of await wpMediaList(local[0].replace(/wiki$/, ""), local[1])) files.add(m.title.replace(/^File:/, ""));
+  if (local) for (const m of await wpMediaList(local[0].replace(/wiki$/, ""), local[1])) m.title && files.add(m.title.replace(/^File:/, ""));
   if (files.size < 10 && unit.wiki.p625) {
     const r = unit.sizeClass === "building" ? QA_CONFIG.photos.geoRadiusM.building : QA_CONFIG.photos.geoRadiusM.site;
     for (const f of await commonsGeosearch(unit.wiki.p625.lat, unit.wiki.p625.lng, r)) files.add(f);

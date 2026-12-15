@@ -1,0 +1,48 @@
+{
+ "action": "kept",
+ "level": 0,
+ "findings": [],
+ "costUsd": 0,
+ "calls": 0,
+ "coords": {
+  "before": {
+   "lat": 48.85822222,
+   "lng": 2.2945
+  },
+  "after": null,
+  "sources": {
+   "wikidata": {
+    "lat": 48.858296,
+    "lng": 2.294479
+   },
+   "osm": {
+    "lat": 48.8582599,
+    "lng": 2.2945006
+   },
+   "enwiki": {
+    "lat": 48.85822222,
+    "lng": 2.2945
+   }
+  },
+  "sourcesAgreeing": [
+   "wikidata",
+   "osm",
+   "enwiki"
+  ],
+  "movedKm": 0,
+  "level": 0,
+  "action": "kept",
+  "thresholdM": 250,
+  "osmBoundsUsed": true,
+  "osmVia": "nominatim",
+  "wikidataPrecisionKm": 0,
+  "listItemsOff": []
+ },
+ "hours": {
+  "rows": 1,
+  "wrong": [],
+  "ok": [],
+  "osmOpeningHours": "09:30-23:45; Jun 21-Sep 02: 09:00-00:45; Jul 14,Jul 15 off"
+ },
+ "mapsQuery": "Eiffel Tower, Paris"
+}
