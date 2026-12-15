@@ -185,7 +185,12 @@ export async function runGeo(u: Unit): Promise<GeoResult> {
     if (r.business_status && /CLOSED/.test(r.business_status)) reasons.push(`business_status ${r.business_status}`);
     if (cityN && r.formatted_address && !normalizeName(r.formatted_address).includes(cityN.split(" ")[0])) findings.push({ check: "hours", severity: "info", detail: `${r.cache_key}: address "${r.formatted_address}" does not name ${u.city}` });
     // Distance alone is decisive; otherwise need two weak signals or a CLOSED status.
-    const decisive = reasons.some((x) => x.startsWith("google pin")) || reasons.some((x) => x.startsWith("business_status")) || reasons.length >= 2;
+    // CLOSED_* alone is not proof of a wrong match (the monument may really be closed for restoration):
+    // PROMPT F says verify; if the place itself is closed the unit is REVIEW. So: CLOSED + another signal
+    // → wrong match; CLOSED with a matching pin → REVIEW, never an automatic blank.
+    const closed = reasons.some((x) => x.startsWith("business_status"));
+    const decisive = reasons.some((x) => x.startsWith("google pin")) || reasons.length >= 2;
+    if (closed && !decisive) { findings.push({ check: "hours", severity: "hard", detail: `${r.cache_key}: Google says ${r.business_status} with a matching pin — verify whether the place itself is closed → REVIEW` }); ok.push(r.cache_key); continue; }
     if (decisive) { wrong.push({ cache_key: r.cache_key, reasons }); findings.push({ check: "hours", severity: "hard", level: 1, detail: `wrong Google match ${r.cache_key}: ${reasons.join("; ")} → blank (not_found=true)` }); }
     else ok.push(r.cache_key);
   }
