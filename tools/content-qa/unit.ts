@@ -16,7 +16,7 @@
  */
 import { normalizeName } from "@/lib/cacheKey";
 import { db, inList, payloadMd5, selectAll } from "./db";
-import { wdEntity, wdCoord, wdStrings, wdItemIds, wpSummary, sparql, type WdEntity } from "./wiki";
+import { kmBetween, wdEntity, wdCoord, wdStrings, wdItemIds, wpSummary, sparql, type WdEntity } from "./wiki";
 import type { Unit, GuideRow, PhotoRow, PlaceDetailsRow, CoordsRow, ClassificationRow, ListItemRef, AttractionItem } from "./types";
 
 export type Seed = { unit_key: string; qid: string | null; name: string; city: string; country: string | null; source: "factory" | "app"; priority: number | null; hits: number };
@@ -95,12 +95,19 @@ export async function buildUnit(seed: Seed): Promise<Unit> {
     "cached_attractions",
     `select=id,query_normalized,language,payload&or=(query_normalized.in.(${names.map((n) => `"${n.replace(/"/g, '\\"')}"`).map(encodeURIComponent).join(",")}),query_normalized.eq.${encodeURIComponent(cityN || "__none__")})`,
   );
+  const wdP625 = wd ? wdCoord(wd) : null;
+  const HOMONYM_KM = 100;
+  let homonymItems = 0;
   const listItems: ListItemRef[] = [];
   let enrichment: ListItemRef | null = null;
   for (const row of listRows) {
     (row.payload?.attractions ?? []).forEach((item, index) => {
       const n = normalizeName(item.name ?? ""), ne = normalizeName(item.name_en ?? "");
       if (!names.includes(n) && !names.includes(ne)) return;
+      // Homonyms share names (Valley of the Kings: Luxor vs Qonggyai): an item whose pin is far from this
+      // unit's Wikidata point belongs to the other place — never this unit's enrichment or list item.
+      const ip = (item as any).lat != null && wdP625 ? { lat: Number((item as any).lat), lng: Number((item as any).lng) } : null;
+      if (ip && kmBetween(ip, wdP625!) > HOMONYM_KM) { homonymItems++; return; }
       const ref = { listId: row.id, query: row.query_normalized, language: row.language, index, item };
       listItems.push(ref);
       if (!enrichment && row.language === "en" && names.includes(row.query_normalized)) enrichment = ref;
@@ -166,7 +173,10 @@ export async function buildUnit(seed: Seed): Promise<Unit> {
     names,
     listItems,
     enrichment,
-    coords: coordsRows[0] ?? null,
+    // attraction_coords is keyed by NAME, so a homonym's row can sit under this unit's name; a row far
+    // from P625 is the other place's and must never be "moved" (that would break the other unit).
+    coords: coordsRows[0] && wdP625 && kmBetween({ lat: Number(coordsRows[0].lat), lng: Number(coordsRows[0].lng) }, wdP625) > HOMONYM_KM ? null : coordsRows[0] ?? null,
+    homonymNote: homonymItems || (coordsRows[0] && wdP625 && kmBetween({ lat: Number(coordsRows[0].lat), lng: Number(coordsRows[0].lng) }, wdP625) > HOMONYM_KM) ? `skipped ${homonymItems} list item(s)${coordsRows[0] ? " and/or a coords row" : ""} >${HOMONYM_KM} km from P625 (homonym)` : null,
     photos,
     placeDetails: pdRows,
     classifications: clsRows,
