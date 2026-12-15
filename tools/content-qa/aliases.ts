@@ -218,7 +218,10 @@ export async function writeAliases(unit: Unit, aliases: AliasRecord[]): Promise<
     const have: Array<{ name_normalized: string; city_normalized: string; payload: unknown }> = [];
     for (let i = 0; i < names.length; i += 25) have.push(...(await db.select<{ name_normalized: string; city_normalized: string; payload: unknown }>("cached_guides", `select=name_normalized,city_normalized,payload&language=eq.en&interest=eq.editors&name_normalized=${inList(names.slice(i, i + 25))}`)));
     const haveSet = new Set(have.map((h) => `${h.name_normalized}|${h.city_normalized}`));
-    for (const h of have) if (JSON.stringify(h.payload) !== JSON.stringify(unit.enPayload)) findings.push({ check: "aliases", severity: "hard", detail: `duplicate guide under alias key ${h.name_normalized}|${h.city_normalized}: different payload — audit both, keep the better one (ALIASES §2)`, applied: false });
+    // Only rows at the exact (name, city) keys we would write: "valley of the kings|luxor" is not a
+    // duplicate of the Tibetan unit just because the name matches (pilot 2026-12-15).
+    const wanted = new Set(keyRows.map((k) => `${k.name_normalized}|${k.city_normalized}`));
+    for (const h of have) if (wanted.has(`${h.name_normalized}|${h.city_normalized}`) && JSON.stringify(h.payload) !== JSON.stringify(unit.enPayload)) findings.push({ check: "aliases", severity: "hard", detail: `duplicate guide under alias key ${h.name_normalized}|${h.city_normalized}: different payload — audit both, keep the better one (ALIASES §2)`, applied: false });
     const fresh = keyRows.filter((k) => !haveSet.has(`${k.name_normalized}|${k.city_normalized}`)).map((k) => ({ ...k, language: normalizeLang("en"), interest: "editors", payload: unit.enPayload, updated_at: now }));
     await db.insertIgnore("cached_guides", fresh, "name_normalized,city_normalized,language,interest");
     findings.push({ check: "aliases", severity: "info", detail: `aliases: ${accepted.length} accepted (${aliases.length - accepted.length} rejected); ${clsRows.length} classification rows, ${fresh.length} guide alias keys written`, applied: !DRY_RUN });
