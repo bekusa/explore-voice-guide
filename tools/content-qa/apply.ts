@@ -53,6 +53,36 @@ function parseKey(s: string): { name: string; city: string } | null {
   return m ? { name: m[1].trim(), city: m[2].trim() } : null;
 }
 
+/** The pilot's curated aliases.json files came in four shapes (the curator rewrote some by hand).
+ *  Membership decides acceptance; "city only" routing in any spelling means ambiguous (never bare);
+ *  the key is always recomputed with the app's normalizeName. */
+function curatedAliases(al: any): AliasRecord[] {
+  const amb = (a: any) => a.ambiguous === true || a.form === "city_qualified" || a.routing === "city_only" || a.bucket === "city";
+  const map = (a: any, accepted: boolean): AliasRecord => ({ alias: a.alias, aliasNormalized: normalizeName(a.alias), language: a.language ?? null, source: a.source ?? "pilot", accepted, ambiguous: amb(a), reason: a.reason ?? a.curator_note ?? a.tie ?? null });
+  const acc = (al.accepted ?? []).filter((a: any) => a && typeof a.alias === "string").map((a: any) => map(a, true));
+  const seen = new Set(acc.map((a: AliasRecord) => a.aliasNormalized));
+  const rej = (al.rejected ?? []).filter((a: any) => a && typeof a.alias === "string" && !seen.has(normalizeName(a.alias))).map((a: any) => map(a, false));
+  return [...acc, ...rej];
+}
+
+/** Re-apply only the aliases of a unit already written in Phase 2 (payload = the current EN row). */
+async function aliasesOnly() {
+  const summary = read("unit.summary.json"), al = read("aliases.json");
+  const seed = (await db.select<Seed & { status: string }>("qa_units", `select=unit_key,qid,name,city,country,source,priority,hits,status&unit_key=eq.${encodeURIComponent(summary.unit_key)}`))[0];
+  if (seed?.status !== "done") { log(`skip: ${summary.unit_key} is ${seed?.status}`); return; }
+  const unit = await buildUnit(seed);
+  const all = curatedAliases(al ?? {});
+  const accepted = all.filter((a) => a.accepted);
+  unit.aliases = all;
+  log(`aliases: ${accepted.length} accepted (${accepted.filter((a) => a.ambiguous).length} city-only), ${all.length - accepted.length} rejected`);
+  if (dry || !accepted.length) return;
+  const fs = await writeAliases(unit, all);
+  await db.insert("qa_findings", fs.map((f) => ({ unit_key: seed.unit_key, check: "aliases", severity: f.severity, level: f.applied ? 1 : null, detail: `[re-applied] ${f.detail}`, applied: !!f.applied })));
+  const ch = (await db.select<{ id: number; changed_parts: string[] }>("qa_changes", `select=id,changed_parts&unit_key=eq.${encodeURIComponent(seed.unit_key)}&order=changed_at.desc&limit=1`))[0];
+  if (ch) await db.update("qa_changes", `id=eq.${ch.id}`, { aliases: accepted.map((a) => ({ alias: a.alias, language: a.language })), changed_parts: [...new Set([...ch.changed_parts, "aliases"])] });
+  for (const f of fs) log(f.severity, f.detail);
+}
+
 async function setUnit(unitKey: string, patch: Record<string, unknown>) {
   if (dry) return;
   await db.update("qa_units", `unit_key=eq.${encodeURIComponent(unitKey)}`, { ...patch, updated_at: now() });
@@ -170,7 +200,7 @@ async function applyUnit() {
   // ── 3. aliases (curated list from the pilot; guide alias keys carry the NEW payload) ──
   let acceptedAliases: AliasRecord[] = [];
   if (al && Array.isArray(al.accepted)) {
-    const all: AliasRecord[] = [...al.accepted, ...(al.rejected ?? [])].map((a: any) => ({ alias: a.alias, aliasNormalized: a.aliasNormalized ?? normalizeName(a.alias), language: a.language ?? null, source: a.source ?? "pilot", accepted: !!a.accepted, ambiguous: !!a.ambiguous, reason: a.reason ?? null }));
+    const all = curatedAliases(al);
     acceptedAliases = all.filter((a) => a.accepted);
     unit.aliases = all;
     if (!dry) {
@@ -263,13 +293,14 @@ async function hoursBlank() {
   const { mkdirSync, writeFileSync } = await import("node:fs");
   mkdirSync("tools/content-qa/pilot/backups", { recursive: true });
   writeFileSync(join("tools/content-qa/pilot/backups", `place_details_${key.replace(/[^\p{L}\p{N}]+/gu, "_")}.json`), JSON.stringify(row));
-  await db.update("cached_place_details", `cache_key=eq.${encodeURIComponent(key)}`, { not_found: true, business_status: null, opening_periods: null, weekday_text: null, place_id: null, formatted_address: null, website: null, lat: null, lng: null });
+  await db.update("cached_place_details", `cache_key=eq.${encodeURIComponent(key)}`, { not_found: true, business_status: null, opening_periods: null, weekday_text: null, place_id: null, formatted_address: null, website: null, lat: null, lng: null, updated_at: new Date().toISOString() });
   log(`blanked: ${reason}`);
 }
 
 if (cmd === "backup") await backup();
 else if (cmd === "unit") await applyUnit();
 else if (cmd === "verify") await verify();
+else if (cmd === "aliases") await aliasesOnly();
 else if (cmd === "hours-blank") await hoursBlank();
 else log("commands: backup | unit <results-dir> [--dry] | verify <results-dir> | hours-blank <cache_key> <reason>");
 void inList; void selectAll;
