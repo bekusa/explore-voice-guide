@@ -1,0 +1,155 @@
+{
+ "unit_key": "library of celsus|efes",
+ "findings": [
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Patron misnamed in script and key_facts. Factcheck CONTRADICTED is a real error. The Ephesus article does use 'Gaius Julius Aquila', but the Library article and its own cited source give Tiberius.",
+   "before": "It was commissioned by a Roman official named Gaius Julius Aquila.",
+   "after": "The library was commissioned in the 110s by a Roman consul named Tiberius Julius Aquila Polemaeanus.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "commissioned in the years 110s CE by a consul of the Roman Empire, Tiberius Julius Aquila Polemaeanus"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Built around 117' was more exact than the evidence supports. Completion is dated to 117 to 135 under Hadrian, after Aquila's death. Reframed as commissioned in the 110s and completed under Hadrian.",
+   "before": "The library was built in the early second century, around the year 117.",
+   "after": "Aquila died before the work was finished, and the library was completed under the Emperor Hadrian.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "completed during the reign of the Roman Emperor Hadrian, sometime after Aquila's death"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Restoration was credited only to the Austrian Archaeological Institute. Wikipedia says a German archaeologist led it, working on fragments that Austrians dug up in 1903 and 1904. Also: one 10th/11th-century earthquake brought the facade down, not 'earthquakes', and the 262 fire is now named. Key fact changed to match.",
+   "before": "In the 1970s, the Austrian Archaeological Institute reassembled the front wall.",
+   "after": "Between 1970 and 1978, a team led by the German archaeologist Volker Michael Strocka put the front wall back up.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "Between 1970 and 1978, a reconstruction campaign was led by the German archaeologist Volker Michael Strocka. Strocka analysed the fragments that had been excavated by Austrian archaeologists"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Wikipedia places the original virtue statues at the Kunsthistorisches Museum. Two meanings were also changed to match Wikipedia: Ennoia means intelligence and Arete means excellence. 'Names carved in Greek on the bases' had no evidence and was removed.",
+   "before": "Their names are carved in Greek on the bases. ... they are displayed in the Ephesus Museum there.",
+   "after": "... they are held at the Kunsthistorisches Museum there.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "The four statues now displayed on the façade are replicas. The originals are held at the Kunsthistorisches Museum in Vienna."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Gate paragraph: no evidence that the builders were freed slaves, and the claim 'few monuments of this age carry the names of freed slaves so proudly' was unverifiable. Both removed (two Wikipedia articles returned 404; the API was rate-limited). Kept: the gate honours Augustus and his family, its alternate name, and that it is beside the library with three arches, which you can see on site.",
+   "before": "Its builders were two former slaves who had gained their freedom. ... Few monuments of this age carry the names of freed slaves so proudly.",
+   "after": "This is the Gate of Augustus, also called the Gate of Mazaeus and Mithridates. It was built to honour Augustus, the first Roman emperor, and his family.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Ephesus",
+   "quote": "The Gate of Augustus in Ephesus was built to honor the Emperor Augustus and his family."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Optical-illusion paragraph: 'squeezed into a narrow plot' and 'pairs set out to feel wider and deeper' had no evidence. Rewritten to the false-perspective wording, with the acanthus, scrolls and fasces carvings added from Wikipedia.",
+   "before": "The library was squeezed into a fairly narrow plot between other buildings. ... The columns in the centre are slightly larger than those at the sides.",
+   "after": "The builders used a Greek technique called false perspective. The columns of the facade are not all the same size, but the eye reads them as equal.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "The façade on the outside was built with false perspective, a Greek technique. ... Though the columns are not identical, the illusion is that they are."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "The double wall was stated as a certain anti-damp solution; Wikipedia only says it 'may have' had that role, so the sentence was hedged. Added from Wikipedia: hall size, about 12,000 scrolls, no borrowing, east windows.",
+   "before": "Their solution was a double wall ... That air space helped keep moisture away from the collection.",
+   "after": "The niches were backed by double walls, with a gap between the layers. That space may have helped to protect the scrolls from damp and heat.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "These niches, which were backed with double walls, may have also had a function to control the humidity"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "The 'third largest library' claim was called 'hard to prove', but Wikipedia states it as fact. Now attributed neutrally without the over-hedge. The brothel tunnel is kept as a legend.",
+   "before": "That claim is repeated very often, but it is hard to prove, so treat it as a popular comparison.",
+   "after": "You will often hear that this was the third largest library of the Greco-Roman world, after Alexandria and Pergamon.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "It was the third-largest library in the Greco-Roman world behind only those of Alexandria and Pergamum"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Burial location made precise: the crypt is beneath the apse, not under a 'vaulted chamber beneath the reading room'.",
+   "before": "Beneath the reading room, in a vaulted chamber, Celsus was laid to rest in a marble sarcophagus.",
+   "after": "In a crypt beneath the floor at the back of the hall, Celsus was laid to rest in a decorated marble sarcophagus.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "A crypt containing Celsus's decorated marble sarcophagus was located beneath the floor of the apse."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Opening was invented sensory detail ('Listen to the stone', 'two thousand years of sandals, boots and trainers'). Rewritten plainly and tied to the verified scenographic facade.",
+   "before": "Listen to the stone under your feet. The marble here is polished smooth, worn down by nearly two thousand years of sandals, boots and trainers.",
+   "after": "You are standing on the marble paving of ancient Ephesus. ... Scholars call this kind of front scenographic, because it is similar to the stage buildings of ancient Greek theatres.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "This type of façade with inset frames and niches for statues is similar to that of the skene found in ancient Greek theatres and is thus characterized as \"scenographic\"."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Paragraph 7: 'honey or grey tone' was speculative and removed. Added the 2024 conservation project and possible scaffolding, which also brings the paragraph into the 75 to 110 word range.",
+   "before": "The old marble often carries a honey or grey tone, with chips, cracks and weathered edges.",
+   "after": "The old marble often shows chips, cracks and weathered edges. ... In 2024, Austrian archaeologists announced a new conservation project for the facade, so parts of it may be covered by scaffolding.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "In December 2024, the Austrian Archaeological Institute announced a conservation project for the library's façade."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Light paragraph: 'marble glows a soft gold' reworded plainly. Added the reason the building faces east.",
+   "before": "the marble glows a soft gold",
+   "after": "That was a practical choice, because the reading room could make the best use of the morning light. ... the marble looks warm and bright.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Ephesus",
+   "quote": "the building faces east so that the reading rooms could make best use of the morning light"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Removed 'Greek names carved on statue bases' (no evidence) and 'carved garlands' (Wikipedia names acanthus, scrolls and fasces, not garlands). 'Larger central columns' replaced by the evidenced acanthus and fasces carvings. Added the menorah on the second step from the top, which is visible today. Gate chip renamed to match the script.",
+   "before": "Greek names of the four virtues carved on statue bases; Larger central columns that make the facade seem wider; Carved garlands and ornate capitals on the upper storey",
+   "after": "Four statues of female virtues in the lower niches; Carved acanthus leaves and fasces symbols on the facade; Small menorah carved on the second step from the top",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "A large seven-branched menorah ... was engraved on the second step from the top of the staircase leading to the library."
+  },
+  {
+   "check": "key_facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Key facts changed to match the script fixes: patron name, completion date under Hadrian, Vienna museum, and the 1970 to 1978 re-erection, which replaces 'Austrian archaeologists reassembled'.",
+   "before": "Built by Gaius Julius Aquila to honour his father; Completed around 117, early in the second century; Original virtue statues are displayed in Vienna's Ephesus Museum; Austrian archaeologists reassembled the facade in the 1970s",
+   "after": "Built by Tiberius Julius Aquila Polemaeanus to honour his father; Commissioned in the 110s and completed under Emperor Hadrian; Original virtue statues are held at the Kunsthistorisches Museum in Vienna; Facade re-erected from original fragments between 1970 and 1978",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "It lay in ruins for centuries until the façade was re-erected by archaeologists between 1970 and 1978."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Replaced the generic tip 'Wait a few minutes for tour groups to clear the steps' with a place-specific one about conservation scaffolding, which may be in place until 2027. The other four tips are place-specific and contain no prices or hours.",
+   "before": "Wait a few minutes for tour groups to clear the steps",
+   "after": "Parts of the facade may be under scaffolding for conservation work",
+   "evidence_url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+   "quote": "the façade was partly scaffolded to allow material samples to be taken. The conservation work was scheduled for completion by the end of 2027."
+  }
+ ]
+}

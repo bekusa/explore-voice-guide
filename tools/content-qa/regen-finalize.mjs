@@ -24,7 +24,8 @@ const text = {
   ],
   style_before: ed.style_before, style_after: ed.style_after,
   ...(dups.length ? { duplicate_choice: { lose: dups[0], others: dups.slice(1) } } : {}),
-  ...(rest.includes("--keep-desc") && pilot.desc_patch ? { desc_patch: pilot.desc_patch } : {}),
+  // apply.ts reads desc_patch.outside_desc/insider_desc for the EN enrichment item; some pilot files nest it under "enrichment".
+  ...(rest.includes("--keep-desc") && pilot.desc_patch ? { desc_patch: pilot.desc_patch.enrichment ?? pilot.desc_patch } : {}),
 };
 writeFileSync(join(dir, "text.json"), JSON.stringify(text, null, 1));
 writeFileSync(join(dir, "unit.summary.json"), JSON.stringify({ ...sum, verdict: "FIXED (regenerated)", regenerated: { city: regen.city, at: regen.at } }));
