@@ -111,6 +111,9 @@ async function applyUnit() {
 
   if (!dry) await setUnit(seed.unit_key, { status: "claimed", claimed_by: `phase2-${process.pid}`, claimed_at: now(), attempts: 1 });
   const unit: Unit = await buildUnit(seed);
+  // A misfiled seed city (Plitvice under "mtirala georgia"): the rows are still found by the seed key,
+  // but aliases, classifications and the maps query use the corrected city from unit.summary.json.
+  if (summary.city_fix?.city) { unit.city = summary.city_fix.city; unit.country = summary.city_fix.country ?? unit.country; log(`city fix: ${seed.city} → ${unit.city}`); }
   if (!unit.enRows.length) return hold("REVIEW", "no EN editors rows found for the unit now");
   // Row-level backup (qa_backup_table() is refused: service_role has no CREATE on schema public).
   // Every row this unit may overwrite is snapshotted to a file in the repo and into qa_findings first.

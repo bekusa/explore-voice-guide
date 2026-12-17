@@ -1,0 +1,115 @@
+{
+ "unit_key": "plitvice lakes national park|mtirala georgia",
+ "findings": [
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 3,
+   "detail": "1991 incident told one-sidedly (only the Croatian death, 'first Croatian victim'); policy and known trap require neutral wording: one killed on each side.",
+   "before": "In 1991, at the very start of the Croatian War of Independence, fighting broke out here at Easter, and a young policeman, Josip Jović, was killed.",
+   "after": "On 31 March 1991, at Easter, an armed clash here between Croatian police and local Serb rebel forces became the first deadly confrontation of the Croatian War of Independence. One man was killed on each side.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_incident",
+   "quote": "Police officer Josip Jović was the only Croatian fatality in the incident. The SAO Krajina force also suffered one killed in the fighting—Rajko Vukadinović"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Jović is often described as the first Croatian victim' removed for neutrality; 'occupied' replaced by neutral wording; Danger-list years added from infobox.",
+   "before": "That event is remembered in Croatia as Bloody Easter, and Jović is often described as the first Croatian victim of the war. During the conflict that followed, the park was occupied and placed on UNESCO's list of World Heritage in Danger.",
+   "after": "In Croatia, the event is remembered as Bloody Easter. During the war that followed, the park was held by local Serb rebel forces, and UNESCO placed it on the List of World Heritage in Danger from 1992 to 1997.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "The park was held by local Serb rebels ... Endangered | 1992–1997"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Tallest waterfall in Croatia' NOT_IN_EVIDENCE (en and hr Wikipedia give no national superlative); replaced with the verified height. Same in key_facts.",
+   "before": "It is the tallest waterfall in Croatia. / Veliki slap is the tallest waterfall in Croatia",
+   "after": "It drops about 78 metres. / Veliki slap drops about 78 metres on the Plitvica stream",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Plitvica or Veliki slap, lit. 'Big Waterfall', (78 m/256 ft), on the Plitvica stream"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Kozjak described as 'at the meeting point between Upper and Lower Lakes'; reworded to its position at the lower end of the Upper Lakes. 'Largest lake' confirmed by hr wiki.",
+   "before": "it sits at the meeting point between the Upper and Lower Lakes",
+   "after": "it lies at the lower end of the Upper Lakes, just above the Lower Lakes",
+   "evidence_url": "https://hr.wikipedia.org/wiki/Nacionalni_park_Plitvička_jezera",
+   "quote": "Najveće jezero je Kozjak s 81,5 hektara površine, ujedno i najdublje"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Dipper not in any evidence tier; replaced with brown trout, which is documented.",
+   "before": "or a dipper — a small brown bird that walks underwater in fast streams to hunt insects.",
+   "after": "or brown trout holding still in the current.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Brown trout (Salmo trutta fario and Salmo trutta lacustris) are indigenous subspecies of fish found in the lakes"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Karl May films: 'West German ... filmed in Croatia' tightened to evidence (1962-1968, at Plitvice, mainly German-French-Yugoslav co-productions).",
+   "before": "In the 1960s, several West German films based on the Wild West stories of the writer Karl May were filmed in Croatia, and Plitvice served as a dramatic backdrop.",
+   "after": "Between 1962 and 1968, several Western films based on the novels of the German writer Karl May were shot at the Plitvice Lakes. Most were joint German, French and Yugoslav productions.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Between 1962 and 1968, many Western film productions of Karl May novels were shot at the Plitvice Lakes (mainly German-French-Yugoslav coproductions)."
+  },
+  {
+   "check": "facts",
+   "severity": "info",
+   "level": 1,
+   "detail": "Added verified forest detail to keep paragraph length in range after edits.",
+   "before": "",
+   "after": "Some of the beech and fir trees in the park are up to 700 years old.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Some of the beech and fir trees in this area of the park are up to 700 years old"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Dipper chip not evidenced and not reliably visible; replaced with travertine barriers, always visible.",
+   "before": "Dipper birds walking underwater in fast streams",
+   "after": "Pale travertine barriers separating one lake from the next",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "The mosses of the Plitvice Lakes waterfalls provide a substrate for sedimentation, generating travertine (tufa)"
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'feed fish' ban not in evidence; tip narrowed to the documented bathing/swimming ban.",
+   "before": "Do not swim or feed fish anywhere in the park",
+   "after": "Swimming and bathing are not allowed in any of the lakes",
+   "evidence_url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+   "quote": "Since 2006, it has been strictly forbidden to bathe or swim in the lakes."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Metaphors removed: 'very patient construction project', 'The forest grew back over a difficult chapter'. Other paragraphs pass (Flesch 63, no banned words, no sentence over 30 words).",
+   "before": "The landscape you see today is only one moment in a very long, very patient construction project. / The forest grew back over a difficult chapter.",
+   "after": "The landscape you see today is only one stage in that process. / ...this calm was rebuilt after the war.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "consistency",
+   "severity": "info",
+   "level": 1,
+   "detail": "key_facts, tips and look_for now match the script (78 m fall, trout, bathing ban, Kozjak boat). Paragraphs 9-10 re-split to keep lengths in gate1 range. 6 of 13 paragraphs touched, but only 2 (the 1991 paragraphs) had hard failures, so no REVIEW.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ]
+}
