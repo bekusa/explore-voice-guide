@@ -1,0 +1,165 @@
+{
+ "unit_key": "metekhi church|",
+ "findings": [
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Dedication wrong: the church is of the Nativity of the Mother of God, not the Assumption. gate3 marked it SUPPORTED (false positive). Generalized to 'dedicated to the Virgin Mary'.",
+   "before": "The church behind you is the Metekhi Church of the Assumption, dedicated to the Virgin Mary.",
+   "after": "The church behind you is the Metekhi Church, dedicated to the Virgin Mary.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "The Metekhi church of the Nativity of the Mother of God ... known simply as Metekhi"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P2 metaphor 'sits on the rock like a fist' and 'honey and rose' replaced with a verified fact about the cliff-like design and the palace/fortress.",
+   "before": "It sits on the rock like a fist, and that shape tells you something.",
+   "after": "It was built to look like a natural continuation of the cliff, so you can see it from many points in the city. For centuries a royal palace and later a fortress stood on this rock.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Metekhi Church was built to look like a growing continuation of the cliff, visible from many city points."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P3: legend placed the hunt and the bath district loosely ('here', 'just below'); the springs are across the river. Reworded; legend framing kept.",
+   "before": "hunting in the forests here ... in the bath district just below.",
+   "after": "hunting in the wooded valley around this spot ... in the bath district just across the river.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P5 personification 'A church built in his time carries the memory of a king who chose to pay the price himself' replaced with exact dates and the chronicle mention of the monastery.",
+   "before": "A church built in his time carries the memory of a king who chose to pay the price himself.",
+   "after": "Historians date most of the present building to the years between 1278 and 1289 ... The chronicles say that this king built a monastery for the Virgin Mary of Metekhi in his palace on this cliff.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "\"The king... built a monastery in Isani Palace for the Virgin Mary of Metekhi.\""
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Demetre II surrender and execution verified (tier 2: en.wiki Demetrius II); execution year 1289 added.",
+   "before": "he was executed there.",
+   "after": "He was executed there in 1289.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Demetrius_II_of_Georgia",
+   "quote": "He was beheaded at Movakan on 12 March 1289."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "P6: plan is cross-in-square, and the brick is not 'higher up' everywhere: the south facade stone was replaced by brick in the eighteenth century; original blocks remain on east and north.",
+   "before": "Look at the lower courses of the walls ... Higher up, the masonry often changes to brick.",
+   "after": "On the east and north sides, the large, carefully cut blocks are the original medieval masonry ... in the eighteenth century builders replaced it with brick.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "The walls are made of hewn quadras, not preserved on the southern facade, where they were substituted by bricks in 18th century."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "P7: 'interlacing, rope-like bands around the eastern windows' not supported. Replaced with the three apses and the carved cross and rhombuses on the central apse.",
+   "before": "On the eastern side, the stone around the windows carries decorative ornament. These are interlacing patterns and crosses ... deep, rope-like bands.",
+   "after": "Three rounded apses push out from this wall ... On the central apse, look for a large carved cross and two finely carved diamond shapes.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/მეტეხის_ღვთისმშობლის_შობის_ტაძარი",
+   "quote": "აღმოსავლეთის ცენტრალურ შვერილ აფსიდს დიდი ჯვარი და ორი ნატიფად მოჩუქურთმებული რომბი ამშვენებს."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "P8 Shushanik: 'relics' and 'look for her shrine ... light a candle' reframed as church tradition (tomb in the sacristy, unconfirmed).",
+   "before": "Tradition says her relics rest inside Metekhi. Inside, look for her shrine. People still come quietly to light a candle there.",
+   "after": "Church tradition says that her tomb is here, in a side room next to the altar. Researchers have not confirmed this...",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Same tradition places the tomb of St. Shushanik into the church sacristy. But no studies confirmed that yet."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "P9: added Erekle II 1748 recapture, demolition of fortifications in 1937, exact return to worship 1988. Theatre dated 'from the 1970s' because en.wiki says 1974 and ka.wiki 1979. Inscription wall not named (en: south, ka: east).",
+   "before": "It returned to worship only in the late 1980s.",
+   "after": "In 1748, King Erekle the Second took the fortress on this rock back ... The fortress walls were torn down in 1937 ... It returned to worship only in 1988.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Fortifications were destroyed in 1937, and the church was also planned to be demolished, but managed to survive due to local protest."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P10 personification 'The same walls have heard...' rewritten; added that interior murals did not survive (known trap, prevents fresco chips).",
+   "before": "The same walls have heard royal ceremonies, prayers, prison doors and theatre applause.",
+   "after": "Royal ceremonies, prayers, prison doors and theatre applause all happened within these same walls. ... The inner walls are plain, because the old wall paintings did not survive.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Interior murals were not preserved."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "P11: relative direction 'To your left' for the baths removed (no evidence); baths placed on the far bank. Added the 1226 bridge story as church tradition.",
+   "before": "To your left, you can see the brick domes of the sulphur baths",
+   "after": "On the far bank, at the foot of the fortress hill, you can see the brick domes of the sulphur baths",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Church tradition tells about 100,000 inhabitants, who disobeyed and were executed."
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P13 closing personification removed.",
+   "before": "The church and its rider will be waiting on the rock.",
+   "after": "From there you can see the church and the bronze rider together on the rock.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "key_facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Merged two Demetre chips into one with exact dates; added theatre/1988 chip; Shushanik chip changed from relics to tomb.",
+   "before": "Present church dates mainly to the late thirteenth century | Built during the reign of King Demetre the Second | Tradition places Saint Shushanik's relics inside the church",
+   "after": "Present church built between 1278 and 1289 under King Demetre the Second | Served as a youth theatre before returning to worship in 1988 | Tradition places Saint Shushanik's tomb inside the church",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "In 1974, the wall was demolished and the church was made a youth theater. ... Finally, the church was returned to worship in 1988."
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Two chips not supported: 'interlacing carved bands' (no such evidence) and 'brick patches above older blocks' (brick is on the south facade). Direction 'to the left' removed from the baths chip.",
+   "before": "Brick patches above older dressed stone blocks | Interlacing carved bands around the eastern windows | Brick domes of the bath district to the left",
+   "after": "Eighteenth-century brick on the south wall | Large carved cross on the central eastern apse | Brick domes of the sulphur baths across the river",
+   "evidence_url": "https://ka.wikipedia.org/wiki/მეტეხის_ღვთისმშობლის_შობის_ტაძარი",
+   "quote": "აღმოსავლეთის ცენტრალურ შვერილ აფსიდს დიდი ჯვარი და ორი ნატიფად მოჩუქურთმებული რომბი ამშვენებს."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "'Keep voices low if a service is underway' is generic: replaced with a place-specific view from Narikala. 'Walk down to the bridge for the classic cliff view' made precise: the classic view is from across the bridge.",
+   "before": "Keep voices low if a service is underway | Walk down to the bridge for the classic cliff view",
+   "after": "See the church from Narikala fortress across the river | Cross Metekhi Bridge and look back for the classic cliff view",
+   "evidence_url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+   "quote": "Metekhi as viewed from Narikala"
+  },
+  {
+   "check": "summary",
+   "severity": "soft",
+   "level": 2,
+   "detail": "10 of 13 paragraphs touched (P2, P3, P5, P6, P7, P8, P9, P10, P11, P13); 7 had real failures, P2 P5 P6 P7 P8 P10 P11 = 54%, above the 30% threshold). No regeneration left, so a full patch is supplied with verdict REVIEW. gate1: no hard or soft issues, 1286 words, 13 paragraphs, chips 5/5/5.",
+   "before": "",
+   "after": "",
+   "evidence_url": "",
+   "quote": ""
+  }
+ ]
+}
