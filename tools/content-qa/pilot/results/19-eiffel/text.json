@@ -1,52 +1,52 @@
 {
  "unit_key": "eiffel tower|",
- "verdict_hint": "REGENERATE",
- "regenerate_city": "Paris",
- "patch": null,
- "desc_patch": null,
- "duplicate_choice": {
-  "keep": "eiffel tower|",
-  "other": "eiffelov toranj|paris",
-  "reason": "other payload is shorter and has more factual errors; regenerate the canonical unit with city Paris"
- },
+ "verdict_hint": null,
  "findings": [
+  {
+   "check": "identity",
+   "severity": "hard",
+   "level": 3,
+   "detail": "guide regenerated once (app prompt, CITY Paris, 1031 words / 14 paragraphs) — pilot verdict REGENERATE: 799 words / 11 paragraphs; 9 of 11 paragraphs fail",
+   "before": null,
+   "after": null
+  },
   {
    "check": "identity",
    "severity": "info",
    "level": 0,
-   "detail": "Guide is about the Eiffel Tower, Paris (Q243); title matches; place exists. Guide key has empty city ('eiffel tower|'); regenerate with city Paris.",
-   "before": "eiffel tower|",
-   "after": "eiffel tower|paris",
+   "detail": "Regenerated guide is the Eiffel Tower, Paris (Q243): correct place and city. Pilot traps checked: no 50 t paint, no 1985 sparkle, no original-lifts claim. 330 m with antennas is right. One leftover: the apartment was placed 'at the very summit', fixed in P11.",
+   "before": "",
+   "after": "",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "The Eiffel Tower ... is a lattice tower on the Champ de Mars in Paris, France."
+   "quote": "The tower is 330 metres (1,083 ft) tall"
   },
   {
-   "check": "length",
-   "severity": "hard",
-   "level": 3,
-   "detail": "Script is 799 words in 11 paragraphs; contract is 900-1500 words and 12-14 paragraphs.",
-   "before": "799 words / 11 paragraphs",
-   "after": "regenerate",
-   "evidence_url": "",
-   "quote": ""
+   "check": "facts",
+   "severity": "info",
+   "level": 0,
+   "detail": "factcheck CONTRADICTED on 'around eighteen thousand metal parts ... millions of rivets' is a false positive (rounding of 18,038 and 2.5 million). Kept.",
+   "before": "around eighteen thousand metal parts",
+   "after": "unchanged",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "In all, 18,038 pieces were joined using 2.5 million rivets."
+  },
+  {
+   "check": "facts",
+   "severity": "info",
+   "level": 0,
+   "detail": "factcheck CONTRADICTED on 'about four decades' tallest is a false positive (1889 to 1930 = 41 years). Kept.",
+   "before": "For about four decades",
+   "after": "unchanged",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "a title it held for 41 years until the Chrysler Building in New York City was finished in 1930"
   },
   {
    "check": "facts",
    "severity": "hard",
    "level": 2,
-   "detail": "Paint quantity wrong in script and key_facts: fifty tons vs sixty. gate3 wrongly marked it SUPPORTED.",
-   "before": "Every seven years, a team of painters applies fifty tons of paint by hand",
-   "after": "Every seven years, about sixty tons of paint are applied",
-   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "Maintenance of the tower includes applying 60 tons of paint every 7 years to prevent it from rusting."
-  },
-  {
-   "check": "facts",
-   "severity": "hard",
-   "level": 2,
-   "detail": "Colour history in wrong order: reddish brown, then bronze Eiffel Tower Brown from 1968, then yellow-brown from 2010.",
-   "before": "reddish brown at first, then yellow, then the warm bronze shade you see today, called Eiffel Tower Brown",
-   "after": "reddish brown at first, a bronze shade from 1968, a yellow-brown since 2010",
+   "detail": "P9 colour: factcheck said SUPPORTED, but the same source says the 1968 bronze 'Eiffel Tower Brown' was replaced by yellow-brown in 2010. The French Wikipedia page and later campaigns disagree on the shade, so the text now says only 'three shades' and that the colour has changed. 'Done largely by hand' had no tier 1 or 2 evidence and is removed. Added the verified 60 tonnes per campaign.",
+   "before": "The tower has been repainted many times over its life, roughly every seven years. The paint protects the iron from rust, and the work is done largely by hand. The current shade is a warm bronze brown.",
+   "after": "The tower is repainted roughly every seven years, and each campaign uses about sixty tonnes of paint. The paint protects the iron from rust. The tower was first reddish brown, and its shade of brown has changed several times since. Today it is painted in three shades.",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
    "quote": "It was originally reddish brown; this changed in 1968 to a bronze colour known as \"Eiffel Tower Brown\". In 2010 the tower was re-painted yellow-brown."
   },
@@ -54,79 +54,79 @@
    "check": "facts",
    "severity": "hard",
    "level": 2,
-   "detail": "Sparkle lights date wrong: first used for the year 2000 celebrations, not 1985. gate3 CONTRADICTED is a true positive.",
-   "before": "a choreography added in 1985",
-   "after": "first switched on to welcome the year 2000",
+   "detail": "P4 timing: the protest was published on 14 February 1887, about two weeks after work on the foundations started on 28 January 1887. Nothing was 'rising' yet. Also aligned 'often' with the source's 'every day' (the story is still framed as legend).",
+   "before": "While the tower was still rising, a group of artists and writers published a furious letter of protest.",
+   "after": "In February 1887, just weeks after work on the foundations began, a group of artists and writers published a furious letter of protest.",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "For its \"Countdown to the Year 2000\" celebration on 31 December 1999, flashing lights and high-powered searchlights were installed on the tower."
+   "quote": "it was published by Le Temps on 14 February 1887"
   },
   {
    "check": "facts",
    "severity": "hard",
    "level": 2,
-   "detail": "'The summit, three hundred meters up' presented as viewing height; the top public deck is at 276 m, the tip 330 m with antennas. Key fact 'Three hundred meters tall' is out of date. gate3 marked SUPPORTED (false negative).",
-   "before": "The summit — three hundred meters up",
-   "after": "The top deck, 276 metres above the ground; the tower is 330 metres tall with its antennas",
+   "detail": "P8: 'There are seventy-two of them' may be out of date. French Wikipedia says 72 women scientists' names are to be added by September 2026, and the current status is unverified. The text now names Eiffel's original seventy-two instead of a total. The unverifiable 'Most visitors never notice' is replaced with the verified painting-over and 1986 to 1987 restoration. Gold letters confirmed on fr.wikipedia ('inscrits en lettres d'or').",
+   "before": "There are seventy-two of them, the names of French scientists, engineers, and mathematicians. Eiffel chose to honour them on his tower. Most visitors never notice these names.",
+   "after": "Eiffel chose seventy-two French scientists, engineers, and mathematicians to honour in this way. Early in the twentieth century the names were painted over, and they were restored in 1986 and 1987.",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "The top level's upper platform is 276 m (906 ft) above the ground"
+   "quote": "At the beginning of the 20th century, the engravings were painted over, but they were restored in 1986–87"
   },
   {
    "check": "facts",
    "severity": "hard",
    "level": 2,
-   "detail": "Lift claim false: Eiffel did not design the lifts; the 1899 Fives-Lille lifts were automated and moved to an electric oil-hydraulic drive in 1986, and the second-to-third level lifts were replaced in 1982.",
-   "before": "The elevators are original, updated over the years but still running on the hydraulic principles Eiffel designed.",
-   "after": "remove or restate with the 1986 refit",
+   "detail": "P11: the apartment is on the third level, with its deck at 276 m. It is not 'the very summit', which is a known trap. The staircase to the top exists but is 'usually' closed, so 'lift only' became 'normally'. 'Wax figures' became 'lifelike figures' to match the source.",
+   "before": "The top is reached by lift only. At the very summit, Eiffel kept a small private apartment. It is preserved today, with wax figures showing Eiffel receiving a famous guest, the inventor Thomas Edison.",
+   "after": "The top level is normally reached by lift. Up there, about 276 metres above the ground, Eiffel kept a small private apartment. It is preserved today, with lifelike figures of Eiffel and his famous guest, the inventor Thomas Edison.",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "The motive power was moved from the water hydraulic system to a new electrically driven oil-filled hydraulic system"
+   "quote": "Although there is a staircase to the top level, it is usually accessible only by lift. On this top, third level, is a private apartment built for Gustave Eiffel"
   },
   {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Thermal effect misdescribed: the source says the top shifts away from the sun by up to 18 cm, not that it grows taller in summer.",
-   "before": "In summer heat, the iron expands and the tower grows taller by several centimeters",
-   "after": "On sunny days the top can lean away from the sun by up to eighteen centimetres",
-   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "the top of the tower may shift away from the sun by up to 18 cm (7 in) due to thermal expansion"
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Unsupported claims: 'Few visitors make it that far' (the top floor is reached by lift and the apartment is open to view), invented compass views (Champs-Élysées to the northwest, Invalides to the southeast), a 40 km view, 'by hand, bottom up', 'Parisians complain about vendors'.",
-   "before": "Few visitors make it that far",
-   "after": "remove",
-   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "a small apartment reserved for Gustave Eiffel to entertain guests, which is now open to the public"
+   "check": "policy",
+   "severity": "hard",
+   "level": 3,
+   "detail": "P12: 'it costs nothing to watch' is a price statement, which content policy forbids.",
+   "before": "It is one of the simplest pleasures in Paris, and it costs nothing to watch.",
+   "after": "You can watch it from the lawns and streets all around the tower.",
+   "evidence_url": "",
+   "quote": ""
   },
   {
    "check": "style",
-   "severity": "hard",
-   "level": 2,
-   "detail": "9 of 11 paragraphs fail (82%, over the 30% limit): figurative load in P1/P3/P8/P11 ('hums', 'breathing with the weather', 'constellation of lights', 'The iron hums'), dramatic fragments in P10, and factual faults in P4-P7 and P10. Flesch 57.",
-   "before": "The iron lattice hums faintly in the wind — a low metallic note that rises from the rivets and beams overhead.",
-   "after": "regenerate",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P0: removed a metaphor ('a web of brown metal') and an unverifiable detail ('worn smooth by millions of shoes', which is odd for gravel). Toned down 'simply stands there'.",
+   "before": "thousands of iron pieces cross and recross, a web of brown metal against the sky. The ground beneath your feet is gravel and stone, worn smooth by millions of shoes. ... the tower simply stands there, open to the wind, with light passing straight through it.",
+   "after": "thousands of iron pieces cross and recross against the sky. The ground beneath your feet is gravel and stone. ... the tower stands open to the wind, with daylight passing straight through its iron frame.",
    "evidence_url": "",
    "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P5: replaced the metaphor 'a drawing of the weather' with the verified plain fact that the curve comes from Eiffel's wind calculations.",
+   "before": "In a way, the tower's famous silhouette is a drawing of the weather.",
+   "after": "So the famous outline of the tower comes from Eiffel's calculations about wind.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "I hold that the curvature of the monument's four outer edges, which is as mathematical calculation dictated it should be"
   },
   {
    "check": "look_for",
    "severity": "hard",
    "level": 2,
-   "detail": "Chip 'Original hydraulic elevator machinery visible through glass panels' is not reliably visible: the mechanism is in a small museum at the base of the east and west legs with often restricted access. 'Rivets and lattice joints showing hand-assembly techniques' is vague. Names chip: the names are engraved on the tower and seen from the base, not 'on the first level'. Evidenced replacement: Bourdelle's bust of Eiffel at the north leg.",
-   "before": "Original hydraulic elevator machinery visible through glass panels",
-   "after": "Antoine Bourdelle's bust of Gustave Eiffel by the north leg",
+   "detail": "Paint chip changed to match the fix in P9, with no 'bronze'. Apartment chip: 'at the summit' became 'on the top level', and wax became lifelike figures. Names chip no longer counts the names, in case the 2026 additions happened.",
+   "before": "Paint shading from darker bronze at base to lighter top | Eiffel's preserved apartment with wax figures at the summit | Seventy-two scientists' names in gold below the first balcony",
+   "after": "Paint shading from darker at the base to lighter at the top | Eiffel's preserved apartment with lifelike figures on the top level | Gold names of French scientists below the first-level balcony",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "Because the mechanism requires frequent lubrication and maintenance, public access is often restricted."
+   "quote": "The tower is painted in three shades: lighter at the top, getting progressively darker towards the bottom"
   },
   {
    "check": "tips",
    "severity": "hard",
    "level": 2,
-   "detail": "'Book tickets online weeks in advance' is an unverifiable ticket rule; 'Visit at sunrise' implies the tower is open then (it is not evidenced). Generalize to 'Check the official site for current ticket and entry rules' and 'View it from the Champ de Mars early for fewer crowds'.",
-   "before": "Book tickets online weeks in advance to skip long queues",
-   "after": "Check the official site for current ticket and entry rules",
+   "detail": "'Book tower tickets online ahead' is a booking rule that the tier 1 and 2 evidence does not support, and the official site could not be reached. It is replaced with a queue tip backed by the source. 'Quieter views' was an unverifiable claim and is replaced with a stairs tip backed by the source.",
+   "before": "Book tower tickets online ahead to avoid long queues | Climb the stairs to the second level for quieter views",
+   "after": "Expect long queues at the base and allow extra time | Climb the stairs to the second level to see the ironwork up close",
    "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
    "quote": "An average of 25,000 people ascend the tower every day (which can result in long queues)."
   },
@@ -134,59 +134,35 @@
    "check": "consistency",
    "severity": "info",
    "level": 0,
-   "detail": "outside_desc (38 words) and insider_desc (34 words) are within the contract and agree with the evidence (330 m, temporary, stairs to the second level). No desc_patch.",
+   "detail": "The script, key_facts, look_for and tips now agree on the paint, the apartment level and the names. The key_facts did not need changes. gate1 shows no hard issues. The soft 'paragraph_length_off:7' was already in the regenerated guide and comes from the generator's 60–90-word paragraphs. 14 paragraphs, 1044 words. Verdict is REVIEW because 7 of 14 paragraphs (50%, over the 30% limit) needed sentence-level edits; no further regeneration is allowed. Note for Beka: the official site toureiffel.paris is blocked by this session's network settings and has to be allowed to verify the current paint colour and the 2026 women scientists' names. The golden night lighting in P12 is kept as common knowledge with no source quote.",
    "before": "",
    "after": "",
-   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "Tickets can be purchased to ascend by stairs or lift to the first and second levels."
-  },
-  {
-   "check": "duplicate",
-   "severity": "info",
-   "level": 0,
-   "detail": "Duplicate 'eiffelov toranj|paris' (EN + HR, 2026-09-27) is weaker: 9 paragraphs, about 720 words, and more errors (antenna 'in 1898', lifts 'repaired within hours' in 1944 though the source says 1946, the 276 m deck called the tallest man-made structure, a 60 km view, purple prose). Keep 'eiffel tower|' as the canonical unit and regenerate it with city Paris; retire or alias the duplicate rather than reusing its text.",
-   "before": "",
-   "after": "",
-   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-   "quote": "The tower was restricted to German visitors during the occupation and the lifts were not repaired until 1946."
+   "evidence_url": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+   "quote": "Face à l'extérieur sont inscrits en lettres d'or les noms de soixante-douze personnalités"
   }
  ],
  "style_before": {
-  "words": 799,
-  "paragraphs": 11,
-  "sentences": 62,
-  "medianSentence": 13,
-  "over30": [],
-  "shareOver22": 0.12903225806451613,
-  "commasPerSentence": 0.8870967741935484,
-  "flesch": 57,
-  "banned": [],
-  "paragraphWords": [
-   53,
-   77,
-   75,
-   86,
-   92,
-   83,
-   67,
-   67,
-   60,
-   56,
-   83
-  ],
-  "nameRepeats": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "words": 1031,
+  "paragraphs": 14,
+  "sentences": 88,
+  "medianSentence": 12,
+  "shareOver22": 0,
+  "commasPerSentence": 0.82,
+  "flesch": 63,
+  "banned": []
  },
- "style_after": null,
- "cost_usd": 0.085
+ "style_after": {
+  "words": 1044,
+  "paragraphs": 14,
+  "sentences": 88,
+  "medianSentence": 12,
+  "shareOver22": 0.011,
+  "commasPerSentence": 0.78,
+  "flesch": 63,
+  "banned": []
+ },
+ "duplicate_choice": {
+  "lose": "eiffelov toranj|paris",
+  "others": []
+ }
 }

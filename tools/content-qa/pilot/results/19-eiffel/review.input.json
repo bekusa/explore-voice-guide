@@ -1,0 +1,95 @@
+{
+ "unit_key": "eiffel tower|",
+ "findings": [
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "P9 colour: factcheck said SUPPORTED, but the same source says the 1968 bronze 'Eiffel Tower Brown' was replaced by yellow-brown in 2010. The French Wikipedia page and later campaigns disagree on the shade, so the text now says only 'three shades' and that the colour has changed. 'Done largely by hand' had no tier 1 or 2 evidence and is removed. Added the verified 60 tonnes per campaign.",
+   "before": "The tower has been repainted many times over its life, roughly every seven years. The paint protects the iron from rust, and the work is done largely by hand. The current shade is a warm bronze brown.",
+   "after": "The tower is repainted roughly every seven years, and each campaign uses about sixty tonnes of paint. The paint protects the iron from rust. The tower was first reddish brown, and its shade of brown has changed several times since. Today it is painted in three shades.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "It was originally reddish brown; this changed in 1968 to a bronze colour known as \"Eiffel Tower Brown\". In 2010 the tower was re-painted yellow-brown."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "P4 timing: the protest was published on 14 February 1887, about two weeks after work on the foundations started on 28 January 1887. Nothing was 'rising' yet. Also aligned 'often' with the source's 'every day' (the story is still framed as legend).",
+   "before": "While the tower was still rising, a group of artists and writers published a furious letter of protest.",
+   "after": "In February 1887, just weeks after work on the foundations began, a group of artists and writers published a furious letter of protest.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "it was published by Le Temps on 14 February 1887"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "P8: 'There are seventy-two of them' may be out of date. French Wikipedia says 72 women scientists' names are to be added by September 2026, and the current status is unverified. The text now names Eiffel's original seventy-two instead of a total. The unverifiable 'Most visitors never notice' is replaced with the verified painting-over and 1986 to 1987 restoration. Gold letters confirmed on fr.wikipedia ('inscrits en lettres d'or').",
+   "before": "There are seventy-two of them, the names of French scientists, engineers, and mathematicians. Eiffel chose to honour them on his tower. Most visitors never notice these names.",
+   "after": "Eiffel chose seventy-two French scientists, engineers, and mathematicians to honour in this way. Early in the twentieth century the names were painted over, and they were restored in 1986 and 1987.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "At the beginning of the 20th century, the engravings were painted over, but they were restored in 1986–87"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "P11: the apartment is on the third level, with its deck at 276 m. It is not 'the very summit', which is a known trap. The staircase to the top exists but is 'usually' closed, so 'lift only' became 'normally'. 'Wax figures' became 'lifelike figures' to match the source.",
+   "before": "The top is reached by lift only. At the very summit, Eiffel kept a small private apartment. It is preserved today, with wax figures showing Eiffel receiving a famous guest, the inventor Thomas Edison.",
+   "after": "The top level is normally reached by lift. Up there, about 276 metres above the ground, Eiffel kept a small private apartment. It is preserved today, with lifelike figures of Eiffel and his famous guest, the inventor Thomas Edison.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "Although there is a staircase to the top level, it is usually accessible only by lift. On this top, third level, is a private apartment built for Gustave Eiffel"
+  },
+  {
+   "check": "policy",
+   "severity": "hard",
+   "level": 3,
+   "detail": "P12: 'it costs nothing to watch' is a price statement, which content policy forbids.",
+   "before": "It is one of the simplest pleasures in Paris, and it costs nothing to watch.",
+   "after": "You can watch it from the lawns and streets all around the tower.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P0: removed a metaphor ('a web of brown metal') and an unverifiable detail ('worn smooth by millions of shoes', which is odd for gravel). Toned down 'simply stands there'.",
+   "before": "thousands of iron pieces cross and recross, a web of brown metal against the sky. The ground beneath your feet is gravel and stone, worn smooth by millions of shoes. ... the tower simply stands there, open to the wind, with light passing straight through it.",
+   "after": "thousands of iron pieces cross and recross against the sky. The ground beneath your feet is gravel and stone. ... the tower stands open to the wind, with daylight passing straight through its iron frame.",
+   "evidence_url": "",
+   "quote": ""
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "P5: replaced the metaphor 'a drawing of the weather' with the verified plain fact that the curve comes from Eiffel's wind calculations.",
+   "before": "In a way, the tower's famous silhouette is a drawing of the weather.",
+   "after": "So the famous outline of the tower comes from Eiffel's calculations about wind.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "I hold that the curvature of the monument's four outer edges, which is as mathematical calculation dictated it should be"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Paint chip changed to match the fix in P9, with no 'bronze'. Apartment chip: 'at the summit' became 'on the top level', and wax became lifelike figures. Names chip no longer counts the names, in case the 2026 additions happened.",
+   "before": "Paint shading from darker bronze at base to lighter top | Eiffel's preserved apartment with wax figures at the summit | Seventy-two scientists' names in gold below the first balcony",
+   "after": "Paint shading from darker at the base to lighter at the top | Eiffel's preserved apartment with lifelike figures on the top level | Gold names of French scientists below the first-level balcony",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "The tower is painted in three shades: lighter at the top, getting progressively darker towards the bottom"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "'Book tower tickets online ahead' is a booking rule that the tier 1 and 2 evidence does not support, and the official site could not be reached. It is replaced with a queue tip backed by the source. 'Quieter views' was an unverifiable claim and is replaced with a stairs tip backed by the source.",
+   "before": "Book tower tickets online ahead to avoid long queues | Climb the stairs to the second level for quieter views",
+   "after": "Expect long queues at the base and allow extra time | Climb the stairs to the second level to see the ironwork up close",
+   "evidence_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "quote": "An average of 25,000 people ascend the tower every day (which can result in long queues)."
+  }
+ ]
+}
