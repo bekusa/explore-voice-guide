@@ -1,0 +1,140 @@
+{
+ "unit_key": "narikala fortress|",
+ "verdict_hint": "REGENERATE",
+ "regenerate_city": "Tbilisi",
+ "patch": null,
+ "desc_patch": {
+  "outside_desc": "Ancient hilltop fortress overlooking Tbilisi's Old Town, with roots reaching back to the fourth century. Stone walls and bastions command views across the Mtkvari River and the city's historic core. A symbol of Tbilisi's resilience through centuries of conquest and reconstruction.",
+  "insider_desc": "Climb at dawn to avoid crowds and heat. The ramparts on the eastern side frame the perfect shot of the Old Town's tangled rooflines and the Metekhi Church across the river below.",
+  "before": {
+   "outside_desc": "Ancient hilltop fortress overlooking Tbilisi's Old Town, with roots reaching back to the 4th century. Stone walls and bastions command views across the Mtkvari River and the city's historic core. A symbol of Tbilisi's resilience through centuries of conquest and reconstruction."
+  },
+  "level": 0,
+  "listId": "ffe8737b-2fb3-440f-ba69-af793a79b473",
+  "index": 0
+ },
+ "duplicate_choice": {
+  "keep": "neither (regenerate)",
+  "lose": "narikala fortress| and narikala|თბილისი",
+  "reason": "The unit is 626 words in 9 paragraphs and has false facts (Persian founding, 'never fell', 'impregnable', an hours/price tip). The duplicate is 896 words in 10 paragraphs, mostly purple prose, with false facts (Persian 'impregnable', Ottoman rebuild). After regeneration, write the new payload to both keys."
+ },
+ "regen_facts_hint": [
+  "Built under King Varaz-Bakur around 364; Persians held it by the end of the fourth century; Kartli recaptured it by the mid fifth century",
+  "Expanded by the Umayyads in the seventh century and by David the Builder",
+  "The Mongols renamed it Narin Qala, Little Fortress",
+  "Most of the surviving walls date from the sixteenth and seventeenth centuries; Rostom of Kartli fortified the surroundings",
+  "Damaged by an earthquake in 1827 and partly demolished afterwards",
+  "Saint Nicholas church in the lower court was built in 1996-1997 on the site of a thirteenth-century church lost to fire; its frescoes show Bible scenes and Georgian history",
+  "Two walled sections on a steep hill between the sulfur baths and the botanical garden",
+  "Legend credits King Vakhtang Gorgasali"
+ ],
+ "findings": [
+  {
+   "check": "identity",
+   "severity": "info",
+   "level": 0,
+   "detail": "Unit is Narikala, Tbilisi (Q155453); title and city match; the place exists. Identity passes for both payloads."
+  },
+  {
+   "check": "length",
+   "severity": "hard",
+   "level": 3,
+   "detail": "Unit script is 626 words in 9 paragraphs, against the 900-1500 word, 12-14 paragraph contract. Patching it would mean writing about 300 new words, which counts as a regeneration."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Name etymology is wrong in both payloads: the Mongols named it Narin Qala, 'Little Fortress', not 'impregnable fortress'. Factcheck wrongly marked this SUPPORTED.",
+   "before": "Name possibly derives from Mongol for impregnable fortress",
+   "after": "The Mongols renamed it Narin Qala, meaning Little Fortress",
+   "evidence_url": "https://en.wikipedia.org/wiki/Narikala",
+   "quote": "The Mongols renamed it the \"Narin Qala\" (i.e., \"Little Fortress\")."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "The unit's 'began as a Persian fortification' and 'Persians raised the first walls' are wrong: the fort was built under the Iberian king Varaz-Bakur, and the Persians took it later. The checker's first opinion was CONTRADICTED, but the second opinion downgraded it.",
+   "before": "Founded in the fourth century as a Persian fortification",
+   "after": "Built in the fourth century under King Varaz-Bakur; later held by the Persians",
+   "evidence_url": "https://en.wikipedia.org/wiki/Narikala",
+   "quote": "a fortress was built during King Varaz-Bakur's reign (ca. 364). Towards the end of the 4th century, the fortress fell into the hands of the Persians"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "The unit's 'Narikala never fell by direct assault' is unsupported, and the history of repeated capture by Persians, Arabs and Mongols argues against it. The script and key_facts also have more invented claims: an octagonal church with a silver dome, Russians having moved the administrative centre, Persian masonry surviving fifteen centuries, and the Arabs in the eighth century.",
+   "before": "Never captured by direct assault in its history",
+   "after": "remove"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 3,
+   "detail": "A unit tip breaks the no-prices/no-hours policy.",
+   "before": "Open all hours with no admission fee",
+   "after": "remove"
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "The unit's look_for chips 'arrow slits angled toward the river' and 'rainwater cisterns carved into bedrock' are not in the evidence. 'Dark Persian masonry blocks' is invented. 'Unrestored section showing 1827 earthquake damage' is unverified; the evidence says the damaged parts were demolished."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "The duplicate narikala|თბილისი has its own errors: the 'Persian impregnable fortress' etymology, 'smoother sections rebuilt by the Ottomans in the sixteenth century' (the evidence names Rostom, the Safavid-appointed king, and says most of what survives is sixteenth- and seventeenth-century work, not Ottoman), and the invented 'for more than a century the ruins simply sat here'. Its 2012 cable car is correct but not in the evidence pack.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Narikala",
+   "quote": "Most of the extant fortifications date from the 16th and 17th centuries. Rostom, the Safavid-appointed vali/king of Kartli, fortified the surroundings of the fortress"
+  },
+  {
+   "check": "style",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Both payloads are heavy with purple prose. In the unit, paragraphs 1, 3, 5 and 9 rely on personification ('watched over', 'each layer tells a chapter') and sensory openers and closers. In the duplicate, about 8 of 10 paragraphs do ('unfolds like a rumpled quilt', 'frescoes stop you cold', 'a crown resting on the hill', 'the city breathes beneath you'); its median sentence is 23 words and 50% of its sentences run over 22 words. More than 30% of paragraphs fail in both."
+  },
+  {
+   "check": "desc",
+   "severity": "soft",
+   "level": 0,
+   "detail": "outside_desc (45 words) and insider_desc (33 words) meet the contract and agree with the evidence. The only fix is the century in words.",
+   "before": "roots reaching back to the 4th century",
+   "after": "roots reaching back to the fourth century"
+  },
+  {
+   "check": "duplicate",
+   "severity": "hard",
+   "level": 3,
+   "detail": "Both payloads fail: the unit is 626 words in 9 paragraphs; the duplicate is 896 words in 10 paragraphs, mostly purple prose, with false facts. Neither is a sound base, so REGENERATE for Tbilisi and point both keys to the new payload."
+  }
+ ],
+ "style_before": {
+  "unit": {
+   "words": 626,
+   "paragraphs": 9,
+   "sentences": 33,
+   "medianSentence": 19,
+   "shareOver22": 0.18,
+   "commasPerSentence": 1.21,
+   "flesch": 49,
+   "banned": []
+  },
+  "duplicate_narikala|თბილისი": {
+   "words": 896,
+   "paragraphs": 10,
+   "sentences": 40,
+   "medianSentence": 23,
+   "shareOver22": 0.5,
+   "commasPerSentence": 1.75,
+   "flesch": 54
+  }
+ },
+ "style_after": null,
+ "gate1_ok": null,
+ "tier2_sources": [],
+ "cost_usd": 0.039
+}

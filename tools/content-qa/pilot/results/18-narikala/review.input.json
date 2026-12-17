@@ -1,0 +1,93 @@
+{
+ "unit_key": "narikala fortress|",
+ "findings": [
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "1827 is recorded as an earthquake in both en and ka Wikipedia; ka.wikipedia places the gunpowder-store explosion in a later year, 1847. Merged '1827 munitions explosion' corrected; explosion kept without a year. Note: the brief's 'known trap' wording '1827 gunpowder explosion' conflicts with both Wikipedias.",
+   "before": "By then, the Russian Empire controlled Georgia, and the old fortress was used to store munitions. In 1827, those stores exploded. The blast destroyed large parts of the structure.",
+   "after": "In 1827, a strong earthquake badly damaged the walls, towers and buttresses, and damaged sections were later pulled down. Some years after that, gunpowder stored in one of the fortress buildings exploded.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Narikala",
+   "quote": "In 1827, parts of the fortress were damaged by an earthquake, and were subsequently demolished."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Tier 2 source for the explosion: ka.wikipedia, 1847 gunpowder store explosion destroyed almost all structures. Year left out of script on purpose.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/თბილისის_ციხე",
+   "quote": "1847 წელს ციხის ერთ-ერთ შენობაში დენთის საწყობის აფეთქების შედეგად"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "key_fact 'A Russian munitions explosion in 1827 wrecked large sections' contradicted.",
+   "before": "A Russian munitions explosion in 1827 wrecked large sections",
+   "after": "An earthquake in 1827 badly damaged the walls and towers",
+   "evidence_url": "https://ka.wikipedia.org/wiki/თბილისის_ციხე",
+   "quote": "1827 წლის მიწისძვრამ ძლიერ დააზიანა და დაანგრია ციხის კედლები, ბურჯები და კოშკები"
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Founding: 'Persia built or held' and Shuris-tsikhe translated 'Invidious Fortress' (translation not in evidence). Rewritten to frame source disagreement: Varaz-Bakur around 364 versus an official of the Persian king; Persian capture end of fourth century, Kartli recapture by mid fifth; Shuris-tsikhe attributed to Vakhushti, no translation.",
+   "before": "Persia, the great Iranian state to the south, built or held an early fortification here. Georgians called it Shuris-tsikhe, which is usually translated as the Invidious Fortress.",
+   "after": "One account places its building around the year 364, in the reign of King Varaz-Bakur of Kartli... Another Georgian account credits an official of the Persian king. In the eighteenth century, the Georgian historian Vakhushti called the fortress Shuris-tsikhe.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Narikala",
+   "quote": "a fortress was built during King Varaz-Bakur's reign (ca. 364). Towards the end of the 4th century, the fortress fell into the hands of the Persians"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Persian-official attribution and Vakhushti's name Shuris-tsikhe from ka.wikipedia (tier 2).",
+   "evidence_url": "https://ka.wikipedia.org/wiki/თბილისის_ციხე",
+   "quote": "ოღონდ „კართა შორის ციხის“ ნაცვლად მას „შურისციხეს“ უწოდებს."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Name origin: en says Mongols named it Narin Qala, little fortress; ka derives it from Persian narinqala, citadel or inner fortress. Both now framed; removed 'the Persian name' which wrongly implied Shuris-tsikhe was Persian. key_fact Shuris-tsikhe 'Invidious Fortress' replaced with Persian capture fact.",
+   "before": "So the Persian name, the Arab garrison and the Mongol word all sit on the same rock.",
+   "after": "Georgian scholars also point to a similar Persian word for an inner fortress or citadel. Either way, Persian rulers, Arab emirs and Mongol overlords all left their mark on the same rock.",
+   "evidence_url": "https://ka.wikipedia.org/wiki/თბილისის_ციხე",
+   "quote": "სპარს. „ნარინყალა“ — ციტადელი, შიდაციხე"
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Saint Nicholas: added verified detail that the original thirteenth-century church burned; kept 'built in the 1990s' to cover en 1996–1997 and ka 1990–1997.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Narikala",
+   "quote": "Newly built in 1996–1997, it replaces the original 13th-century church that was destroyed in a fire."
+  },
+  {
+   "check": "policy",
+   "severity": "hard",
+   "level": 3,
+   "detail": "Status uncertain (reported temporarily closed). Removed entry-dependent wording: 'Step inside if it is open' and on-wall framing softened; tip 'Cover shoulders and knees before entering the church' replaced by neutral check-first tip; cable car tip replaced by an outside view from Rike Park.",
+   "before": "Ride the cable car up from Rike Park | Cover shoulders and knees before entering the church",
+   "after": "Check whether the fortress is open before you climb | See the walls from Rike Park across the river"
+  },
+  {
+   "check": "look_for",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Chip required entering the church, not guaranteed visible.",
+   "before": "Painted interior walls of the Saint Nicholas Church",
+   "after": "Small Saint Nicholas Church in the lower court"
+  },
+  {
+   "check": "style",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Personification and ellipses removed in paragraphs 1, 2, 13; 'On the walls' made conditional in paragraph 12.",
+   "before": "the fortress that has watched over Tbilisi | let the city arrange itself around you | the walls slowly close in again... and the city opens up around you",
+   "after": "the fortress that has stood above Tbilisi | take in the city around you | the old streets slowly close in around you again"
+  }
+ ]
+}
