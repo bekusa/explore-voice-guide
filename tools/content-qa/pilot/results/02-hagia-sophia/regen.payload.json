@@ -1,0 +1,41 @@
+{
+ "unit_key": "hagia sophia|",
+ "name": "Hagia Sophia",
+ "city": "Istanbul",
+ "at": "2026-12-17T06:13:49.547Z",
+ "seconds": 33,
+ "cost_usd_equiv": 0.102964,
+ "words": 972,
+ "paragraphs": 13,
+ "gate1_hard": [],
+ "gate1_soft": [
+  "paragraph_length_off:5"
+ ],
+ "problems": [],
+ "payload": {
+  "title": "Hagia Sophia",
+  "script": "Start with your feet. The marble floor under you is not flat. It rises and dips in soft waves, worn down by fifteen centuries of sandals, boots, and bare feet. Now lift your eyes. The light here does not fall in beams. It hangs in the air, pale and golden, and the vast dome above seems to float on it. Take a slow breath. You are standing inside one of the oldest great buildings still in daily use anywhere on Earth.\n\nFirst, a small surprise in the name itself. Hagia Sophia does not honour a saint called Sophia. The Greek words mean Holy Wisdom. The building was dedicated to an idea, the divine wisdom of God, rather than to a person. Many visitors walk in believing it belongs to a female saint. Now you know better.\n\nThe church you see is not the first on this spot. Earlier churches stood here, and the one before this burned during the Nika riots of 532. That uprising nearly toppled the emperor Justinian. Once he had crushed it, he did something bold. He ordered a replacement on a scale nobody had tried before. Work moved at remarkable speed, and the new church was dedicated in 537, only about five years later.\n\nJustinian did not hand the job to ordinary builders. He chose two men known for mathematics and geometry: Anthemius of Tralles and Isidore of Miletus. Their challenge was enormous. They had to place a round dome over a square space, and make it feel weightless. Their answer was the pendentive, a curved triangle of masonry at each corner. These four curves carry the circle of the dome down onto four great piers. Look up into the corners now, and you can see them.\n\nAt the base of the dome, notice the ring of windows. There are forty of them, set close together. Light pours through the gaps, and from below the solid structure between the windows almost disappears. This is why the dome seems to hover. A writer of Justinian's own time, the historian Procopius, said it looked as if it hung from heaven on a golden chain. Standing here, it is easy to understand why he reached for that image.\n\nLegend has it that when Justinian first entered the finished church, he cried out, \"Solomon, I have surpassed you!\" He meant the Temple of Solomon in Jerusalem. Nobody can prove he said it, and the story was written down long after his death. But it captures the ambition of the place. For nearly a thousand years, this was the largest cathedral in the Christian world.\n\nAmbition had a cost. Earthquakes shake this city often, and in 558 part of the original dome collapsed. Isidore the Younger, the nephew of one of the first architects, rebuilt it. He made the new dome taller and more steeply curved, which made it more stable. Over the centuries, builders added heavy buttresses to the outside walls. If you walk around the exterior later, you will see these thick, slanted supports holding the building in place.\n\nNow look at the walls and columns around you. The builders gathered stone from across the empire. The grey and white veined marble came from the island of Proconnesus in the Sea of Marmara. Some columns are deep green stone from Thessaly in Greece. Others are dark purple porphyry, a stone once reserved for emperors. Look closely at the marble panels on the walls. Many were cut and opened like a book, so the two halves form mirror-image patterns.\n\nIn 1204, disaster came from fellow Christians. Crusaders of the Fourth Crusade, who were meant to travel to the Holy Land, turned on Constantinople instead. They looted the city and stripped this church of treasures. Then, in 1453, the Ottoman sultan Mehmed the Second conquered the city. He soon turned the great church into a mosque. Minarets rose at its corners, and the building began a new life of nearly five centuries.\n\nHere is a detail many visitors miss. Find the mihrab, the niche that shows the direction of Mecca. It sits slightly off-centre, angled away from the long axis of the building. The church was built to face east, toward the sunrise. Mecca lies to the south-east from Istanbul. So the mihrab turns a few degrees, and the carpets and prayer lines follow that new direction rather than the original walls.\n\nAbove you hang huge round wooden panels with golden Arabic calligraphy. They were added in the nineteenth century, and they carry the names of God, the Prophet Muhammad, the first four caliphs, and the Prophet's grandsons. Nearby, in the corners of the dome, look for the winged seraphim. During a restoration in the 2000s, the face of one seraph was uncovered after centuries hidden beneath plaster. Two faiths share the same air here, one above the other.\n\nIn the 1930s, under the new Turkish Republic, the mosque became a museum. Restorers then uncovered more of the Byzantine mosaics, including the Deësis in the upper gallery. It shows Christ between Mary and John the Baptist, and their faces carry real tenderness. In 2020, the building became a mosque again. Prayers now fill this space five times a day. Up in the gallery, look carefully at the marble railings. Locals and scholars point to scratched Norse runes, carved long ago by a Viking soldier serving the emperor.\n\nBefore you leave, stand still for a moment. Listen to how sound behaves here. A cough, a footstep, a quiet voice — each one drifts upward and fades slowly under the dome. Look once more at the worn floor, the green columns, the gold in the half-light. As you walk back out into the street, turn and look at the dome from outside. It looks heavier from out there. Inside, you have just seen it float.",
+  "estimated_duration_seconds": 390,
+  "key_facts": [
+   "Dedicated by Emperor Justinian in 537 after riots destroyed its predecessor",
+   "Name means Holy Wisdom, not a saint called Sophia",
+   "Architects were Anthemius of Tralles and Isidore of Miletus",
+   "Original dome partly collapsed in 558 and was rebuilt taller",
+   "Converted to a mosque in 1453, museum in 1930s, mosque again 2020"
+  ],
+  "tips": [
+   "Check prayer times before visiting, since tourist access pauses during prayers",
+   "Women should bring a scarf to cover their hair inside",
+   "Wear shoes that slip off easily for the carpeted prayer hall",
+   "Walk around the exterior to see the massive buttresses afterwards",
+   "Expect a separate visitor route and ticket for the upper gallery"
+  ],
+  "look_for": [
+   "The ring of forty windows at the base of the dome",
+   "An uncovered seraph face in one corner pendentive",
+   "The mihrab angled away from the building's main axis",
+   "Book-matched marble panels forming mirror-image patterns",
+   "Scratched Norse runes on the upper gallery marble railing"
+  ]
+ }
+}

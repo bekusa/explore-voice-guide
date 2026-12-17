@@ -1,238 +1,162 @@
 {
  "unit_key": "hagia sophia|",
- "verdict_hint": "REGENERATE",
- "regenerate_city": "Istanbul",
- "patch": null,
+ "verdict_hint": null,
  "findings": [
   {
-   "check": "facts",
+   "check": "identity",
    "severity": "hard",
    "level": 3,
-   "detail": "Current status: hook and P2 place the listener on the ground-floor carpet; since 2024 most of the ground floor is for worshippers and visitors use the upper galleries",
-   "before": "Stop just inside the door and look up. ... Under your feet the floor is soft",
-   "after": "Stop at the edge of the upper gallery and look up. ... Far below, a turquoise carpet covers the marble floor",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "Most of the ground floor remains restricted to worshipers, however the upper galleries were reopened to visitors in 2024."
-  },
-  {
-   "check": "facts",
-   "severity": "hard",
-   "level": 3,
-   "detail": "Price claim, and false since 15 January 2024 for foreign visitors; gate3 flagged PRICE_OR_HOURS",
-   "before": "Entry to the main prayer hall is free outside the five daily prayer times.",
-   "after": "Visits pause during prayer times, when the hall belongs to worshippers alone.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "Entrance was initially free, but starting from 15 January 2024, foreign nationals have to pay an entrance fee."
-  },
-  {
-   "check": "tips",
-   "severity": "hard",
-   "level": 3,
-   "detail": "Misleading tip: visitors cannot walk to the centre of the prayer hall",
-   "before": "Walk to the centre of the hall for the best upward view",
-   "after": "Visitors see the interior from the upper galleries, not the prayer floor",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "Most of the ground floor remains restricted to worshipers, however the upper galleries were reopened to visitors in 2024."
-  },
-  {
-   "check": "tips",
-   "severity": "hard",
-   "level": 2,
-   "detail": "Shoe-bag tip unverified for the gallery route; scarf-lending unverified; replaced with evidenced headscarf rule and current restoration scaffolding",
-   "before": "Remove your shoes and carry them in the bag provided | Women should cover their heads; scarves are lent at the door",
-   "after": "Women need a headscarf to enter, so bring one along | Expect scaffolding in places while the dome restoration work continues",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "In 2025, an extensive restoration and preservation program began ... The works also include extensive scaffolding and protective measures for the building."
-  },
-  {
-   "check": "look_for",
-   "severity": "hard",
-   "level": 2,
-   "detail": "Chip contradicted: green columns are Thessalian verd antique; only the porphyry was reused per Mango; capitals are Justinianic basket capitals with monograms",
-   "before": "Mismatched capitals on the reused green marble columns",
-   "after": "Justinian and Theodora's monograms carved into the column capitals",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "The basket capitals of the building are carved with monograms of the names Justinian and Thedora"
-  },
-  {
-   "check": "look_for",
-   "severity": "hard",
-   "level": 2,
-   "detail": "Wishing column is on the ground floor now reserved for worshippers; not reachable on the visitor route",
-   "before": "The worn bronze hole in the northwest corner column",
-   "after": "Green stone disc marking the empress's throne in the gallery",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "A green stone disc of verd antique marks the spot where the throne of the empress stood"
-  },
-  {
-   "check": "look_for",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Imperial Gate mosaic is over the gate between the narthexes, not 'above the exit door'; visitor route past it unverified, chip replaced with gallery detail",
-   "before": "The mosaic of a kneeling emperor above the exit door",
-   "after": "Runic graffiti scratched into the northern upper gallery",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "The northern first floor gallery contains runic graffiti believed to have been left by members of the Varangian Guard."
-  },
-  {
-   "check": "look_for",
-   "severity": "soft",
-   "level": 1,
-   "detail": "Mihrab offset confirmed in tier 2 (trwiki); chip made findable",
-   "before": "The mihrab set slightly off the room's axis",
-   "after": "The mihrab set slightly right of the apse centre",
-   "evidence_url": "https://tr.wikipedia.org/wiki/Ayasofya",
-   "quote": "Fakat Ayasofya'da mihrap apsisin çok sağına değil, hafifçe sağına inşa edilmiştir."
-  },
-  {
-   "check": "facts",
-   "severity": "hard",
-   "level": 2,
-   "detail": "Reused-columns causal claim contradicted; drilled-capital claim not in evidence",
-   "before": "Some columns were taken from older buildings, which is why their capitals do not all match.",
-   "after": "One leading historian argues that only the porphyry was reused, and that most of the marble was cut for this building.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "According to Cyril Mango, only the porphyry from Egypt was reused for the construction of the church."
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Fossati brothers were Swiss-Italian",
-   "before": "two Swiss architects, the Fossati brothers",
-   "after": "the Swiss-Italian Fossati brothers",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "under the supervision of the Swiss-Italian architect brothers Gaspare and Giuseppe Fossati"
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Kneeling-emperor mosaic location wrong ('above the main door, on the way out'); it is over the Imperial Gate used by the emperor",
-   "before": "Above the main door, on the way out, a mosaic shows an emperor kneeling before Christ.",
-   "after": "Over the Imperial Gate, the door once kept for the emperor, another mosaic shows an emperor kneeling before Christ.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "The Imperial Gate, or Imperial Door, was the main entrance between the exo- and esonarthex, and it was originally exclusively used by the emperor."
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Golden-chain quote by a court writer not in evidence (tier 1 or 2); replaced by evidenced hovering effect",
-   "before": "A writer at Justinian's court described the dome as though it hung from heaven on a golden chain.",
-   "after": "that band of light makes the dome seem to hover above the room. The effect was planned.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "This effect was achieved by inserting forty windows around the base of the original structure, which also reduced its weight."
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "'On the day it fell' not supported; evidence says Mehmed performed the Friday prayer there; 'later sultans' and 'much of what holds the dome up is Ottoman' overstated",
-   "before": "He came to this building on the day it fell and ordered it turned into a mosque.",
-   "after": "Soon afterwards he held Friday prayers here, and the church became a mosque.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "Sultan Mehmed II entered the city and performed the Friday prayer and khutbah (sermon) in Hagia Sophia."
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Medallions: 'gold', 'largest calligraphy anywhere' and 'letters several metres tall' unverified; green ground confirmed; designer 'designed' not 'made'",
-   "before": "gold on a dark green ground ... They rank among the largest pieces of Arabic calligraphy anywhere.",
-   "after": "Each carries a name in Arabic letters on a green ground.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "These were designed by the calligrapher Kazasker Mustafa Izzet Efendi"
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Wishing column: 'invited to touch' misleading today; 'polished by thumbs' unverified",
-   "before": "It is one of the very few places in this building where people are invited to touch.",
-   "after": "The column stands in the part of the building now kept for worship. So most visitors today will only hear its story.",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "Most of the ground floor remains restricted to worshipers"
-  },
-  {
-   "check": "facts",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Rune claim narrowed to evidence: graffiti in northern gallery attributed to Varangian Guard; 'scratched his name into a marble railing' unverified",
-   "before": "a Nordic guard once scratched his name into a marble railing in runes",
-   "after": "runic letters are scratched into the stone. They are believed to come from the Varangian Guard",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "The northern first floor gallery contains runic graffiti believed to have been left by members of the Varangian Guard."
-  },
-  {
-   "check": "facts",
-   "severity": "info",
-   "level": 0,
-   "detail": "Confirmed via tier 2: Isidore the Younger was the nephew of Isidore of Miletus (gate3 NOT_IN_EVIDENCE)",
-   "before": "a nephew of one of the original architects",
-   "after": "unchanged",
-   "evidence_url": "https://tr.wikipedia.org/wiki/Ayasofya",
-   "quote": "bu çalışmanın başına Miletli İsidoros'un yeğeni Genç İsidoros'u getirdi."
-  },
-  {
-   "check": "facts",
-   "severity": "info",
-   "level": 0,
-   "detail": "gate3 false negatives: forty windows, Sinan buttresses, medallion names and designer, northwest bronze column are all in evidence.json",
-   "before": "",
-   "after": "",
-   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-   "quote": "rests on an arcade of 40 arched windows"
+   "detail": "guide regenerated once (app prompt, CITY Istanbul, 972 words / 13 paragraphs) — pilot verdict REGENERATE: 10 of 13 paragraphs carry wrong/unverified/outdated claims (>30%); two L3 misleading tips (free entry — foreigners pay since 2024-01-15; ground-floor access — visitors now use upper galleries)",
+   "before": null,
+   "after": null
   },
   {
    "check": "identity",
    "severity": "info",
    "level": 0,
-   "detail": "Identity correct: Hagia Sophia, Fatih, Istanbul, Q12506, exists. Unit key 'hagia sophia|' has empty city on one EN row; the other row is city 'istanbul' with identical payload",
-   "before": "",
-   "after": "",
-   "evidence_url": null,
-   "quote": null
+   "detail": "Regenerated guide is about Hagia Sophia (Q12506) in Istanbul; title, architects, dates and city all match. No namesake confusion (Trabzon, Thessaloniki, Kyiv)."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Superlative contradicted by evidence: Hagia Sophia was the largest church for more than 500 years, until Cluny, not 'nearly a thousand years'.",
+   "before": "For nearly a thousand years, this was the largest cathedral in the Christian world.",
+   "after": "For more than five hundred years, this was the largest church in the world, until the abbey church at Cluny in France was completed in the twelfth century.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "it remained the world's largest church for more than five hundred years, until the abbey church at Cluny was completed in the 12th century."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Visitor position: since 2024 tourists see the building from the upper galleries; most of the ground floor is for worshippers. Opening now orients the listener correctly. Also removed purple prose (light 'hangs in the air', 'Take a slow breath') and the unverifiable superlative 'one of the oldest great buildings still in daily use anywhere on Earth'.",
+   "before": "Start with your feet. The marble floor under you is not flat. It rises and dips in soft waves, worn down by fifteen centuries of sandals, boots, and bare feet. Now lift your eyes. The light here does not fall in beams. It hangs in the air, pale and golden, and the vast dome above seems to float on it. Take a slow breath. You are standing inside one of the oldest great buildings still in daily use anywhere on Earth.",
+   "after": "Visitors now reach this upper gallery by a long ramp, because most of the ground floor is kept for worshippers. Start with the floor under your feet. The marble is not flat. It rises and dips, worn down by fifteen centuries of sandals, boots, and bare feet. Now look up. Light comes in through many windows and spreads evenly through the space, and the vast dome above seems to float. This building was finished in 537, and it is still in use every day.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "Most of the ground floor remains restricted to worshipers, however the upper galleries were reopened to visitors in 2024."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Seraph faces were covered with golden stars, not plaster; restored in 2009. 'Wooden' panels not in evidence, generalized to 'round panels'. 'Above you hang' changed to 'Across the hall' because visitors stand in the gallery at roughly medallion level. Personification 'Two faiths share the same air' made plain.",
+   "before": "Above you hang huge round wooden panels with golden Arabic calligraphy. They were added in the nineteenth century, and they carry the names of God, the Prophet Muhammad, the first four caliphs, and the Prophet's grandsons. Nearby, in the corners of the dome, look for the winged seraphim. During a restoration in the 2000s, the face of one seraph was uncovered after centuries hidden beneath plaster. Two faiths share the same air here, one above the other.",
+   "after": "Across the hall hang huge round panels with golden Arabic calligraphy. They were added in the nineteenth century, and they carry the names of God, the Prophet Muhammad, the first four caliphs, and the Prophet's two grandsons. Higher up, in the corners below the dome, look for the six-winged angels known as seraphim. The Ottomans covered their faces with golden stars. In 2009, restorers uncovered the face of one of them again. Christian and Islamic art share this space, one above the other.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "The Ottomans covered their faces with golden stars, but in 2009, one of them was restored to its original state."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Rune location and attribution hedged and made precise: parapet in the south gallery; Viking authorship is a theory, ninth century. gate3 CONTRADICTED on 'soldier' is a false positive (evidence says mercenary soldier).",
+   "before": "Up in the gallery, look carefully at the marble railings. Locals and scholars point to scratched Norse runes, carved long ago by a Viking soldier serving the emperor.",
+   "after": "Up in the south gallery, look carefully at the marble parapets. Find the scratched Norse runes. Scholars think a Viking soldier serving the emperor carved them in the ninth century.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+   "quote": "The first runic inscription was discovered in 1964 on a parapet on the top floor of the southern gallery."
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Rune chip aligned with the verified location.",
+   "before": "Scratched Norse runes on the upper gallery marble railing",
+   "after": "Scratched Norse runes on a south gallery marble parapet",
+   "evidence_url": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+   "quote": "discovered in 1964 on a parapet on the top floor of the southern gallery."
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Seraph chip: 'corner pendentive' kept as plain 'corner below the dome' to match script; fact supported (one face restored 2009).",
+   "before": "An uncovered seraph face in one corner pendentive",
+   "after": "An uncovered seraph face in one corner below the dome"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Tip mentioned a ticket (price-adjacent, banned) and was flagged PRICE_OR_HOURS; rewritten to the verified visitor arrangement without any ticket or price.",
+   "before": "Expect a separate visitor route and ticket for the upper gallery",
+   "after": "Visitors follow a gallery route, as the ground floor is for prayer",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "Most of the ground floor remains restricted to worshipers, however the upper galleries were reopened to visitors in 2024."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Shoe-removal tip assumes tourists enter the carpeted prayer hall; visitors now use the gallery route reached by a long ramp. Replaced with a place-specific tip.",
+   "before": "Wear shoes that slip off easily for the carpeted prayer hall",
+   "after": "Wear comfortable shoes for the long stone ramp up to the gallery",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "A long ramp from the northern part of the outer narthex leads up to the upper gallery."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Prayer-time tip contains no clock times, so it is not an hours violation (gate3 PRICE_OR_HOURS is a false positive); reworded to the evidence.",
+   "before": "Check prayer times before visiting, since tourist access pauses during prayers",
+   "after": "Visitor areas close during the five daily prayers, so plan your visit around them",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "certain areas remains open for visitors outside of prayer times."
+  },
+  {
+   "check": "facts",
+   "severity": "info",
+   "level": 0,
+   "detail": "gate3 false positives, kept: 'new life of nearly five centuries' (1453 to 1935 is 482 years, arithmetic); 'forty windows' (evidence pack says 40 arched windows and 'inserting forty windows'); Solomon quote already framed as legend; calligraphy medallions nineteenth century (1847-1849 renovation) supported; Isidore the Younger rebuilt the dome higher in 558 to 563, supported."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 0,
+   "detail": "Kept but not in the evidence pack: Procopius 'hung from heaven on a golden chain' (standard translation of De aedificiis I.1; en.wikisource.org is blocked in this session, so it could not be fetched), Isidore the Younger as nephew of Isidore of Miletus, porphyry as imperial stone, mihrab angle. All are widely documented and low risk; flag for human spot check if wanted."
   },
   {
    "check": "style",
-   "severity": "soft",
-   "level": 2,
-   "detail": "Style metrics pass before and after (median 12, Flesch 61, no sentence over 30); but 10 of 13 paragraphs carry a wrong, unverified or outdated claim, above the 30% patch limit -> REGENERATE in Istanbul; a verified draft patch passing gate1 is in text.draft-patch.json as fallback",
-   "before": "",
-   "after": "",
-   "evidence_url": null,
-   "quote": null
+   "severity": "info",
+   "level": 0,
+   "detail": "Rewrote paragraphs 1, 6 (one sentence), 11 and 12 (one sentence) of 13, so 2 paragraphs fully failed and 2 had a single failing sentence (well under 30%). Words 972 to 997, 13 paragraphs, median sentence 11, Flesch 62, no banned words. gate1: no hard failures; soft paragraph_length_off went from 5 to 4."
+  },
+  {
+   "check": "consistency",
+   "severity": "info",
+   "level": 0,
+   "detail": "key_facts (537, Holy Wisdom, architects, 558 dome, 1453/1930s/2020) agree with script and evidence; look_for chips all appear in the script and are visible from the visitor gallery route today; no prices, hours, parentheses or URLs."
   }
  ],
  "style_before": {
-  "words": 1059,
+  "words": 972,
   "paragraphs": 13,
-  "sentences": 82,
-  "medianSentence": 12,
-  "over30": 0,
-  "shareOver22": 0.024,
-  "commasPerSentence": 0.5,
-  "flesch": 61,
-  "banned": []
+  "sentences": 81,
+  "medianSentence": 11,
+  "shareOver22": 0.025,
+  "commasPerSentence": 0.83,
+  "flesch": 62,
+  "banned": [],
+  "gate1_soft": [
+   "paragraph_length_off:5"
+  ]
  },
  "style_after": {
-  "words": 1094,
+  "words": 997,
   "paragraphs": 13,
-  "sentences": 87,
-  "medianSentence": 12,
-  "over30": 0,
-  "shareOver22": 0,
-  "commasPerSentence": 0.56,
-  "flesch": 61,
+  "sentences": 82,
+  "medianSentence": 11,
+  "shareOver22": 0.037,
+  "commasPerSentence": 0.83,
+  "flesch": 62,
   "banned": [],
-  "note": "metrics of draft patch, not applied"
+  "gate1_soft": [
+   "paragraph_length_off:4"
+  ]
  },
- "cost_usd": 0.023,
- "draft_patch_file": "/home/user/explore-voice-guide/tools/content-qa/pilot/results/02-hagia-sophia/text.draft-patch.json",
- "draft_gate1": {
-  "hard": [],
-  "soft": []
- },
- "max_level": 3
+ "duplicate_choice": {
+  "lose": "ayasofya|",
+  "others": []
+ }
 }

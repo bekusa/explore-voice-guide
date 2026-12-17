@@ -1,0 +1,93 @@
+{
+ "unit_key": "hagia sophia|",
+ "findings": [
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Superlative contradicted by evidence: Hagia Sophia was the largest church for more than 500 years, until Cluny, not 'nearly a thousand years'.",
+   "before": "For nearly a thousand years, this was the largest cathedral in the Christian world.",
+   "after": "For more than five hundred years, this was the largest church in the world, until the abbey church at Cluny in France was completed in the twelfth century.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "it remained the world's largest church for more than five hundred years, until the abbey church at Cluny was completed in the 12th century."
+  },
+  {
+   "check": "facts",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Visitor position: since 2024 tourists see the building from the upper galleries; most of the ground floor is for worshippers. Opening now orients the listener correctly. Also removed purple prose (light 'hangs in the air', 'Take a slow breath') and the unverifiable superlative 'one of the oldest great buildings still in daily use anywhere on Earth'.",
+   "before": "Start with your feet. The marble floor under you is not flat. It rises and dips in soft waves, worn down by fifteen centuries of sandals, boots, and bare feet. Now lift your eyes. The light here does not fall in beams. It hangs in the air, pale and golden, and the vast dome above seems to float on it. Take a slow breath. You are standing inside one of the oldest great buildings still in daily use anywhere on Earth.",
+   "after": "Visitors now reach this upper gallery by a long ramp, because most of the ground floor is kept for worshippers. Start with the floor under your feet. The marble is not flat. It rises and dips, worn down by fifteen centuries of sandals, boots, and bare feet. Now look up. Light comes in through many windows and spreads evenly through the space, and the vast dome above seems to float. This building was finished in 537, and it is still in use every day.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "Most of the ground floor remains restricted to worshipers, however the upper galleries were reopened to visitors in 2024."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Seraph faces were covered with golden stars, not plaster; restored in 2009. 'Wooden' panels not in evidence, generalized to 'round panels'. 'Above you hang' changed to 'Across the hall' because visitors stand in the gallery at roughly medallion level. Personification 'Two faiths share the same air' made plain.",
+   "before": "Above you hang huge round wooden panels with golden Arabic calligraphy. They were added in the nineteenth century, and they carry the names of God, the Prophet Muhammad, the first four caliphs, and the Prophet's grandsons. Nearby, in the corners of the dome, look for the winged seraphim. During a restoration in the 2000s, the face of one seraph was uncovered after centuries hidden beneath plaster. Two faiths share the same air here, one above the other.",
+   "after": "Across the hall hang huge round panels with golden Arabic calligraphy. They were added in the nineteenth century, and they carry the names of God, the Prophet Muhammad, the first four caliphs, and the Prophet's two grandsons. Higher up, in the corners below the dome, look for the six-winged angels known as seraphim. The Ottomans covered their faces with golden stars. In 2009, restorers uncovered the face of one of them again. Christian and Islamic art share this space, one above the other.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "The Ottomans covered their faces with golden stars, but in 2009, one of them was restored to its original state."
+  },
+  {
+   "check": "facts",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Rune location and attribution hedged and made precise: parapet in the south gallery; Viking authorship is a theory, ninth century. gate3 CONTRADICTED on 'soldier' is a false positive (evidence says mercenary soldier).",
+   "before": "Up in the gallery, look carefully at the marble railings. Locals and scholars point to scratched Norse runes, carved long ago by a Viking soldier serving the emperor.",
+   "after": "Up in the south gallery, look carefully at the marble parapets. Find the scratched Norse runes. Scholars think a Viking soldier serving the emperor carved them in the ninth century.",
+   "evidence_url": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+   "quote": "The first runic inscription was discovered in 1964 on a parapet on the top floor of the southern gallery."
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Rune chip aligned with the verified location.",
+   "before": "Scratched Norse runes on the upper gallery marble railing",
+   "after": "Scratched Norse runes on a south gallery marble parapet",
+   "evidence_url": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+   "quote": "discovered in 1964 on a parapet on the top floor of the southern gallery."
+  },
+  {
+   "check": "look_for",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Seraph chip: 'corner pendentive' kept as plain 'corner below the dome' to match script; fact supported (one face restored 2009).",
+   "before": "An uncovered seraph face in one corner pendentive",
+   "after": "An uncovered seraph face in one corner below the dome"
+  },
+  {
+   "check": "tips",
+   "severity": "hard",
+   "level": 2,
+   "detail": "Tip mentioned a ticket (price-adjacent, banned) and was flagged PRICE_OR_HOURS; rewritten to the verified visitor arrangement without any ticket or price.",
+   "before": "Expect a separate visitor route and ticket for the upper gallery",
+   "after": "Visitors follow a gallery route, as the ground floor is for prayer",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "Most of the ground floor remains restricted to worshipers, however the upper galleries were reopened to visitors in 2024."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 2,
+   "detail": "Shoe-removal tip assumes tourists enter the carpeted prayer hall; visitors now use the gallery route reached by a long ramp. Replaced with a place-specific tip.",
+   "before": "Wear shoes that slip off easily for the carpeted prayer hall",
+   "after": "Wear comfortable shoes for the long stone ramp up to the gallery",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "A long ramp from the northern part of the outer narthex leads up to the upper gallery."
+  },
+  {
+   "check": "tips",
+   "severity": "soft",
+   "level": 1,
+   "detail": "Prayer-time tip contains no clock times, so it is not an hours violation (gate3 PRICE_OR_HOURS is a false positive); reworded to the evidence.",
+   "before": "Check prayer times before visiting, since tourist access pauses during prayers",
+   "after": "Visitor areas close during the five daily prayers, so plan your visit around them",
+   "evidence_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "quote": "certain areas remains open for visitors outside of prayer times."
+  }
+ ]
+}
