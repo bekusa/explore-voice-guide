@@ -53,3 +53,6 @@ tools/seo-agent/data/
 tools/seo-agent/.active
 tools/seo-agent/.inactive
 tools/seo-agent/**/*.sqlite
+
+# content-qa sub-agent scratch (unit snapshots, evidence packs)
+.qa-scratch/
