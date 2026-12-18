@@ -529,11 +529,30 @@ type WikiSummaryResponse = {
 
 let lastPlacesPhotoLog = 0;
 
-/** Log a refused Places call — at most once a minute per Worker. */
+/**
+ * Beka 2026-12-19: the Places daily limit ran out again, this time
+ * through photos — 279 photo rows in ONE minute (19:56 UTC on 18 Dec),
+ * datacentre "visitors" from SG/HK opening attraction pages in parallel.
+ * Two things made it worse than it had to be:
+ *  - after Google started answering 429, each request still tried both
+ *    query variants and then recorded a 14-day MISS, so 73 places got
+ *    pinned as "no photo" for two weeks for no reason of their own;
+ *  - every Worker logged its own row once a minute.
+ * Now: a refusal (429 quota, 403 billing/key, 5xx) pauses Google for
+ * this Worker for 10 minutes, the lookup is marked "incomplete" so no
+ * miss is recorded, and one row is logged per pause.
+ */
+const PLACES_PAUSE_MS = 10 * 60 * 1000;
+let placesPausedUntil = 0;
+
+/** Filled in by googlePhoto so the caller knows not to record a miss. */
+type GoogleOutcome = { unavailable: boolean };
+
+/** Log a refused Places call — at most once per pause per Worker. */
 async function reportPlacesPhotoFailure(res: Response, query: string): Promise<void> {
   const detail = await res.text().catch(() => "");
   const now = Date.now();
-  if (now - lastPlacesPhotoLog < 60_000) return;
+  if (now - lastPlacesPhotoLog < PLACES_PAUSE_MS) return;
   lastPlacesPhotoLog = now;
   await logError({
     service: "google-places",
@@ -550,13 +569,22 @@ async function reportPlacesPhotoFailure(res: Response, query: string): Promise<v
  * Georgian name often misses, but adding the city ("ბოტანიკური ბაღი
  * Batumi") usually disambiguates well.
  */
-async function googlePhoto(q: string, city: string | null): Promise<string | null> {
+async function googlePhoto(
+  q: string,
+  city: string | null,
+  outcome?: GoogleOutcome,
+): Promise<string | null> {
   // Short-circuit when GOOGLE_PLACES_KEY isn't set. The committed
   // literal that used to backstop this was removed in the pre-Capacitor
   // security pass; without the env var we just skip the Google path
   // and let Wikipedia (called earlier in the dispatch chain) carry the
   // lookup. That's already where 80%+ of attractions resolve.
   if (!GOOGLE_KEY) return null;
+  // Google refused recently (quota, billing): don't ask again yet.
+  if (Date.now() < placesPausedUntil) {
+    if (outcome) outcome.unavailable = true;
+    return null;
+  }
   // Build query variants in priority order. If city is provided AND the
   // name doesn't already contain it, try "name + city" first.
   const variants: string[] = [];
@@ -600,10 +628,13 @@ async function googlePhoto(q: string, city: string | null): Promise<string | nul
     if (!searchRes.ok) {
       /* Beka 2026-11-29: Google refused every call from 11 November
        * (billing account closed) and photos quietly fell back to
-       * Wikipedia with no trace anywhere. Now logged, once a minute at
-       * most per Worker. */
+       * Wikipedia with no trace anywhere. Now logged, once per pause
+       * per Worker. A refusal is not "no photo": pause Google and tell
+       * the caller, so no 14-day miss gets recorded for this place. */
+      placesPausedUntil = Date.now() + PLACES_PAUSE_MS;
+      if (outcome) outcome.unavailable = true;
       await reportPlacesPhotoFailure(searchRes, variant);
-      continue;
+      return null;
     }
 
     const searchData = (await searchRes.json()) as SearchTextResponse;
@@ -620,7 +651,16 @@ async function googlePhoto(q: string, city: string | null): Promise<string | nul
         `?maxWidthPx=600&skipHttpRedirect=true`,
       { headers: { "X-Goog-Api-Key": GOOGLE_KEY } },
     );
-    if (!mediaRes.ok) continue;
+    if (!mediaRes.ok) {
+      // GetPhotoMediaRequest has its own daily limit (also 300).
+      if (mediaRes.status === 429 || mediaRes.status === 403 || mediaRes.status >= 500) {
+        placesPausedUntil = Date.now() + PLACES_PAUSE_MS;
+        if (outcome) outcome.unavailable = true;
+        await reportPlacesPhotoFailure(mediaRes, variant);
+        return null;
+      }
+      continue;
+    }
     const media = (await mediaRes.json()) as { photoUri?: string };
     if (media.photoUri) return media.photoUri;
   }
@@ -1381,6 +1421,20 @@ export const Route = createFileRoute("/api/photo")({
         // ranks the painter's bio ahead of the painting article when
         // the query lumps work + artist together.
         const artist = url.searchParams.get("artist")?.trim() || null;
+        /* `h=1`: the page has seen a person (tap, click, key, wheel —
+         * src/lib/humanSignal.ts). Only then may a miss fall through to
+         * PAID Google Places. Beka 2026-12-19: crawlers rendering
+         * attraction pages from SG/HK used up the whole daily Places
+         * limit through this endpoint. Without h=1 the lookup is
+         * Wikipedia-only and, if that misses, nothing is recorded, so
+         * the person who opens the page next still gets the Google try
+         * (the client repeats the request with h=1 after the first
+         * touch). Not a security boundary — anyone can add h=1 — just
+         * the switch that keeps page-rendering crawlers off the bill. */
+        const human = url.searchParams.get("h") === "1";
+        const google: GoogleOutcome = { unavailable: false };
+        /** True when Google was skipped or refused: a null is then not a real miss. */
+        let lookupIncomplete = false;
 
         if (!q) {
           return corsJson({ url: null });
@@ -1592,10 +1646,14 @@ export const Route = createFileRoute("/api/photo")({
               isGenericAttractionName(q) &&
               !q.toLowerCase().includes(city.toLowerCase())
             ) {
-              try {
-                photoUrl = await googlePhoto(q, city);
-              } catch {
-                /* fall through to Wikipedia city-qualified search */
+              if (human) {
+                try {
+                  photoUrl = await googlePhoto(q, city, google);
+                } catch {
+                  /* fall through to Wikipedia city-qualified search */
+                }
+              } else {
+                lookupIncomplete = true;
               }
             }
             // Wikipedia city-qualified search — runs for generic
@@ -1649,9 +1707,13 @@ export const Route = createFileRoute("/api/photo")({
         // for places Wikipedia doesn't cover (small businesses,
         // shops, viewpoints). Skipped for artworks — even the
         // fallback shouldn't pollute artwork lookups.
-        if (!photoUrl && !isArtwork) {
+        if (!photoUrl && !isArtwork && !human) {
+          // A crawler, or a person who has not touched the page yet —
+          // Wikipedia only. See `human` above.
+          lookupIncomplete = true;
+        } else if (!photoUrl && !isArtwork) {
           try {
-            photoUrl = await googlePhoto(q, city);
+            photoUrl = await googlePhoto(q, city, google);
           } catch (err) {
             // give up — frontend will show the MapPin placeholder
             /* Logged because a Google key/quota/billing failure looks
@@ -1735,6 +1797,12 @@ export const Route = createFileRoute("/api/photo")({
           // visitor reads from Postgres in ~50 ms and skips the
           // ~12 s Wikipedia / Google round-trip.
           await putCachedPhoto(persistentKey, photoUrl, sourceUrl);
+        } else if (lookupIncomplete || google.unavailable) {
+          /* Google was skipped (no person yet) or refused (quota,
+           * billing): this null says nothing about the place, so it is
+           * NOT recorded — the next request tries again. Beka
+           * 2026-12-19: recording these pinned 73 places as "no photo"
+           * for 14 days after the limit ran out. */
         } else {
           // ⚠️ COST CONTROL — record the miss. Without this line the
           // whole chain (including a paid Google Places Text Search)

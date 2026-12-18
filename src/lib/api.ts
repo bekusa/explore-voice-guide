@@ -2,7 +2,7 @@
  * n8n webhook client for attractions + narrated guides.
  */
 
-import { whenHuman } from "./humanSignal";
+import { humanSeen, whenHuman } from "./humanSignal";
 
 export type Attraction = {
   /**
@@ -622,11 +622,57 @@ export async function fetchPlacePhoto(
   const cacheKey = `${scope ?? ""}:${language}:${cleanCity}:${cleanMuseum}:${cleaned}`;
   if (photoCache.has(cacheKey)) return photoCache.get(cacheKey) ?? null;
 
+  /* Paid Google Places is the server's last resort for a photo, and it
+   * only runs with `h=1` — once the page has seen a person (see
+   * lib/humanSignal.ts and api.photo.ts). Beka 2026-12-19: crawlers used
+   * up the daily Places limit through photos. So: ask Wikipedia-only
+   * first when nobody has touched the page yet; if that finds nothing,
+   * wait for the first touch and ask again with Google allowed. In the
+   * app the tap that opened the screen already counts. */
+  const human = humanSeen();
+  const first = await requestPlacePhoto(
+    cleaned,
+    language,
+    cleanCity,
+    scope,
+    cleanMuseum,
+    cleanArtist,
+    human,
+  );
+  if (first) {
+    photoCache.set(cacheKey, first);
+    return first;
+  }
+  if (human || scope === "artwork") return null;
+  await whenHuman();
+  const second = await requestPlacePhoto(
+    cleaned,
+    language,
+    cleanCity,
+    scope,
+    cleanMuseum,
+    cleanArtist,
+    true,
+  );
+  if (second) photoCache.set(cacheKey, second);
+  return second;
+}
+
+async function requestPlacePhoto(
+  cleaned: string,
+  language: string,
+  cleanCity: string,
+  scope: "artwork" | null,
+  cleanMuseum: string,
+  cleanArtist: string,
+  human: boolean,
+): Promise<string | null> {
   try {
     const cityParam = cleanCity ? `&city=${encodeURIComponent(cleanCity)}` : "";
     const scopeParam = scope ? `&scope=${encodeURIComponent(scope)}` : "";
     const museumParam = cleanMuseum ? `&museum=${encodeURIComponent(cleanMuseum)}` : "";
     const artistParam = cleanArtist ? `&artist=${encodeURIComponent(cleanArtist)}` : "";
+    const humanParam = human ? "&h=1" : "";
     // 15-s ceiling — shorter than the 30-s POST timeout because
     // photo lookup is fire-and-forget: the card already renders
     // with the MapPin placeholder, and a slow Wikipedia / Google
@@ -638,7 +684,7 @@ export async function fetchPlacePhoto(
     let res: Response;
     try {
       res = await fetch(
-        `/api/photo?q=${encodeURIComponent(cleaned)}&lang=${encodeURIComponent(language)}${cityParam}${scopeParam}${museumParam}${artistParam}`,
+        `/api/photo?q=${encodeURIComponent(cleaned)}&lang=${encodeURIComponent(language)}${cityParam}${scopeParam}${museumParam}${artistParam}${humanParam}`,
         { signal: ac.signal },
       );
     } finally {
@@ -653,8 +699,7 @@ export async function fetchPlacePhoto(
       return null;
     }
     const data = (await res.json()) as { url: string | null };
-    if (data.url) photoCache.set(cacheKey, data.url);
-    return data.url;
+    return data.url ?? null;
   } catch {
     return null;
   }

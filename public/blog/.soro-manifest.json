@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T16:54:20.430834+00:00",
+  "generated": "2026-12-15T04:59:00.260484+00:00",
   "feed": "https://app.trysoro.com/api/rss/40e3fcd6-ae58-4652-bf7f-5ad9d903f38f",
   "noindex": false,
   "pages": [
@@ -8,6 +8,8 @@
     "https://lokali.travel/blog/are-city-audio-guides-free.html",
     "https://lokali.travel/blog/audio-guide-for-famous-landmarks.html",
     "https://lokali.travel/blog/audio-walking-tour-see-a-city-at-your-pace.html",
+    "https://lokali.travel/blog/berlin-wall-history.html",
+    "https://lokali.travel/blog/best-free-guides-for-istanbul.html",
     "https://lokali.travel/blog/best-istanbul-museum-audio-guides.html",
     "https://lokali.travel/blog/city-sightseeing-tips-without-groups.html",
     "https://lokali.travel/blog/find-turkish-city-guides-free.html",
@@ -40,6 +42,8 @@
     "https://lokali.travel/blog/which-museum-guides-are-free.html"
   ],
   "in_feed": [
+    "https://lokali.travel/blog/best-free-guides-for-istanbul.html",
+    "https://lokali.travel/blog/berlin-wall-history.html",
     "https://lokali.travel/blog/alhambra-palace-guide-calmer-visit.html",
     "https://lokali.travel/blog/tour-uffizi-independently.html",
     "https://lokali.travel/blog/top-museums-worth-planning-a-trip-around.html",
