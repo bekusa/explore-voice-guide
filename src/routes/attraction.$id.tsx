@@ -65,6 +65,7 @@ import {
   type PlaceDetails,
 } from "@/lib/api";
 import { whenHuman } from "@/lib/humanSignal";
+import { authHeader } from "@/lib/authHeader";
 import { findMuseumByName, type Museum } from "@/lib/topMuseums";
 import { usePreferredLanguage } from "@/hooks/usePreferredLanguage";
 import { getSaved, isSaved, removeItem, saveItem, updateItem } from "@/lib/savedStore";
@@ -3289,7 +3290,8 @@ function HighlightCard({
     try {
       const res = await fetch("/api/tts", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        // Signed-in user's token — /api/tts synthesises only for a session.
+        headers: { "Content-Type": "application/json", ...(await authHeader()) },
         // Beka 2026-06-11 fix: must-see voice didn't play because
         // we omitted `voice`, which /api/tts requires (the route
         // returns 400 "missing voice" otherwise). Now we send the

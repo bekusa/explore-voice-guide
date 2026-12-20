@@ -119,6 +119,8 @@ export const Route = createFileRoute("/api/museum-highlights")({
             system,
             user,
             maxTokens: 12288,
+            // Named so callClaude's daily ceiling can count it (anthropic.server.ts).
+            label: "museum-highlights",
           });
           const parsedRaw = parseClaudeJson(text);
           // Normalise so {items:[...]}, {data:{highlights:...}}, or

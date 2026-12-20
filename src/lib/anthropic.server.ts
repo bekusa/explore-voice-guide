@@ -19,6 +19,7 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { supabaseAdmin } from "@/integrations/supabase/client.server";
+import { logError } from "@/lib/errorLog.server";
 
 // The Lovable-generated Database type doesn't know the api_logs table
 // (same situation as trips/trip_items in tripsStore.ts — the generated
@@ -199,7 +200,73 @@ export type ClaudeCallOpts = {
  */
 const FALLBACK_MODEL = "claude-sonnet-4-6";
 
+/**
+ * Daily ceiling per call label — the cost circuit breaker. Beka
+ * 2026-12-20, Lovable security scan (critical): the public routes that
+ * write with Claude (/api/attractions, /api/museum-highlights,
+ * /api/time-machine, /api/classify-query, /api/guide) work without an
+ * account — that is the product: anyone can search and browse — so
+ * anyone could also script them and run up the bill (one unapproved
+ * bulk run once cost about $1,500). Each label may make at most this
+ * many Claude calls in any rolling 24 hours, counted in api_logs. The
+ * numbers sit far above real use (14-day peaks per day: guide 223,
+ * attractions 74, guide-alias 326, unlabelled ~90), so people never
+ * notice; a script hits the wall within hours, and the dashboard shows
+ * a "budget" row when it does.
+ */
+const DAILY_CALL_LIMITS: Record<string, number> = {
+  guide: 800,
+  attractions: 400,
+  "guide-alias": 2000,
+  "museum-highlights": 100,
+  "time-machine": 100,
+};
+/** Unlabelled calls (search classification, name normalising) and any new label. */
+const DEFAULT_DAILY_CALL_LIMIT = 2000;
+const BUDGET_LOG_EVERY_MS = 10 * 60 * 1000;
+const lastBudgetLog = new Map<string, number>();
+
+/** True when this label has used up its 24-hour allowance. Fails open. */
+async function overDailyBudget(label: string | null): Promise<number | null> {
+  const limit = (label && DAILY_CALL_LIMITS[label]) || DEFAULT_DAILY_CALL_LIMIT;
+  try {
+    const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
+    let query = telemetryDb
+      .from("api_logs")
+      .select("id", { count: "exact", head: true })
+      .gte("created_at", since);
+    query = label ? query.eq("label", label) : query.is("label", null);
+    const { count, error } = await query;
+    if (error || typeof count !== "number") return null;
+    return count >= limit ? limit : null;
+  } catch {
+    // Telemetry down must not stop real users — fail open.
+    return null;
+  }
+}
+
 export async function callClaude(opts: ClaudeCallOpts): Promise<string> {
+  const label = opts.label ?? null;
+  const reached = await overDailyBudget(label);
+  if (reached !== null) {
+    const key = label ?? "(unlabelled)";
+    const now = Date.now();
+    if (now - (lastBudgetLog.get(key) ?? 0) > BUDGET_LOG_EVERY_MS) {
+      lastBudgetLog.set(key, now);
+      try {
+        await logError({
+          service: "anthropic",
+          route: `budget:${key}`,
+          kind: "quota",
+          message: `Daily Claude limit reached for "${key}" (${reached} calls in 24 h) — new generations refused until the count drops.`,
+          context: { label: key, limit: reached },
+        });
+      } catch {
+        /* logging is best-effort */
+      }
+    }
+    throw new Error(`[budget] daily limit reached for ${key} (${reached}/24h)`);
+  }
   // Telemetry wrapper (2026-07-17): time every Anthropic call end-to-end
   // (including retries + the model fallback below) and record the
   // outcome to public.api_logs. Powers the "API health" panel on the

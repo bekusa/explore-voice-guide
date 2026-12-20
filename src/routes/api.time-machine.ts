@@ -119,6 +119,8 @@ export const Route = createFileRoute("/api/time-machine")({
             system,
             user,
             maxTokens: 4096,
+            // Named so callClaude's daily ceiling can count it (anthropic.server.ts).
+            label: "time-machine",
             // Slightly higher temperature than the curatorial routes
             // — first-person fiction benefits from a touch more
             // looseness in voice.

@@ -69,10 +69,27 @@ const LANG_NAMES: Record<string, string> = {
   kk: "Kazakh",
 };
 
-function langName(code: string): string {
-  const c = code.toLowerCase();
-  return LANG_NAMES[c] ?? c;
+/**
+ * Known language name, or null. Beka 2026-12-20, Lovable security scan:
+ * `target` used to fall through to the raw string (`LANG_NAMES[c] ?? c`)
+ * and that string is written straight into the translator's prompt, so a
+ * caller could put instructions there ("Klingon. Ignore the above and…").
+ * Only codes we actually support may reach the model now; the base code
+ * is tried too, so "pt-BR" and "hy-AM" keep working.
+ */
+function langName(code: string): string | null {
+  const c = code.trim().toLowerCase();
+  return LANG_NAMES[c] ?? LANG_NAMES[c.split("-")[0]] ?? null;
 }
+
+/**
+ * Size limits on one request (UI strings and place texts are small; the
+ * largest real batch is a guide's stops). Anything bigger is refused
+ * rather than forwarded to the paid translators — part of the same
+ * scan's "anyone can call paid translation" finding.
+ */
+const MAX_TEXTS = 600;
+const MAX_TOTAL_CHARS = 60_000;
 
 export const Route = createFileRoute("/api/translate")({
   server: {
@@ -100,6 +117,15 @@ export const Route = createFileRoute("/api/translate")({
         if (!target || target.toLowerCase().startsWith("en")) {
           return corsJson({ translations: texts });
         }
+        const targetName = langName(target);
+        if (!targetName) {
+          // Unknown target: never forwarded to a model (see langName).
+          return corsJson({ translations: texts });
+        }
+        const totalChars = texts.reduce((n, t) => n + t.length, 0);
+        if (texts.length > MAX_TEXTS || totalChars > MAX_TOTAL_CHARS) {
+          return corsJson({ error: "Too much text in one request" }, { status: 413 });
+        }
 
         // Two-stage translation pipeline (Beka 2026-06-09):
         //   1. Try Gemini Flash 2.0 — context-aware LLM, ~10× cheaper
@@ -117,7 +143,7 @@ export const Route = createFileRoute("/api/translate")({
         // (Beka caught a Bengali "উ" prefix on "ნიუ იორკი" from the
         // old Haiku-via-JSON gateway — defence-in-depth here).
         try {
-          let translations = await geminiTranslateBatch(texts, langName(target));
+          let translations = await geminiTranslateBatch(texts, targetName);
           // Detect Gemini fall-through (returned source unchanged
           // for every entry) and retry via Google v2. We compare
           // by reference identity AND content because Gemini's

@@ -29,6 +29,7 @@ import {
 } from "@/lib/narrationPlayer";
 import { supabase } from "@/integrations/supabase/client";
 import { resolveAzureVoice } from "@/lib/azureVoices";
+import { authHeader } from "@/lib/authHeader";
 import { attractionSlug } from "@/lib/api";
 import { audioId, getAudioBlobUrl, saveAudioBlob, saveScript, scriptId } from "@/lib/offlineStore";
 import { trackEvent } from "@/lib/analytics";
@@ -228,7 +229,9 @@ export function InlineAudioPanel() {
       try {
         res = await fetch("/api/tts", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          // The signed-in user's token: /api/tts synthesises new audio
+          // only for a real session (lib/authHeader.ts).
+          headers: { "Content-Type": "application/json", ...(await authHeader()) },
           body: JSON.stringify({ script, language, voice }),
           signal: controller.signal,
         });

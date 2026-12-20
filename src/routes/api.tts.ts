@@ -8,6 +8,18 @@ import {
   uploadToAzureBlob,
 } from "@/lib/azureBlob.server";
 import { classifyStatus, describeThrown, logError } from "@/lib/errorLog.server";
+import { requestUserId } from "@/lib/requestUser.server";
+
+/**
+ * New audio is synthesised only for a signed-in user. Beka 2026-12-20,
+ * Lovable security scan (critical): the attraction page asks for
+ * sign-in before playing, but this route itself checked nothing, so
+ * anyone could POST any text and spend our Azure Speech characters.
+ * Cached audio (step 1) stays open — it costs nothing and is already a
+ * public blob URL. Exception: voice samples in onboarding/settings,
+ * which a person hears before signing in — a short phrase only.
+ */
+const ANONYMOUS_MAX_CHARS = 200;
 
 /**
  * How long to wait for Azure before giving up. Beka 2026-10-03.
@@ -108,6 +120,11 @@ export const Route = createFileRoute("/api/tts")({
             status: 302,
             headers: { ...CORS_HEADERS, Location: cachedUrl },
           });
+        }
+
+        // ─── 1b. Not cached → a paid synthesis: signed-in users only ──
+        if (meta.text.length > ANONYMOUS_MAX_CHARS && !(await requestUserId(request))) {
+          return corsJson({ reason: "signin" }, { status: 401 });
         }
 
         // ─── 2. Direct call to Azure Speech ──────────────────────

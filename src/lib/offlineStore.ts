@@ -473,9 +473,12 @@ export async function fetchAndCacheTour(args: {
   const { slug, script, language, voice } = args;
   if (!script || !voice) return false;
   try {
+    // Dynamic import keeps the Supabase client out of this module's
+    // static graph; /api/tts synthesises only for a signed-in user.
+    const { authHeader } = await import("./authHeader");
     const res = await fetch("/api/tts", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", ...(await authHeader()) },
       body: JSON.stringify({ script, language, voice }),
     });
     if (!res.ok) return false;

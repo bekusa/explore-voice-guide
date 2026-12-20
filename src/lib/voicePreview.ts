@@ -38,9 +38,12 @@ export async function playVoicePreview(args: {
 
   let blobUrl = cache.get(args.voice);
   if (!blobUrl) {
+    const { authHeader } = await import("./authHeader");
     const res = await fetch("/api/tts", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      // Short samples play without an account too (api.tts.ts
+      // ANONYMOUS_MAX_CHARS); the token just keeps longer ones working.
+      headers: { "Content-Type": "application/json", ...(await authHeader()) },
       body: JSON.stringify({
         script: args.phrase,
         language: args.language,
