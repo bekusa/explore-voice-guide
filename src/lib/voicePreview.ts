@@ -41,8 +41,8 @@ export async function playVoicePreview(args: {
     const { authHeader } = await import("./authHeader");
     const res = await fetch("/api/tts", {
       method: "POST",
-      // Short samples play without an account too (api.tts.ts
-      // ANONYMOUS_MAX_CHARS); the token just keeps longer ones working.
+      // The fixed sample sentences (lib/languages.ts PREVIEW_PHRASES)
+      // play without an account too; anything else needs the token.
       headers: { "Content-Type": "application/json", ...(await authHeader()) },
       body: JSON.stringify({
         script: args.phrase,

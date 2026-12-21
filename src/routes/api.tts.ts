@@ -9,17 +9,22 @@ import {
 } from "@/lib/azureBlob.server";
 import { classifyStatus, describeThrown, logError } from "@/lib/errorLog.server";
 import { requestUserId } from "@/lib/requestUser.server";
+import { PREVIEW_PHRASES } from "@/lib/languages";
 
 /**
- * New audio is synthesised only for a signed-in user. Beka 2026-12-20,
- * Lovable security scan (critical): the attraction page asks for
- * sign-in before playing, but this route itself checked nothing, so
- * anyone could POST any text and spend our Azure Speech characters.
- * Cached audio (step 1) stays open — it costs nothing and is already a
- * public blob URL. Exception: voice samples in onboarding/settings,
- * which a person hears before signing in — a short phrase only.
+ * Narration is for signed-in users only — on the server too. Beka
+ * 2026-12-20, Lovable security scan (critical): the attraction page asks
+ * for sign-in before playing, but this route checked nothing, so anyone
+ * could POST any text and spend our Azure Speech characters.
+ *
+ * First fix allowed anonymous text up to 200 characters (for the voice
+ * samples) and anonymous cached audio; the re-scan rightly flagged both.
+ * Now every request needs a valid session, except the fixed voice-sample
+ * sentences in lib/languages.ts (onboarding and settings play them
+ * before sign-in). A caller cannot choose that text, so it cannot be
+ * used to synthesise anything else.
  */
-const ANONYMOUS_MAX_CHARS = 200;
+const SAMPLE_PHRASES = new Set(Object.values(PREVIEW_PHRASES).map((p) => p.trim()));
 
 /**
  * How long to wait for Azure before giving up. Beka 2026-10-03.
@@ -106,6 +111,11 @@ export const Route = createFileRoute("/api/tts")({
           return corsJson({ error: "missing voice" }, { status: 400 });
         }
 
+        // ─── 0. Signed-in users only (voice samples excepted) ─────
+        if (!SAMPLE_PHRASES.has(meta.text.trim()) && !(await requestUserId(request))) {
+          return corsJson({ reason: "signin" }, { status: 401 });
+        }
+
         // SHA-1 over the canonicalised (voice|language|text) tuple so
         // re-orderings of body keys never produce a different cache
         // key for what's logically the same synthesis request.
@@ -120,11 +130,6 @@ export const Route = createFileRoute("/api/tts")({
             status: 302,
             headers: { ...CORS_HEADERS, Location: cachedUrl },
           });
-        }
-
-        // ─── 1b. Not cached → a paid synthesis: signed-in users only ──
-        if (meta.text.length > ANONYMOUS_MAX_CHARS && !(await requestUserId(request))) {
-          return corsJson({ reason: "signin" }, { status: 401 });
         }
 
         // ─── 2. Direct call to Azure Speech ──────────────────────

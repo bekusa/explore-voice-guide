@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { createClient } from "@supabase/supabase-js";
 import { corsJson, corsPreflight } from "@/lib/cors.server";
 import { logError } from "@/lib/errorLog.server";
+import { requestUserId } from "@/lib/requestUser.server";
 
 /**
  * POST /api/report — record a "this guide has wrong info" report.
@@ -60,7 +61,11 @@ export const Route = createFileRoute("/api/report")({
           interest: clip(body.interest, 40),
           script_excerpt: clip(body.script, 800),
           reason: clip(body.reason, 500),
-          user_id: clip(body.userId, 64),
+          /* From the verified session, never from the body. Beka
+           * 2026-12-20, Lovable security scan: body.userId let anyone
+           * file a report under someone else's account. Anonymous
+           * reports stay allowed (user_id null). */
+          user_id: await requestUserId(request),
           user_agent: clip(request.headers.get("user-agent"), 400),
         };
 

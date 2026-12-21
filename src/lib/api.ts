@@ -956,9 +956,18 @@ export async function reportGuide(payload: {
 }): Promise<boolean> {
   // One-tap, best-effort. /api/report records it in Supabase
   // `guide_reports` via the service-role key. Returns true on a 2xx ok.
+  // The reporter is identified by the session token, not by `userId`
+  // (the server ignores that field since 2026-12-20 — security scan).
   try {
-    const res = await postJSON<{ ok?: boolean }>("/api/report", payload);
-    return !!res?.ok;
+    const { authHeader } = await import("./authHeader");
+    const res = await fetch("/api/report", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", ...(await authHeader()) },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) return false;
+    const data = (await res.json().catch(() => null)) as { ok?: boolean } | null;
+    return !!data?.ok;
   } catch {
     return false;
   }
