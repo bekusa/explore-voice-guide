@@ -55,7 +55,7 @@ def scan():
                     "f": "%s/%s/%s" % (lang, c, n),
                     "can": can.group(1) if can else None,
                     "h1": html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else None,
-                    "noindex": bool(re.search(r'name="robots"[^>]*noindex', s)),
+                    "noindex": bool(re.search(r'name="(?:robots|googlebot)"[^>]*noindex', s)),  # googlebot: scripts/google-index.py
                 })
     return rows
 
