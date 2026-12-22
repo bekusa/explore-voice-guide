@@ -5,6 +5,7 @@ import { EmailVerificationBanner } from "@/components/EmailVerificationBanner";
 import { InlineAudioPanel } from "@/components/InlineAudioPanel";
 import { useIsNarrating } from "@/hooks/useNarration";
 import { useT } from "@/hooks/useT";
+import { AboutSection } from "@/components/LegalLine";
 
 /**
  * Mobile-first preview frame. On mobile screens fills viewport.
@@ -99,6 +100,8 @@ export function MobileFrame({
               the Profile (Settings) page as a single transparency note.
               hideAiFooter kept as a suppression override for safety. */}
           {showAiFooter && !hideAiFooter && <AiGeneratedFooter />}
+          {/* Profile (Settings) page only: "About" with the operator line (Beka 2026-12-22 — one place, not every page). */}
+          {showAiFooter && <AboutSection />}
         </div>
         {narrating && (
           <div
