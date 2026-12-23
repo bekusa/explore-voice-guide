@@ -133,6 +133,75 @@ export function clientInfo(): ClientInfo {
 }
 
 /**
+ * Google Analytics 4 — property "Lokali" (account lokaligeapp@gmail.com),
+ * web stream https://lokali.travel. Added 2026-12-23 at Beka's request.
+ *
+ * Website visitors only — never inside the iOS/Android app, whose store
+ * privacy answers do not list Google Analytics.
+ *
+ * Loaded from an effect after hydration (installGoogleAnalytics, called in
+ * routes/__root.tsx), never from <head>: scripts injected before hydration
+ * broke the homepage with React error #418 when PostHog did it.
+ *
+ * Page views: GA's own config hit for the entry page, then the stream's
+ * Enhanced measurement "page changes based on browser history events"
+ * covers SPA navigations — so no manual page_view here (it would double
+ * count). Product events reach GA through trackEvent() below as a second
+ * sink; Supabase usage_events stays the source the dashboard reads.
+ * The static /explore/ and Journal pages load the same ID from
+ * public/explore/assets/lk-ga.js.
+ */
+export const GA_MEASUREMENT_ID = "G-SWJ47EK49G";
+type GtagWindow = Window & { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
+let gaInstalled = false;
+export function installGoogleAnalytics(): void {
+  if (typeof window === "undefined" || gaInstalled) return;
+  gaInstalled = true;
+  try {
+    const info = clientInfo();
+    // Website only: not inside the iOS/Android app (Capacitor shell), so the
+    // App Store privacy label and Play Data safety answers stay as they are.
+    if (info.bot || info.app !== "web") return;
+    const w = window as GtagWindow;
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = function gtag() {
+      // gtag.js expects the `arguments` object itself, not an array copy.
+      // eslint-disable-next-line prefer-rest-params
+      w.dataLayer!.push(arguments);
+    };
+    w.gtag("js", new Date());
+    // No Google signals / ad personalisation: the Privacy Policy says usage
+    // data is not used for advertising.
+    w.gtag("config", GA_MEASUREMENT_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    document.body.appendChild(s);
+  } catch {
+    /* never throw from telemetry */
+  }
+}
+
+function gaEvent(event: string, properties?: Record<string, unknown>): void {
+  try {
+    const w = window as GtagWindow;
+    if (!gaInstalled || typeof w.gtag !== "function") return;
+    const params: Record<string, string | number | boolean> = {};
+    for (const [k, v] of Object.entries(properties ?? {})) {
+      if (typeof v === "string") params[k] = v.slice(0, 100);
+      else if (typeof v === "number" || typeof v === "boolean") params[k] = v;
+    }
+    const name = event.replace(/[^A-Za-z0-9_]/g, "_").replace(/^[^A-Za-z]+/, "").slice(0, 40);
+    if (name) w.gtag("event", name, params);
+  } catch {
+    /* never throw from telemetry */
+  }
+}
+
+/**
  * Track a product event into public.usage_events (Supabase), which powers
  * the North Star / activation cards on the Lokali dashboard and counts
  * uniques via the anon id.
@@ -151,6 +220,7 @@ export function trackEvent(
   userId?: string | null,
 ): void {
   if (typeof window === "undefined") return;
+  gaEvent(event, properties);
   try {
     void telemetryDb
       .from("usage_events")

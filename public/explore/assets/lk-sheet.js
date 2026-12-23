@@ -27,6 +27,32 @@
  * testing and skips tracking. Events go to usage_events: sheet_shown / sheet_expand /
  * sheet_click / sheet_close.
  */
+
+/* Google Analytics 4 (property "Lokali", web stream lokali.travel; added 2026-12-23).
+ * Every static page (/explore/, the Journal) already loads this file, so GA is loaded here once
+ * instead of editing pages. Same ID as src/lib/analytics.ts (the web app). Skipped for bots,
+ * inside the iOS/Android app, for ?lksheet=1 test views, and if gtag is already on the page. Card events below are also
+ * sent to GA (sheet_shown / sheet_expand / sheet_click / sheet_close). */
+var LK_GA_ID = "G-SWJ47EK49G";
+(function () {
+  try {
+    if (window.gtag || /[?&]lksheet=1/.test(location.search)) return;
+    if (/bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit/i.test(navigator.userAgent || "")) return;
+    // Website only: never inside the iOS/Android app (store privacy answers do not list GA).
+    var c = window.Capacitor;
+    try { if (c && (typeof c.getPlatform === "function" ? c.getPlatform() !== "web" : true)) return; } catch (e) { return; }
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    // No Google signals / ad personalisation (Privacy Policy: usage data is not used for advertising).
+    window.gtag("config", LK_GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + LK_GA_ID;
+    (document.head || document.documentElement).appendChild(s);
+  } catch (e) {}
+})();
+
 var LK_SHEET_SETTINGS = {
   enabled: true,
   showOn: { attraction: true, city: true, country: true, blog: true }, // blog = /blog.html and /blog/<post>.html
@@ -545,6 +571,13 @@ LK_SHEET_TEXT.zh = LK_SHEET_TEXT["zh-cn"];
       for (var k in extra || {}) p[k] = extra[k];
       fetch(SB, { method: "POST", keepalive: true, headers: { apikey: PK, Authorization: "Bearer " + PK, "Content-Type": "application/json", Prefer: "return=minimal" },
         body: JSON.stringify({ event: ev, anon_id: anon(), props: p }) });
+    } catch (e) {}
+    try {
+      if (typeof window.gtag === "function") {
+        var g = {};
+        for (var q in p) if (typeof p[q] === "string" || typeof p[q] === "number") g[q] = typeof p[q] === "string" ? p[q].slice(0, 100) : p[q];
+        window.gtag("event", ev, g);
+      }
     } catch (e) {}
   }
 

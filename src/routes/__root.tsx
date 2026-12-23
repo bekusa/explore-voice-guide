@@ -16,6 +16,7 @@ import {
   resetAnalytics,
   installPlayStoreClickTracking,
   installEngagementTracking,
+  installGoogleAnalytics,
 } from "@/lib/analytics";
 import { LANGUAGE_COUNT_LABEL } from "@/lib/languages";
 import { installClientErrorGuard } from "@/lib/clientErrorGuard";
@@ -374,6 +375,7 @@ function RootComponent() {
   useEffect(() => {
     installPlayStoreClickTracking();
     installEngagementTracking();
+    installGoogleAnalytics();
     logVisit();
     const unsubscribe = router.subscribe("onResolved", () => {
       logVisit();

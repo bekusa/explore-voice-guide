@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T04:59:00.260484+00:00",
+  "generated": "2026-12-23T05:03:34.765976+00:00",
   "feed": "https://app.trysoro.com/api/rss/40e3fcd6-ae58-4652-bf7f-5ad9d903f38f",
   "noindex": false,
   "pages": [
@@ -23,6 +23,8 @@
     "https://lokali.travel/blog/how-to-explore-louvre-independently.html",
     "https://lokali.travel/blog/how-to-hear-colosseum-history.html",
     "https://lokali.travel/blog/istanbul-historical-walking-route-one-day.html",
+    "https://lokali.travel/blog/istanbul-museum-day-plan.html",
+    "https://lokali.travel/blog/listen-colosseum-history-offline.html",
     "https://lokali.travel/blog/locally-narrated-walking-tours-app.html",
     "https://lokali.travel/blog/louvre-audio-guide-review.html",
     "https://lokali.travel/blog/louvre-visitor-route.html",
@@ -34,6 +36,7 @@
     "https://lokali.travel/blog/prado-audio-guide-free.html",
     "https://lokali.travel/blog/prado-self-guided-route-first-visit.html",
     "https://lokali.travel/blog/prague-castle-without-rushing-your-visit.html",
+    "https://lokali.travel/blog/rome-two-day-itinerary.html",
     "https://lokali.travel/blog/self-guided-sightseeing.html",
     "https://lokali.travel/blog/time-machine-history-travel-experience.html",
     "https://lokali.travel/blog/top-museums-worth-planning-a-trip-around.html",
@@ -42,6 +45,9 @@
     "https://lokali.travel/blog/which-museum-guides-are-free.html"
   ],
   "in_feed": [
+    "https://lokali.travel/blog/istanbul-museum-day-plan.html",
+    "https://lokali.travel/blog/listen-colosseum-history-offline.html",
+    "https://lokali.travel/blog/rome-two-day-itinerary.html",
     "https://lokali.travel/blog/best-free-guides-for-istanbul.html",
     "https://lokali.travel/blog/berlin-wall-history.html",
     "https://lokali.travel/blog/alhambra-palace-guide-calmer-visit.html",

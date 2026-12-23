@@ -34,8 +34,12 @@ export const LEGAL_UPDATED = "2026-11-29";
  * organization membership check needs the site's domain to be tied to
  * the legal entity. Both dates were bumped; the data practices that
  * the Privacy Policy describes did not change.
+ *
+ * 2026-12-23 (Beka): Google Analytics 4 added on the website (not inside
+ * the iOS/Android app). Usage data paragraph and the processor list now
+ * say so; Google signals and ad personalisation are off.
  */
-export const PRIVACY_UPDATED = "2026-11-29";
+export const PRIVACY_UPDATED = "2026-12-23";
 
 export const PRIVACY_EN = `# Privacy Policy
 
@@ -51,7 +55,7 @@ Lokali is operated by Bekus LLC, a limited liability company registered in Wyomi
 
 **Location.** We request location permission only when you tap the locate button on the Map page, and only while you use the app. Your coordinates are used on your device to centre the map and show nearby attractions. We do not send them to our servers and do not store them. The map images for that area are loaded from OpenStreetMap.
 
-**Usage data.** We record how the app is used: which pages are opened and actions such as playing a guide, together with the platform (website or app), operating system, browser and device type. Each record carries a random ID that the app creates on your device and, if you are signed in, your user ID. We use this only to understand and improve Lokali. It is not used for advertising and is not shared with anyone.
+**Usage data.** We record how the app is used: which pages are opened and actions such as playing a guide, together with the platform (website or app), operating system, browser and device type. Each record carries a random ID that the app creates on your device and, if you are signed in, your user ID. We use this only to understand and improve Lokali. On the website (not in the app) we also use Google Analytics, which receives the same kind of page and event data together with a cookie identifier and your approximate location derived from your IP address. Google signals and ad personalisation are turned off. Usage data is not used for advertising and is not shared with anyone else.
 
 **Error reports.** When something in the app fails, it sends us a technical report: the page, the error message, the app version and, if a search failed, the search text. Error reports do not include your name, email address or user ID.
 
@@ -74,6 +78,7 @@ Lokali uses these processors to deliver the service. Each is bound by their own 
 - **OpenStreetMap** (map images): https://osmfoundation.org/wiki/Privacy_Policy
 - **Apple** (Sign in with Apple): https://www.apple.com/legal/privacy/
 - **Cloudflare** (hosting, CDN): https://www.cloudflare.com/privacypolicy/
+- **Google Analytics** (website statistics, website only): https://policies.google.com/privacy
 
 We send only the data each service needs to perform its function. We do not give third parties bulk access to your data.
 
@@ -117,7 +122,7 @@ Lokali-ის ოპერატორია Bekus LLC — აშშ-ის ვ�
 
 **მდებარეობა.** მდებარეობის ნებართვას ვითხოვთ მხოლოდ მაშინ, როცა რუკის გვერდზე Locate ღილაკს დააჭერთ, და მხოლოდ აპის გამოყენების დროს. კოორდინატები თქვენს მოწყობილობაზე გამოიყენება რუკის ცენტრირებისა და ახლომდებარე ღირშესანიშნაობების საჩვენებლად. ჩვენს სერვერებზე არ იგზავნება და არ ვინახავთ. ამ ადგილის რუკის სურათები OpenStreetMap-იდან იტვირთება.
 
-**გამოყენების მონაცემები.** ვინიშნავთ, როგორ გამოიყენება აპი: რომელი გვერდები იხსნება და მოქმედებებს, მაგალითად გიდის მოსმენას, ასევე პლატფორმას (საიტი თუ აპი), ოპერაციულ სისტემას, ბრაუზერსა და მოწყობილობის ტიპს. ყოველ ჩანაწერს ახლავს შემთხვევითი ID, რომელსაც აპი თქვენს მოწყობილობაზე ქმნის, და, თუ ანგარიშით ხართ შესული, თქვენი user ID. ამას მხოლოდ Lokali-ის გასაუმჯობესებლად ვიყენებთ. რეკლამისთვის არ გამოიყენება და არავის ვუზიარებთ.
+**გამოყენების მონაცემები.** ვინიშნავთ, როგორ გამოიყენება აპი: რომელი გვერდები იხსნება და მოქმედებებს, მაგალითად გიდის მოსმენას, ასევე პლატფორმას (საიტი თუ აპი), ოპერაციულ სისტემას, ბრაუზერსა და მოწყობილობის ტიპს. ყოველ ჩანაწერს ახლავს შემთხვევითი ID, რომელსაც აპი თქვენს მოწყობილობაზე ქმნის, და, თუ ანგარიშით ხართ შესული, თქვენი user ID. ამას მხოლოდ Lokali-ის გასაუმჯობესებლად ვიყენებთ. საიტზე (აპში არა) ასევე ვიყენებთ Google Analytics-ს, რომელიც იმავე ტიპის მონაცემებს იღებს გვერდებისა და მოქმედებების შესახებ, cookie-იდენტიფიკატორთან და IP მისამართიდან განსაზღვრულ მიახლოებით მდებარეობასთან ერთად. Google signals და რეკლამის პერსონალიზაცია გამორთულია. გამოყენების მონაცემები რეკლამისთვის არ გამოიყენება და სხვას არავის ვუზიარებთ.
 
 **შეცდომების ანგარიშები.** როცა აპში რამე ვერ მუშაობს, ის გვიგზავნის ტექნიკურ ანგარიშს: გვერდს, შეცდომის ტექსტს, აპის ვერსიას და, თუ ძებნა ჩავარდა, საძიებო ტექსტს. ამ ანგარიშში თქვენი სახელი, ელ.ფოსტა ან user ID არ შედის.
 
@@ -140,6 +145,7 @@ Lokali იყენებს ამ პროცესორებს:
 - **OpenStreetMap** (რუკის სურათები): https://osmfoundation.org/wiki/Privacy_Policy
 - **Apple** (Sign in with Apple): https://www.apple.com/legal/privacy/
 - **Cloudflare** (hosting, CDN): https://www.cloudflare.com/privacypolicy/
+- **Google Analytics** (საიტის სტატისტიკა, მხოლოდ საიტზე): https://policies.google.com/privacy
 
 თითოეულ სერვისს მხოლოდ აუცილებელ მონაცემებს ვუგზავნით. ნაყარი წვდომა მათ არ აქვთ.
 
