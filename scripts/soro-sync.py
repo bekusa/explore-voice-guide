@@ -121,6 +121,39 @@ def fetch(url):
         return r.read()
 
 
+# ------------------------------------------------------------------- images
+
+IMG_DIR = os.path.join(BLOG, "img")
+
+
+def local_image(slug_, url):
+    """Serve hero images from our own domain (2026-12-23). They used to point
+    at Soro's storage and would break if the Soro account were closed.
+    public/blog/img/<slug>.webp wins if it exists; otherwise download it once.
+    If the download fails the article still works, with a warning."""
+    if not url or url == FALLBACK_IMG or url.startswith(SITE):
+        return url
+    path = os.path.join(IMG_DIR, slug_ + ".webp")
+    own = f"{SITE}/blog/img/{slug_}.webp"
+    if os.path.exists(path):
+        return own
+    if DRY:
+        return url
+    try:
+        data = fetch(url)
+        if data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+            raise ValueError("not a WebP file")
+        os.makedirs(IMG_DIR, exist_ok=True)
+        with open(path + ".tmp", "wb") as fh:
+            fh.write(data)
+        os.replace(path + ".tmp", path)
+        return own
+    except Exception as e:
+        print(f"soro-sync: WARNING image not copied for {slug_} ({e}); it still "
+              f"loads from {url} - save it as public/blog/img/{slug_}.webp")
+        return url
+
+
 # ------------------------------------------------------------- sanitisation
 
 ALLOWED = {
@@ -552,6 +585,7 @@ def main():
     css = shared_css()
     written = []
     for it in items:
+        it["image"] = local_image(it["slug"], it["image"])
         path = os.path.join(BLOG, it["slug"] + ".html")
         page = article_html(it, css)
         if "</html>" not in page[-20:]:
