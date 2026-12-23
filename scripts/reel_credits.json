@@ -1,0 +1,120 @@
+{
+ "about": "Photo credits per reel. Add an entry before a reel is posted, then run scripts/make_credits.py.",
+ "reels": [
+  {
+   "title": "Pantheon, Rome",
+   "photos": [
+    {
+     "file": "20190406-DSC5193 Panteon.jpg",
+     "author": "Jfabrix101",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Pantheon (Roma) - Front (cropped) Inscriptions.jpg",
+     "author": "NikonZ7II",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Pantheon (J).jpg",
+     "author": "ParsonsPhotographyNL",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Rome (Italy, October 2019) - 275 (50589571796).jpg",
+     "author": "Bruno Rijsman",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Pantheon (Rome) - Dome interior.jpg",
+     "author": "Livioandronico2013",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg",
+     "author": "Giovanni Paolo Panini (painting)",
+     "license": "Public domain"
+    },
+    {
+     "file": "Rome-Pantheon.jpg",
+     "author": "Mohammad Reza Domiri Ganji",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "title": "Sulphur baths, Tbilisi",
+   "photos": [
+    {
+     "file": "Fortress and Old Town of Tbilisi at dusk, Tbilisi, Georgia.jpg",
+     "author": "LeontinaVarlamonva",
+     "license": "CC0"
+    },
+    {
+     "file": "Architecture of Tbilisi, Part II - TbilisiArchitecture8034.jpg",
+     "author": "lumoplank",
+     "license": "CC0"
+    },
+    {
+     "file": "View of Tiflis from Seid-Abaz, Ivan Aivazovsky.jpg",
+     "author": "Ivan Aivazovsky (painting)",
+     "license": "Public domain"
+    },
+    {
+     "file": "Vista de Tiflis, Georgia, 2016-09-29, DD 46.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "2014 Tbilisi, Łaźnie siarkowe w Abanotubani (20).jpg",
+     "author": "Marcin Konsek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "2014 Tbilisi, Łaźnie siarkowe w Abanotubani (04).jpg",
+     "author": "Marcin Konsek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "2014 Tbilisi, Łaźnie siarkowe w Abanotubani (22).jpg",
+     "author": "Marcin Konsek",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "title": "Leaning Tower of Pisa",
+   "photos": [
+    {
+     "file": "The Leaning Tower of Pisa SB.jpeg",
+     "author": "Saffron Blaze",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Italy - Pisa - Leaning Tower.jpg",
+     "author": "Arne Müseler / arne-mueseler.com",
+     "license": "CC BY-SA 3.0 DE"
+    },
+    {
+     "file": "Pisa. Torre 02.JPG",
+     "author": "Miguel Hermoso Cuesta",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Italy - Pisa - Cathedral Square.jpg",
+     "author": "Arne Müseler / arne-mueseler.com",
+     "license": "CC BY-SA 3.0 DE"
+    },
+    {
+     "file": "Torre di Pisa - panoramio (18).jpg",
+     "author": "kajikawa",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Pisa schiefer turm gewichte 1998 01.jpg",
+     "author": "Rolf Gebhardt",
+     "license": "CC BY-SA 3.0"
+    }
+   ]
+  }
+ ]
+}

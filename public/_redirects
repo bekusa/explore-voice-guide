@@ -173,3 +173,7 @@
 #    home is a flat file at /blog.html. Articles are flat already.
 /blog/ /blog.html 301
 /blog /blog.html 301
+
+# 4) Photo credits of the reels: short address used in the captions
+/credits /about/photo-credits.html 302
+/credits/ /about/photo-credits.html 302
