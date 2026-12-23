@@ -137,10 +137,10 @@ export const Route = createFileRoute("/api/trip-share")({
           headers: {
             "Content-Type": "application/json",
             "Access-Control-Allow-Origin": "*",
-            // Short CDN cache — enough to absorb a link going around
-            // a group chat, short enough that unsharing propagates
-            // within a minute.
-            "Cache-Control": "public, max-age=60",
+            // No caching: unsharing must take effect immediately
+            // (Beka 2026-12-23, Lovable security scan — a 60 s public
+            // cache kept a withdrawn trip visible for up to a minute).
+            "Cache-Control": "no-store",
           },
         });
       },
