@@ -29,6 +29,10 @@ One line per decision: date · who · decision · what it replaces/affects. Newe
 - 2026-11-07 · Beka · tools to connect: Lovable, Search Console, Bing, etc. OpenRush connected on 2026-11-07 (no owned data yet). · new.
 - 2026-11-07 · Claude (proposal, pending Beka) · skills import from original repos only (AgriciDaniel/claude-seo; 11 skills from coreyhaines31/marketingskills), pinned and verifier-reviewed; nothing from aitmpl.com. · awaiting ONBOARDING.
 
+## 2026-12-23 (Google recovery)
+
+- 2026-12-23 · Beka · approved closing 36,668 /explore/ pages to Google (googlebot noindex) and keeping 1,180 English ones open, after Google stopped showing the domain on 2026-11-27. One-off exception to the 5% weekly cap (RULES §3); the cap stands for later batches. · scripts/google-keep.json + scripts/google-index.py; project doc claude/google-recovery-2026-12-23.md.
+
 ## Standing approvals (to be filled in ONBOARDING)
 
 (empty — see AGENT.md ONBOARDING QUESTIONS 1-12)
