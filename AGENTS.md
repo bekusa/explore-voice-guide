@@ -1,3 +1,3 @@
 # Build architecture
 
-- Stage only retained public files in the build-only Nitro module after asset defaults resolve, preserving canonical pages and committed source; use bounded hard-link/copy work rather than thousands of per-file glob ignores to avoid quadratic scans. Nitro is the sole public copier and checks the final output-file budget.
+- Nitro copies public/ unchanged (Vite's own public copy stays off); a build-only Nitro module then deletes byte-identical Explore `<slug>/index.html` twins from the built output in the `compiled` hook and checks the output-file budget. Never stage public/ into a temp folder or generate per-file glob ignores: both made the hosted build time out.
