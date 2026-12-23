@@ -2,7 +2,7 @@ import { test, expect } from "bun:test";
 import { mkdtemp, mkdir, writeFile, readFile, readdir, rm } from "node:fs/promises";
 import path from "node:path";
 import os from "node:os";
-import { MAX_PUBLIC_FILES, planPublicAssets, publishAssetsPlugin } from "./publish-assets";
+import { MAX_PUBLIC_FILES, planPublicAssets, publishAssetsPlugin, stagePublicAssets } from "./publish-assets";
 import { createNitro, copyPublicAssets } from "nitro/builder";
 
 test("exclude only byte-identical Explore folder twins and preserve sources", async () => {
@@ -30,6 +30,8 @@ test("exclude only byte-identical Explore folder twins and preserve sources", as
     expect(plan.scanned).toBe(11);
     expect(plan.retained).toBe(10);
     expect(plan.ignored).toEqual(["explore/en/rome/trevi/index.html"]);
+    expect(plan.files).not.toContain("explore/en/rome/trevi/index.html");
+    expect(plan.files).toContain("explore/en/rome/different/index.html");
     for (const [name, content] of Object.entries(files)) {
       expect(await readFile(path.join(root, name), "utf8")).toBe(content);
     }
@@ -60,6 +62,9 @@ test("Nitro's initialized copier excludes twins even when the Vite config return
     output: { dir: path.join(root, "out"), publicDir: path.join(root, "out/public"), serverDir: path.join(root, "out/server") },
   }, { dotenv: false });
   try {
+    const staged = nitro.options.publicAssets.find((asset) => asset.dir !== publicDir && asset.dir.includes("lokali-publish-public-"));
+    expect(staged).toBeDefined();
+    expect(staged?.ignore ?? []).toEqual([]);
     await copyPublicAssets(nitro);
     const output = await readdir(nitro.options.output.publicDir, { recursive: true });
     expect(output).toContain("explore/en/rome/trevi.html");
@@ -72,3 +77,27 @@ test("Nitro's initialized copier excludes twins even when the Vite config return
     await rm(root, { recursive: true, force: true });
   }
 });
+
+test("stage thousands of twins without generating per-file glob ignores", async () => {
+  const root = await mkdtemp(path.join(os.tmpdir(), "lokali-many-twins-"));
+  let stagedDir: string | undefined;
+  try {
+    for (let i = 0; i < 1500; i++) {
+      const directory = path.join(root, "explore/en/city", `place-${i}`);
+      await mkdir(directory, { recursive: true });
+      await writeFile(directory + ".html", `place ${i}`);
+      await writeFile(path.join(directory, "index.html"), `place ${i}`);
+    }
+    const staged = await stagePublicAssets(root);
+    stagedDir = staged.dir;
+    expect(staged.retained).toBe(1500);
+    expect(staged.ignored).toHaveLength(1500);
+    const files = await readdir(staged.dir, { recursive: true });
+    expect(files.filter((file) => file.endsWith(".html"))).toHaveLength(1500);
+    expect(files.some((file) => file.endsWith("index.html"))).toBe(false);
+    expect(await readFile(path.join(root, "explore/en/city/place-1499/index.html"), "utf8")).toBe("place 1499");
+  } finally {
+    if (stagedDir) await rm(stagedDir, { recursive: true, force: true });
+    await rm(root, { recursive: true, force: true });
+  }
+}, 20_000);
