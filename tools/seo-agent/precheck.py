@@ -42,7 +42,7 @@ RE_CANONICAL = re.compile(r"<link\b[^>]*\brel=[\"']canonical[\"'][^>]*>", re.I)
 RE_HREF = re.compile(r"\bhref=[\"']([^\"']+)[\"']", re.I)
 RE_ALTERNATE = re.compile(r"<link\b[^>]*\brel=[\"']alternate[\"'][^>]*>", re.I)
 RE_HREFLANG = re.compile(r"\bhreflang=[\"']([^\"']+)[\"']", re.I)
-RE_ROBOTS_META = re.compile(r"<meta\b[^>]*\bname=[\"']robots[\"'][^>]*>", re.I)
+RE_ROBOTS_META = re.compile(r"<meta\b[^>]*\bname=[\"'](?:robots|googlebot)[\"'][^>]*>", re.I)  # googlebot: scripts/google-index.py
 RE_CONTENT = re.compile(r"\bcontent=[\"']([^\"']*)[\"']", re.I)
 RE_JSONLD = re.compile(r"<script\b[^>]*type=[\"']application/ld\+json[\"'][^>]*>(.*?)</script>", re.I | re.S)
 RE_TITLE = re.compile(r"<title>(.*?)</title>", re.I | re.S)

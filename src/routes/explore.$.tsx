@@ -1,4 +1,4 @@
-import { createFileRoute, redirect } from "@tanstack/react-router";
+import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 
 /**
  * /explore/* legacy-path redirects.
@@ -257,7 +257,10 @@ export const Route = createFileRoute("/explore/$")({
     }
 
     const target = "/explore/" + p + ".html";
-    if (target === incoming) return; // nothing to do - let it 404 honestly
+    // No such page. Returning here matched this route with nothing to render, so the
+    // server sent the app shell with 200 and the home page's title: a soft 404 on every
+    // missing /explore/ URL (measured 2026-12-23). notFound() makes it a real 404.
+    if (target === incoming) throw notFound();
     throw redirect({ href: target, statusCode: 301 });
   },
 });
