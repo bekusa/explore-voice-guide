@@ -214,3 +214,12 @@ places carry no photo (cities and countries keep theirs; lk-home.js shows a pin 
 the English list had passed 10 MB; it is ~4 MB now and is only fetched when the search box gets focus.
 The home pages were rebuilt from the scan caches plus a scan of the wave-3 pages (the new pages and hubs are
 in search, Near me and the A–Z even though they are held out of the sitemap).
+
+## Social links in the footer (2026-12-24)
+
+Every static page (/explore/, the Explore home pages, the Journal) gets a row of social icons
+(Facebook, Instagram, TikTok, Pinterest, YouTube) appended to its `<footer>` by
+`public/explore/assets/lk-sheet.js` (`LK_SOCIAL`, top of the file). No page HTML contains it, so
+no regeneration is needed to change it. Grey icons, brand colour on hover; "Follow Lokali" label on
+English pages only. The same list lives in `src/components/SocialLinks.tsx` (Profile → About) and in
+the Organization `sameAs` in `src/routes/index.tsx` — keep all three in sync.

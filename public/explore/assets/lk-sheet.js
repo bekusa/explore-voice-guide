@@ -53,6 +53,44 @@ var LK_GA_ID = "G-SWJ47EK49G";
   } catch (e) {}
 })();
 
+/* Social pages (Beka 2026-12-24): a row of icons added to the page's <footer> on every static
+ * page (/explore/, Explore home pages, the Journal). Grey icons that take their brand colour on
+ * hover. Same list as src/components/SocialLinks.tsx (Profile page) — keep the two in sync.
+ * To change a link or the order, edit LK_SOCIAL; to remove the row everywhere, empty it. */
+var LK_SOCIAL = [
+  ["Facebook", "https://www.facebook.com/profile.php?id=61594728502493", "#1877F2", "M13.5 8.5V6.8c0-.8.5-1.3 1.3-1.3h1.7V2.3h-2.6c-2.8 0-4.4 1.8-4.4 4.6v1.6H7v3.3h2.5V22h4V11.8h2.8l.5-3.3h-3.3z"],
+  ["Instagram", "https://www.instagram.com/lokali.travel", "#E4405F", "M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2zm0 7.9A3.1 3.1 0 1 1 12 8.9a3.1 3.1 0 0 1 0 6.2zM17.1 5.7a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM16.3 2H7.7A5.7 5.7 0 0 0 2 7.7v8.6A5.7 5.7 0 0 0 7.7 22h8.6a5.7 5.7 0 0 0 5.7-5.7V7.7A5.7 5.7 0 0 0 16.3 2zm4 14.3a4 4 0 0 1-4 4H7.7a4 4 0 0 1-4-4V7.7a4 4 0 0 1 4-4h8.6a4 4 0 0 1 4 4z"],
+  ["TikTok", "https://www.tiktok.com/@lokali.travel", "#25F4EE", "M16.6 2h-3.4v13.4c0 1.4-1.1 2.5-2.4 2.5a2.4 2.4 0 0 1-2.4-2.4c0-1.6 1.6-2.7 3.1-2.3V9.8c-3.4-.4-6.4 2.2-6.5 5.6 0 3.2 2.4 5.8 5.5 5.9 3.3.1 6.1-2.5 6.1-5.9V8.8a7 7 0 0 0 4 1.3V6.8c-2.2-.3-3.6-1.7-4-4.8z"],
+  ["Pinterest", "https://www.pinterest.com/lokaligeapp/", "#E60023", "M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.6 1.9-2.6.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.5-.3 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.5-4.4-3.1 0-4.9 2.3-4.9 4.7 0 .9.4 1.9.8 2.5l.1.3-.3 1.2c0 .2-.2.3-.4.2-1.4-.6-2.2-2.6-2.2-4.2 0-3.4 2.5-6.6 7.2-6.6 3.8 0 6.7 2.7 6.7 6.3 0 3.7-2.3 6.7-5.6 6.7-1.1 0-2.1-.6-2.5-1.2l-.7 2.6c-.2.9-.9 2.1-1.4 2.8A10 10 0 1 0 12 2z"],
+  ["YouTube", "https://www.youtube.com/@Lokali.Travel", "#FF0000", "M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"]
+];
+(function () {
+  function addSocial() {
+    try {
+      if (!LK_SOCIAL.length || document.querySelector(".lk-social")) return;
+      var fs = document.getElementsByTagName("footer"), f = fs[fs.length - 1];
+      if (!f) return;
+      var st = document.createElement("style");
+      st.textContent = ".lk-follow{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:#a99c8e;margin-top:16px;line-height:1.4}" +
+        ".lk-social{display:flex;justify-content:center;gap:10px;margin:12px 0 2px;flex-wrap:wrap;line-height:1}" +
+        ".lk-social a{width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid #352c25;color:#a99c8e;transition:color .15s,border-color .15s,background-color .15s}" +
+        ".lk-social a:hover,.lk-social a:focus-visible{color:var(--b);border-color:var(--b);outline:none}" +
+        ".lk-social svg{width:18px;height:18px;fill:currentColor;display:block}" +
+        "@media (prefers-reduced-motion:reduce){.lk-social a{transition:none}}";
+      document.head.appendChild(st);
+      var en = /^en\b/i.test(document.documentElement.lang || "en");
+      var h = (en ? '<div class="lk-follow">Follow Lokali</div>' : "") + '<div class="lk-social">';
+      for (var i = 0; i < LK_SOCIAL.length; i++) {
+        var s = LK_SOCIAL[i];
+        h += '<a href="' + s[1] + '" target="_blank" rel="me noopener noreferrer" aria-label="Lokali on ' + s[0] + '" title="' + s[0] +
+          '" style="--b:' + s[2] + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + s[3] + '"/></svg></a>';
+      }
+      f.insertAdjacentHTML("beforeend", h + "</div>");
+    } catch (e) {}
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addSocial); else addSocial();
+})();
+
 var LK_SHEET_SETTINGS = {
   enabled: true,
   showOn: { attraction: true, city: true, country: true, blog: true }, // blog = /blog.html and /blog/<post>.html

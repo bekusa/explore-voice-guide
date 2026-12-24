@@ -1,3 +1,5 @@
+import { SocialLinks } from "@/components/SocialLinks";
+
 /**
  * Operator line (Beka 2026-12-22, for Apple's review of the site). Plain
  * text rendered in the server HTML of every page — no script needed to
@@ -19,6 +21,7 @@ export function AboutSection() {
         About
       </h2>
       <p className="mt-2 text-sm text-muted-foreground">{LEGAL_LINE}</p>
+      <SocialLinks className="mt-3" />
     </section>
   );
 }

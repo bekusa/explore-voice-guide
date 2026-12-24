@@ -93,6 +93,9 @@ const ORG_JSON_LD = {
         APP_STORE_URL,
         "https://www.facebook.com/profile.php?id=61594728502493",
         "https://www.instagram.com/lokali.travel",
+        "https://www.tiktok.com/@lokali.travel",
+        "https://www.pinterest.com/lokaligeapp/",
+        "https://www.youtube.com/@Lokali.Travel",
       ],
     },
     {
