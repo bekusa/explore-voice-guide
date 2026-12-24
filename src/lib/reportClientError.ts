@@ -156,10 +156,23 @@ function watchForHuman(): void {
  * our own /assets chunks it is never a blank page. Dropped outright. */
 const FONT_HOST = /(^|\.)fonts\.(googleapis|gstatic)\.com$/i;
 
+/* Beka 2026-12-25: Google Analytics (added 2026-12-23) brought ~50
+ * "Failed to load script" rows a day — ad blockers and crawlers refuse
+ * gtag.js. The page does not need it. Dropped outright. */
+const ANALYTICS_HOST = /(^|\.)(googletagmanager|google-analytics)\.com$/i;
+
+/** A <link> to one of our .js chunks is only a preload hint: when the code
+ * is really needed and missing, the import itself fails and is reported as
+ * a js error. So a failed hint is treated like an image (held until a
+ * person touches the page). Stylesheet links are still sent at once. */
+function isPreloadHint(report: ClientErrorReport, message: string): boolean {
+  return /^Failed to load link\b/.test(message) && /\.js(\?|$)/.test(report.source ?? "");
+}
+
 function holdOrDropImage(report: ClientErrorReport, message: string): boolean {
   const host = hostOf(report.source);
-  if (host && FONT_HOST.test(host)) return true;
-  if (!/^Failed to load img\b/.test(message)) return false;
+  if (host && (FONT_HOST.test(host) || ANALYTICS_HOST.test(host))) return true;
+  if (!/^Failed to load img\b/.test(message) && !isPreloadHint(report, message)) return false;
   if (host && TILE_HOST.test(host)) return true;
   if (isAutomated()) return true;
   if (humanSeen) return false;

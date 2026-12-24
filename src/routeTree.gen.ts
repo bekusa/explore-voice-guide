@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BlogRouteImport } from './routes/blog'
+import { Route as CreditsRouteImport } from './routes/credits'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
 import { Route as DestinationsRouteImport } from './routes/destinations'
 import { Route as LanguageRouteImport } from './routes/language'
@@ -72,6 +73,11 @@ const AuthRoute = AuthRouteImport.update({
 const BlogRoute = BlogRouteImport.update({
   id: '/blog',
   path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CreditsRoute = CreditsRouteImport.update({
+  id: '/credits',
+  path: '/credits',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DeleteAccountRoute = DeleteAccountRouteImport.update({
@@ -280,6 +286,7 @@ export interface FileRoutesByFullPath {
   '/app': typeof AppRoute
   '/auth': typeof AuthRouteWithChildren
   '/blog': typeof BlogRoute
+  '/credits': typeof CreditsRoute
   '/delete-account': typeof DeleteAccountRoute
   '/destinations': typeof DestinationsRouteWithChildren
   '/language': typeof LanguageRoute
@@ -326,6 +333,7 @@ export interface FileRoutesByTo {
   '/app': typeof AppRoute
   '/auth': typeof AuthRouteWithChildren
   '/blog': typeof BlogRoute
+  '/credits': typeof CreditsRoute
   '/delete-account': typeof DeleteAccountRoute
   '/destinations': typeof DestinationsRouteWithChildren
   '/language': typeof LanguageRoute
@@ -373,6 +381,7 @@ export interface FileRoutesById {
   '/app': typeof AppRoute
   '/auth': typeof AuthRouteWithChildren
   '/blog': typeof BlogRoute
+  '/credits': typeof CreditsRoute
   '/delete-account': typeof DeleteAccountRoute
   '/destinations': typeof DestinationsRouteWithChildren
   '/language': typeof LanguageRoute
@@ -421,6 +430,7 @@ export interface FileRouteTypes {
     | '/app'
     | '/auth'
     | '/blog'
+    | '/credits'
     | '/delete-account'
     | '/destinations'
     | '/language'
@@ -467,6 +477,7 @@ export interface FileRouteTypes {
     | '/app'
     | '/auth'
     | '/blog'
+    | '/credits'
     | '/delete-account'
     | '/destinations'
     | '/language'
@@ -513,6 +524,7 @@ export interface FileRouteTypes {
     | '/app'
     | '/auth'
     | '/blog'
+    | '/credits'
     | '/delete-account'
     | '/destinations'
     | '/language'
@@ -560,6 +572,7 @@ export interface RootRouteChildren {
   AppRoute: typeof AppRoute
   AuthRoute: typeof AuthRouteWithChildren
   BlogRoute: typeof BlogRoute
+  CreditsRoute: typeof CreditsRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
   DestinationsRoute: typeof DestinationsRouteWithChildren
   LanguageRoute: typeof LanguageRoute
@@ -627,6 +640,13 @@ declare module '@tanstack/react-router' {
       path: '/blog'
       fullPath: '/blog'
       preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/credits': {
+      id: '/credits'
+      path: '/credits'
+      fullPath: '/credits'
+      preLoaderRoute: typeof CreditsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/delete-account': {
@@ -941,6 +961,7 @@ const rootRouteChildren: RootRouteChildren = {
   AppRoute: AppRoute,
   AuthRoute: AuthRouteWithChildren,
   BlogRoute: BlogRoute,
+  CreditsRoute: CreditsRoute,
   DeleteAccountRoute: DeleteAccountRoute,
   DestinationsRoute: DestinationsRouteWithChildren,
   LanguageRoute: LanguageRoute,

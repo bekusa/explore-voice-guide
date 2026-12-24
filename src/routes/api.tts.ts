@@ -8,7 +8,7 @@ import {
   uploadToAzureBlob,
 } from "@/lib/azureBlob.server";
 import { classifyStatus, describeThrown, logError } from "@/lib/errorLog.server";
-import { requestUserId } from "@/lib/requestUser.server";
+import { isHealthCheckAudio, requestUserId } from "@/lib/requestUser.server";
 import { PREVIEW_PHRASES } from "@/lib/languages";
 
 /**
@@ -111,17 +111,22 @@ export const Route = createFileRoute("/api/tts")({
           return corsJson({ error: "missing voice" }, { status: 400 });
         }
 
-        // ─── 0. Signed-in users only (voice samples excepted) ─────
-        if (!SAMPLE_PHRASES.has(meta.text.trim()) && !(await requestUserId(request))) {
-          return corsJson({ reason: "signin" }, { status: 401 });
-        }
-
         // SHA-1 over the canonicalised (voice|language|text) tuple so
         // re-orderings of body keys never produce a different cache
         // key for what's logically the same synthesis request.
         const cacheKey = await sha1Hex(
           `${meta.voice}|${meta.language ?? ""}|${meta.text}`,
         );
+
+        // ─── 0. Signed-in users only (voice samples and our own
+        //        registered health test excepted) ─────────────────
+        if (
+          !SAMPLE_PHRASES.has(meta.text.trim()) &&
+          !(await requestUserId(request)) &&
+          !(await isHealthCheckAudio(cacheKey))
+        ) {
+          return corsJson({ reason: "signin" }, { status: 401 });
+        }
 
         // ─── 1. Cache hit → 302 redirect ─────────────────────────
         const cachedUrl = await getCachedAudio(cacheKey);
