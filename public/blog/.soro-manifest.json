@@ -1,9 +1,10 @@
 {
-  "generated": "2026-12-23T05:03:34.765976+00:00",
+  "generated": "2026-12-25T05:05:39.351142+00:00",
   "feed": "https://app.trysoro.com/api/rss/40e3fcd6-ae58-4652-bf7f-5ad9d903f38f",
   "noindex": false,
   "pages": [
     "https://lokali.travel/blog/alhambra-palace-guide-calmer-visit.html",
+    "https://lokali.travel/blog/angkor-wat-temples-route.html",
     "https://lokali.travel/blog/architecture-audio-tour-for-travelers.html",
     "https://lokali.travel/blog/are-city-audio-guides-free.html",
     "https://lokali.travel/blog/audio-guide-for-famous-landmarks.html",
@@ -45,6 +46,7 @@
     "https://lokali.travel/blog/which-museum-guides-are-free.html"
   ],
   "in_feed": [
+    "https://lokali.travel/blog/angkor-wat-temples-route.html",
     "https://lokali.travel/blog/istanbul-museum-day-plan.html",
     "https://lokali.travel/blog/listen-colosseum-history-offline.html",
     "https://lokali.travel/blog/rome-two-day-itinerary.html",
