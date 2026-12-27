@@ -592,6 +592,7 @@ export const UZ: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "Tinglash uchun kiring",
   "auth.listenSignInDesc":
     "Ovozli hikoya kirgan tinglovchilar uchun. Davom etish uchun bosing — Mehmon rejimi ham ishlaydi.",
+  "auth.createSignInTitle": "Kiring, biz uni siz uchun tayyorlaymiz",
   "auth.listenSignInCta": "Kirish",
   "auth.saveSignInTitle": "Saqlash uchun kiring",
   "auth.saveSignInDesc":

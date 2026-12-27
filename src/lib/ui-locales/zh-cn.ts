@@ -559,6 +559,7 @@ export const ZH_CN: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "你保存的内容在此设备上。添加邮箱 + 密码即可随处同步。",
   "auth.listenSignInTitle": "登录以收听",
   "auth.listenSignInDesc": "音频解说面向已登录的听众。点按继续——访客模式同样可用。",
+  "auth.createSignInTitle": "登录后，我们会为您生成",
   "auth.listenSignInCta": "登录",
   "auth.saveSignInTitle": "登录以保存",
   "auth.saveSignInDesc": "登录（或以访客身份继续），让你保存的导览关联到账户。",

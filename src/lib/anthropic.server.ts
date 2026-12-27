@@ -179,6 +179,8 @@ export type ClaudeCallOpts = {
   temperature?: number;
   /** Optional call label (e.g. "attractions", "guide") recorded in api_logs telemetry. */
   label?: string;
+  /** Was this triggered by a signed-in user? Picks the daily limit; omit when the route does not check. */
+  signedIn?: boolean;
 };
 
 /**
@@ -203,42 +205,46 @@ const FALLBACK_MODEL = "claude-sonnet-4-6";
 /**
  * Daily ceiling per call label — the cost circuit breaker. Beka
  * 2026-12-20, Lovable security scan (critical): the public routes that
- * write with Claude (/api/attractions, /api/museum-highlights,
- * /api/time-machine, /api/classify-query, /api/guide) work without an
- * account — that is the product: anyone can search and browse — so
- * anyone could also script them and run up the bill (one unapproved
- * bulk run once cost about $1,500). Each label may make at most this
- * many Claude calls in any rolling 24 hours, counted in api_logs. The
- * numbers sit far above real use (14-day peaks per day: guide 223,
- * attractions 74, guide-alias 326, unlabelled ~90), so people never
- * notice; a script hits the wall within hours, and the dashboard shows
- * a "budget" row when it does.
+ * write with Claude work without an account, so anyone could script
+ * them and run up the bill (one unapproved bulk run once cost about
+ * $1,500).
+ *
+ * 2026-12-27: the numbers moved to the `ai_daily_limits` table, split by
+ * guest / signed-in ("კიბატონო შევზღუდოთ"), after crawlers used up the
+ * month's Anthropic budget. `ai_budget()` returns the calls used in the
+ * last 24 h and the ceiling for this caller; the same table feeds the
+ * dashboard's 50 % / 80 % warning (private.budget_eval).
  */
-const DAILY_CALL_LIMITS: Record<string, number> = {
-  guide: 800,
-  attractions: 400,
-  "guide-alias": 2000,
-  "museum-highlights": 100,
-  "time-machine": 100,
-};
-/** Unlabelled calls (search classification, name normalising) and any new label. */
-const DEFAULT_DAILY_CALL_LIMIT = 2000;
-const BUDGET_LOG_EVERY_MS = 10 * 60 * 1000;
+const BUDGET_LOG_EVERY_MS = 60 * 60 * 1000;
 const lastBudgetLog = new Map<string, number>();
 
-/** True when this label has used up its 24-hour allowance. Fails open. */
-async function overDailyBudget(label: string | null): Promise<number | null> {
-  const limit = (label && DAILY_CALL_LIMITS[label]) || DEFAULT_DAILY_CALL_LIMIT;
+/** Thrown when the caller's daily allowance is used up. */
+export class DailyLimitError extends Error {
+  constructor(
+    readonly label: string,
+    readonly limit: number,
+    readonly audience: string,
+  ) {
+    super(`[budget] daily limit reached for ${label}/${audience} (${limit}/24h)`);
+    this.name = "DailyLimitError";
+  }
+}
+
+/** The limit that has been reached, or null. Fails open. */
+async function overDailyBudget(
+  label: string | null,
+  signedIn: boolean | undefined,
+): Promise<DailyLimitError | null> {
   try {
-    const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
-    let query = telemetryDb
-      .from("api_logs")
-      .select("id", { count: "exact", head: true })
-      .gte("created_at", since);
-    query = label ? query.eq("label", label) : query.is("label", null);
-    const { count, error } = await query;
-    if (error || typeof count !== "number") return null;
-    return count >= limit ? limit : null;
+    const { data, error } = await telemetryDb.rpc("ai_budget", {
+      p_label: label,
+      p_signed_in: signedIn ?? null,
+    });
+    const b = data as { used?: number; max?: number; audience?: string } | null;
+    if (error || typeof b?.used !== "number" || typeof b.max !== "number") return null;
+    return b.used >= b.max
+      ? new DailyLimitError(label ?? "(unlabelled)", b.max, b.audience ?? "all")
+      : null;
   } catch {
     // Telemetry down must not stop real users — fail open.
     return null;
@@ -247,9 +253,9 @@ async function overDailyBudget(label: string | null): Promise<number | null> {
 
 export async function callClaude(opts: ClaudeCallOpts): Promise<string> {
   const label = opts.label ?? null;
-  const reached = await overDailyBudget(label);
-  if (reached !== null) {
-    const key = label ?? "(unlabelled)";
+  const reached = await overDailyBudget(label, opts.signedIn);
+  if (reached) {
+    const key = `${reached.label}/${reached.audience}`;
     const now = Date.now();
     if (now - (lastBudgetLog.get(key) ?? 0) > BUDGET_LOG_EVERY_MS) {
       lastBudgetLog.set(key, now);
@@ -257,15 +263,17 @@ export async function callClaude(opts: ClaudeCallOpts): Promise<string> {
         await logError({
           service: "anthropic",
           route: `budget:${key}`,
-          kind: "quota",
-          message: `Daily Claude limit reached for "${key}" (${reached} calls in 24 h) — new generations refused until the count drops.`,
-          context: { label: key, limit: reached },
+          // Not "quota": our own ceiling doing its job is not a broken
+          // key, and the health check turns "quota" rows into a red alarm.
+          kind: "budget",
+          message: `Daily Claude limit reached for "${key}" (${reached.limit} calls in 24 h) — new generations refused until the count drops.`,
+          context: { label: key, limit: reached.limit },
         });
       } catch {
         /* logging is best-effort */
       }
     }
-    throw new Error(`[budget] daily limit reached for ${key} (${reached}/24h)`);
+    throw reached;
   }
   // Telemetry wrapper (2026-07-17): time every Anthropic call end-to-end
   // (including retries + the model fallback below) and record the
@@ -284,6 +292,7 @@ export async function callClaude(opts: ClaudeCallOpts): Promise<string> {
     // (and whoever migrates models next) can see it happening.
     await logApiCall({
       label: opts.label ?? null,
+      signed_in: opts.signedIn ?? null,
       model: out.model,
       duration_ms: Date.now() - started,
       ok: true,
@@ -295,6 +304,7 @@ export async function callClaude(opts: ClaudeCallOpts): Promise<string> {
     const message = err instanceof Error ? err.message : String(err);
     await logApiCall({
       label: opts.label ?? null,
+      signed_in: opts.signedIn ?? null,
       model,
       duration_ms: Date.now() - started,
       ok: false,
@@ -307,6 +317,7 @@ export async function callClaude(opts: ClaudeCallOpts): Promise<string> {
 
 type ApiLogRow = {
   label: string | null;
+  signed_in: boolean | null;
   model: string;
   duration_ms: number;
   ok: boolean;

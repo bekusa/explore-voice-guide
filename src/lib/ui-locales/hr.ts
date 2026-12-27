@@ -435,6 +435,7 @@ export const HR: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Vaša spremanja žive na ovom uređaju. Dodajte e-poštu i lozinku da se sinkroniziraju posvuda.",
   "auth.listenSignInTitle": "Prijavite se za slušanje",
   "auth.listenSignInDesc": "Audiopripovijedanje dostupno je prijavljenim slušateljima. Dodirnite za nastavak — i način gosta radi.",
+  "auth.createSignInTitle": "Prijavite se i izradit ćemo to za vas",
   "auth.listenSignInCta": "Prijava",
   "auth.saveSignInTitle": "Prijavite se za spremanje",
   "auth.saveSignInDesc": "Prijavite se (ili nastavite kao gost) da vaše spremljene ture budu vezane uz račun.",

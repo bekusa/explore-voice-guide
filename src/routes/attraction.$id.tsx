@@ -37,6 +37,8 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { LoadingMessages } from "@/components/LoadingMessages";
+import { SignInPrompt } from "@/components/SignInPrompt";
+import { rememberPageForSignIn } from "@/lib/afterSignIn";
 import { startNarration } from "@/lib/narrationPlayer";
 import { MobileFrame } from "@/components/MobileFrame";
 import { UnescoBadge } from "@/components/UnescoBadge";
@@ -52,6 +54,7 @@ import {
   fetchAttractions,
   fetchGuideData,
   fetchGuideFresh,
+  needsSignIn,
   fetchMuseumHighlights,
   fetchPlaceDetails,
   fetchPlacePhoto,
@@ -470,6 +473,8 @@ function AttractionPage() {
    * the server had none: #418, variant "text". */
   const [guide, setGuide] = useState<GuideData | null>(null);
   const [loadingScript, setLoadingScript] = useState(false);
+  /** No guide exists yet and only a signed-in user can have it written. */
+  const [guideNeedsSignIn, setGuideNeedsSignIn] = useState(false);
   const script = guide?.script ?? "";
 
   /* Apply the two localStorage seeds — saved attraction and cached
@@ -872,6 +877,9 @@ function AttractionPage() {
         // for genuine online failures (5xx from /api/attractions,
         // rate limit, etc.) so the user knows refresh might help.
         if (!online) return;
+        // Guests' daily allowance of new lists is used up. The list is
+        // only background enrichment here, so nothing to say.
+        if (needsSignIn(err)) return;
         toast.error(t("attr.couldNotLoadPlace"), {
           description: t("toast.tryAgainPlease"),
         });
@@ -902,6 +910,7 @@ function AttractionPage() {
     // landed on, mirror of the photo lookup's heroCity pattern.
     const cityHint =
       (typeof attraction?.city === "string" ? attraction.city : null) || searchCity || undefined;
+    setGuideNeedsSignIn(false);
     const cached = getCachedGuideData(name, language, interest);
     if (cached && cached.script) {
       setGuide(cached);
@@ -916,8 +925,9 @@ function AttractionPage() {
       .then((data) => {
         if (!cancelled) setGuide(data);
       })
-      .catch(() => {
-        /* silent — chips/stops are optional, "Begin journey" still works */
+      .catch((err: unknown) => {
+        if (!cancelled && needsSignIn(err)) setGuideNeedsSignIn(true);
+        /* otherwise silent — chips/stops are optional */
       })
       .finally(() => {
         if (!cancelled) setLoadingScript(false);
@@ -1069,6 +1079,13 @@ function AttractionPage() {
   // can keep reading while listening, instead of teleporting away.
   const openPlayer = () => {
     if (starting) return;
+    if (!script && guideNeedsSignIn) {
+      showSignInToast(t("auth.createSignInTitle"), t("auth.listenSignInCta"), () => {
+        rememberPageForSignIn();
+        navigate({ to: "/auth" });
+      });
+      return;
+    }
     if (!script) {
       toast.error(t("attr.tapBegin"));
       return;
@@ -1372,6 +1389,7 @@ function AttractionPage() {
             numbering — Beka's request was to keep the content but drop
             the divisions. */}
             <StopsSection script={script} loading={loadingScript} />
+            {guideNeedsSignIn && !script && <SignInPrompt className="mx-6 mt-8" />}
 
             {/* Key facts — emerald chips */}
             <ChipsSection

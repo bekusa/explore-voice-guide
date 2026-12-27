@@ -568,6 +568,7 @@ export const VI: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Mục đã lưu của bạn ở trên thiết bị này. Thêm email + mật khẩu để đồng bộ ở mọi nơi.",
   "auth.listenSignInTitle": "Đăng nhập để nghe",
   "auth.listenSignInDesc": "Tường thuật âm thanh khả dụng cho người nghe đã đăng nhập. Nhấn để tiếp tục — chế độ khách cũng hoạt động.",
+  "auth.createSignInTitle": "Đăng nhập và chúng tôi sẽ tạo cho bạn",
   "auth.listenSignInCta": "Đăng nhập",
   "auth.saveSignInTitle": "Đăng nhập để lưu",
   "auth.saveSignInDesc": "Đăng nhập (hoặc tiếp tục với tư cách khách) để các tour đã lưu của bạn liên kết với tài khoản.",

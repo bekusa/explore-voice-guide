@@ -569,6 +569,7 @@ export const RO: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Elementele tale salvate sunt pe acest dispozitiv. Adaugă e-mail + parolă pentru a le sincroniza peste tot.",
   "auth.listenSignInTitle": "Autentifică-te pentru a asculta",
   "auth.listenSignInDesc": "Narațiunea audio este disponibilă ascultătorilor autentificați. Apasă pentru a continua — modul invitat funcționează și el.",
+  "auth.createSignInTitle": "Autentifică-te și îl vom crea pentru tine",
   "auth.listenSignInCta": "Autentificare",
   "auth.saveSignInTitle": "Autentifică-te pentru a salva",
   "auth.saveSignInDesc": "Autentifică-te (sau continuă ca invitat) pentru ca tururile salvate să fie legate de un cont.",

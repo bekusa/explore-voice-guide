@@ -586,6 +586,7 @@ export const KK: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "Тыңдау үшін кіріңіз",
   "auth.listenSignInDesc":
     "Дауыстық баяндау кірген тыңдаушыларға қолжетімді. Жалғастыру үшін басыңыз — Қонақ режимі де жұмыс істейді.",
+  "auth.createSignInTitle": "Кіріңіз, біз оны сізге дайындаймыз",
   "auth.listenSignInCta": "Кіру",
   "auth.saveSignInTitle": "Сақтау үшін кіріңіз",
   "auth.saveSignInDesc":

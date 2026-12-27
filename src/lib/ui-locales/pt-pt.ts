@@ -570,6 +570,7 @@ export const PT_PT: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Os seus itens guardados estão neste dispositivo. Adicione e-mail + palavra-passe para sincronizá-los em todo o lado.",
   "auth.listenSignInTitle": "Inicie sessão para ouvir",
   "auth.listenSignInDesc": "A narração áudio está disponível para ouvintes com sessão iniciada. Toque para continuar — o modo convidado também funciona.",
+  "auth.createSignInTitle": "Inicie sessão e criaremos para si",
   "auth.listenSignInCta": "Iniciar sessão",
   "auth.saveSignInTitle": "Inicie sessão para guardar",
   "auth.saveSignInDesc": "Inicie sessão (ou continue como convidado) para associar os seus circuitos guardados a uma conta.",

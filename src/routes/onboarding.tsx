@@ -1,4 +1,5 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { pageAfterSignIn } from "@/lib/afterSignIn";
+import { createFileRoute, useNavigate, useRouter } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import { Search, Check, Play, Loader2, ArrowRight, ArrowLeft } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -31,6 +32,7 @@ type Step = "language" | "voice";
 
 function OnboardingPage() {
   const navigate = useNavigate();
+  const router = useRouter();
   const t = useT();
 
   const [step, setStep] = useState<Step>("language");
@@ -66,7 +68,7 @@ function OnboardingPage() {
         .maybeSingle();
 
       if (profile?.preferred_language && profile?.preferred_voice) {
-        navigate({ to: "/" });
+        router.history.push(pageAfterSignIn());
         return;
       }
       setChecking(false);
@@ -159,7 +161,7 @@ function OnboardingPage() {
         translateUiKeyFor(selectedLang.code, "toast.allSetDesc"),
       ]);
       toast.success(allSet, { description: allSetDesc });
-      navigate({ to: "/" });
+      router.history.push(pageAfterSignIn());
     } catch (err) {
       // Surface the Supabase error code in the toast so the next
       // failure round we can tell RLS (42501) from FK (23503) from

@@ -565,6 +565,7 @@ export const KO: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "저장한 항목은 이 기기에 있습니다. 어디서나 동기화하려면 이메일 + 비밀번호를 추가하세요.",
   "auth.listenSignInTitle": "로그인하여 듣기",
   "auth.listenSignInDesc": "오디오 내레이션은 로그인한 청취자가 이용할 수 있습니다. 탭하여 계속하세요 — 게스트 모드도 작동합니다.",
+  "auth.createSignInTitle": "로그인하시면 만들어 드립니다",
   "auth.listenSignInCta": "로그인",
   "auth.saveSignInTitle": "로그인하여 저장",
   "auth.saveSignInDesc": "저장한 투어가 계정에 연결되도록 로그인하세요(또는 게스트로 계속하세요).",

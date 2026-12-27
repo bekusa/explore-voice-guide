@@ -565,6 +565,7 @@ export const UR: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "آپ کی محفوظ شدہ اشیاء اس آلے پر ہیں۔ ہر جگہ ہم وقت سازی کے لیے ای میل + پاس ورڈ شامل کریں۔",
   "auth.listenSignInTitle": "سننے کے لیے سائن ان کریں",
   "auth.listenSignInDesc": "آڈیو بیانیہ سائن ان شدہ سامعین کے لیے دستیاب ہے۔ جاری رکھنے کے لیے تھپتھپائیں — مہمان موڈ بھی کام کرتا ہے۔",
+  "auth.createSignInTitle": "سائن ان کریں، ہم اسے آپ کے لیے تیار کریں گے",
   "auth.listenSignInCta": "سائن ان کریں",
   "auth.saveSignInTitle": "محفوظ کرنے کے لیے سائن ان کریں",
   "auth.saveSignInDesc": "سائن ان کریں (یا بطور مہمان جاری رکھیں) تاکہ آپ کے محفوظ شدہ ٹورز کسی اکاؤنٹ سے منسلک ہوں۔",

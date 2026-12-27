@@ -582,6 +582,7 @@ export const LV: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "Piesakieties, lai klausītos",
   "auth.listenSignInDesc":
     "Audio stāstījums pieejams pieteikušamies klausītājiem. Pieskarieties, lai turpinātu — der arī viesa režīms.",
+  "auth.createSignInTitle": "Piesakieties, un mēs to izveidosim jums",
   "auth.listenSignInCta": "Pieteikties",
   "auth.saveSignInTitle": "Piesakieties, lai saglabātu",
   "auth.saveSignInDesc":

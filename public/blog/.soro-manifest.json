@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T05:05:39.351142+00:00",
+  "generated": "2026-12-27T05:03:00.875001+00:00",
   "feed": "https://app.trysoro.com/api/rss/40e3fcd6-ae58-4652-bf7f-5ad9d903f38f",
   "noindex": false,
   "pages": [
@@ -39,6 +39,7 @@
     "https://lokali.travel/blog/prague-castle-without-rushing-your-visit.html",
     "https://lokali.travel/blog/rome-two-day-itinerary.html",
     "https://lokali.travel/blog/self-guided-sightseeing.html",
+    "https://lokali.travel/blog/tbilisi-walking-itinerary-one-day.html",
     "https://lokali.travel/blog/time-machine-history-travel-experience.html",
     "https://lokali.travel/blog/top-museums-worth-planning-a-trip-around.html",
     "https://lokali.travel/blog/tour-uffizi-independently.html",
@@ -46,6 +47,7 @@
     "https://lokali.travel/blog/which-museum-guides-are-free.html"
   ],
   "in_feed": [
+    "https://lokali.travel/blog/tbilisi-walking-itinerary-one-day.html",
     "https://lokali.travel/blog/angkor-wat-temples-route.html",
     "https://lokali.travel/blog/istanbul-museum-day-plan.html",
     "https://lokali.travel/blog/listen-colosseum-history-offline.html",

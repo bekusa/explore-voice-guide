@@ -39,7 +39,7 @@ export const LEGAL_UPDATED = "2026-11-29";
  * the iOS/Android app). Usage data paragraph and the processor list now
  * say so; Google signals and ad personalisation are off.
  */
-export const PRIVACY_UPDATED = "2026-12-23";
+export const PRIVACY_UPDATED = "2026-12-27";
 
 export const PRIVACY_EN = `# Privacy Policy
 
@@ -78,6 +78,7 @@ Lokali uses these processors to deliver the service. Each is bound by their own 
 - **OpenStreetMap** (map images): https://osmfoundation.org/wiki/Privacy_Policy
 - **Apple** (Sign in with Apple): https://www.apple.com/legal/privacy/
 - **Cloudflare** (hosting, CDN): https://www.cloudflare.com/privacypolicy/
+- **Cloudflare Turnstile** (checks that a guest search comes from a person, not a bot; reads technical browser signals): https://www.cloudflare.com/turnstile-privacy-policy/
 - **Google Analytics** (website statistics, website only): https://policies.google.com/privacy
 
 We send only the data each service needs to perform its function. We do not give third parties bulk access to your data.
@@ -145,6 +146,7 @@ Lokali იყენებს ამ პროცესორებს:
 - **OpenStreetMap** (რუკის სურათები): https://osmfoundation.org/wiki/Privacy_Policy
 - **Apple** (Sign in with Apple): https://www.apple.com/legal/privacy/
 - **Cloudflare** (hosting, CDN): https://www.cloudflare.com/privacypolicy/
+- **Cloudflare Turnstile** (ამოწმებს, რომ სტუმრის ძებნა ადამიანისგან მოდის და არა ბოტისგან; კითხულობს ბრაუზერის ტექნიკურ მონაცემებს): https://www.cloudflare.com/turnstile-privacy-policy/
 - **Google Analytics** (საიტის სტატისტიკა, მხოლოდ საიტზე): https://policies.google.com/privacy
 
 თითოეულ სერვისს მხოლოდ აუცილებელ მონაცემებს ვუგზავნით. ნაყარი წვდომა მათ არ აქვთ.

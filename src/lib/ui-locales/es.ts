@@ -567,6 +567,7 @@ export const ES: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Tus guardados están en este dispositivo. Añade correo + contraseña para sincronizarlos en todas partes.",
   "auth.listenSignInTitle": "Inicia sesión para escuchar",
   "auth.listenSignInDesc": "La narración de audio está disponible para oyentes con sesión iniciada. Toca para continuar — el modo invitado también funciona.",
+  "auth.createSignInTitle": "Inicia sesión y lo crearemos para ti",
   "auth.listenSignInCta": "Iniciar sesión",
   "auth.saveSignInTitle": "Inicia sesión para guardar",
   "auth.saveSignInDesc": "Inicia sesión (o continúa como invitado) para que tus tours guardados estén vinculados a una cuenta.",

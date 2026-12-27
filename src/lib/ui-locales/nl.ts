@@ -570,6 +570,7 @@ export const NL: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Je opgeslagen items staan op dit apparaat. Voeg e-mail + wachtwoord toe om ze overal te synchroniseren.",
   "auth.listenSignInTitle": "Log in om te luisteren",
   "auth.listenSignInDesc": "Audionarratie is beschikbaar voor ingelogde luisteraars. Tik om door te gaan — gastmodus werkt ook.",
+  "auth.createSignInTitle": "Log in en we maken het voor je",
   "auth.listenSignInCta": "Inloggen",
   "auth.saveSignInTitle": "Log in om op te slaan",
   "auth.saveSignInDesc": "Log in (of ga door als gast) zodat je opgeslagen tours aan een account gekoppeld zijn.",

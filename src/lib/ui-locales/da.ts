@@ -568,6 +568,7 @@ export const DA: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Dine gemte elementer er på denne enhed. Tilføj e-mail + adgangskode for at synkronisere dem overalt.",
   "auth.listenSignInTitle": "Log ind for at lytte",
   "auth.listenSignInDesc": "Lydfortælling er tilgængelig for loggede-ind lyttere. Tryk for at fortsætte — gæstetilstand virker også.",
+  "auth.createSignInTitle": "Log ind, så laver vi den til dig",
   "auth.listenSignInCta": "Log ind",
   "auth.saveSignInTitle": "Log ind for at gemme",
   "auth.saveSignInDesc": "Log ind (eller fortsæt som gæst), så dine gemte ture er knyttet til en konto.",

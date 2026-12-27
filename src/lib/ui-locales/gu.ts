@@ -576,6 +576,7 @@ export const GU: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "સાંભળવા સાઇન ઇન કરો",
   "auth.listenSignInDesc":
     "ઑડિયો વર્ણન સાઇન ઇન થયેલા શ્રોતાઓ માટે છે. ચાલુ રાખવા દબાવો — મહેમાન મોડ પણ ચાલે છે.",
+  "auth.createSignInTitle": "સાઇન ઇન કરો, અમે તે તમારા માટે બનાવીશું",
   "auth.listenSignInCta": "સાઇન ઇન",
   "auth.saveSignInTitle": "સાચવવા સાઇન ઇન કરો",
   "auth.saveSignInDesc":

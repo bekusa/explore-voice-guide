@@ -571,6 +571,7 @@ export const FR: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Vos enregistrements sont sur cet appareil. Ajoutez un e-mail + mot de passe pour les synchroniser partout.",
   "auth.listenSignInTitle": "Connectez-vous pour écouter",
   "auth.listenSignInDesc": "La narration audio est réservée aux auditeurs connectés. Touchez pour continuer — le mode invité fonctionne aussi.",
+  "auth.createSignInTitle": "Connectez-vous et nous le créerons pour vous",
   "auth.listenSignInCta": "Se connecter",
   "auth.saveSignInTitle": "Connectez-vous pour enregistrer",
   "auth.saveSignInDesc": "Connectez-vous (ou continuez en invité) pour que vos circuits enregistrés soient liés à un compte.",

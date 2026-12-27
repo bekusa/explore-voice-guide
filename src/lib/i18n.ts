@@ -816,6 +816,9 @@ export const UI_STRINGS = {
   "auth.listenSignInDesc":
     "Audio narration is available to signed-in listeners. Tap to continue — Guest mode works too.",
   "auth.listenSignInCta": "Sign in",
+  // A guide or list that does not exist yet: only a signed-in user can
+  // have it written (components/SignInPrompt.tsx).
+  "auth.createSignInTitle": "Sign in and we'll create it for you",
   // Save / Download gate. Both actions persist user data (saved tours
   // list and offline mp3 cache) and we want a session attached so the
   // app can sync those records cross-device later. Anonymous mode

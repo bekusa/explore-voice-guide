@@ -435,6 +435,7 @@ export const BG: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Запазванията ви са на това устройство. Добавете имейл и парола, за да се синхронизират навсякъде.",
   "auth.listenSignInTitle": "Влезте, за да слушате",
   "auth.listenSignInDesc": "Аудиоразказът е достъпен за влезли слушатели. Натиснете, за да продължите — режимът гост също работи.",
+  "auth.createSignInTitle": "Влезте и ще го създадем за вас",
   "auth.listenSignInCta": "Вход",
   "auth.saveSignInTitle": "Влезте, за да запазвате",
   "auth.saveSignInDesc": "Влезте (или продължете като гост), за да са свързани запазените ви обиколки с акаунт.",

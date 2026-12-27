@@ -561,6 +561,7 @@ export const HE: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "הפריטים השמורים שלך נמצאים במכשיר הזה. הוסף אימייל + סיסמה כדי לסנכרן בכל מקום.",
   "auth.listenSignInTitle": "היכנס כדי להאזין",
   "auth.listenSignInDesc": "קריינות אודיו זמינה למאזינים מחוברים. הקש כדי להמשיך — מצב אורח עובד גם הוא.",
+  "auth.createSignInTitle": "היכנסו וניצור את זה עבורכם",
   "auth.listenSignInCta": "התחבר",
   "auth.saveSignInTitle": "היכנס כדי לשמור",
   "auth.saveSignInDesc": "היכנס (או המשך כאורח) כדי שהסיורים השמורים שלך יקושרו לחשבון.",

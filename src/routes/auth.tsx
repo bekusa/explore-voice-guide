@@ -1,4 +1,5 @@
-import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
+import { pageAfterSignIn } from "@/lib/afterSignIn";
+import { createFileRoute, useNavigate, useRouter, Link } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
 import { Loader2, Mail, Lock, ArrowLeft } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -146,6 +147,7 @@ async function sha256Hex(input: string): Promise<string> {
 
 function AuthPage() {
   const navigate = useNavigate();
+  const router = useRouter();
   const t = useT();
   const [mode, setMode] = useState<Mode>("signin");
   const [email, setEmail] = useState("");
@@ -179,7 +181,7 @@ function AuthPage() {
       // Anonymous users skip the onboarding profile lookup — they have
       // no profile row by definition. Send them straight into the app.
       if (isAnonymous) {
-        navigate({ to: "/" });
+        router.history.push(pageAfterSignIn());
         return;
       }
       const { data: profile } = await supabase
@@ -188,7 +190,7 @@ function AuthPage() {
         .eq("user_id", userId)
         .maybeSingle();
       if (profile?.preferred_language && profile?.preferred_voice) {
-        navigate({ to: "/" });
+        router.history.push(pageAfterSignIn());
       } else {
         navigate({ to: "/onboarding" });
       }
@@ -203,7 +205,7 @@ function AuthPage() {
       if (session) route(session.user.id, !!session.user.is_anonymous);
     });
     return () => sub.subscription.unsubscribe();
-  }, [navigate]);
+  }, [navigate, router]);
 
   /* ─── OAuth (Google · Apple · Facebook · Microsoft) ─── */
   const signInWithProvider = async (provider: OAuthProvider) => {

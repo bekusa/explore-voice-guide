@@ -570,6 +570,7 @@ export const IT: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "I tuoi salvataggi sono su questo dispositivo. Aggiungi email + password per sincronizzarli ovunque.",
   "auth.listenSignInTitle": "Accedi per ascoltare",
   "auth.listenSignInDesc": "La narrazione audio è disponibile per gli ascoltatori registrati. Tocca per continuare — funziona anche la modalità ospite.",
+  "auth.createSignInTitle": "Accedi e lo creeremo per te",
   "auth.listenSignInCta": "Accedi",
   "auth.saveSignInTitle": "Accedi per salvare",
   "auth.saveSignInDesc": "Accedi (o continua come ospite) per collegare i tour salvati a un account.",

@@ -567,6 +567,7 @@ export const PL: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Twoje zapisy są na tym urządzeniu. Dodaj e-mail + hasło, aby synchronizować je wszędzie.",
   "auth.listenSignInTitle": "Zaloguj się, aby słuchać",
   "auth.listenSignInDesc": "Narracja audio jest dostępna dla zalogowanych słuchaczy. Dotknij, aby kontynuować — tryb gościa też działa.",
+  "auth.createSignInTitle": "Zaloguj się, a przygotujemy to dla Ciebie",
   "auth.listenSignInCta": "Zaloguj się",
   "auth.saveSignInTitle": "Zaloguj się, aby zapisać",
   "auth.saveSignInDesc": "Zaloguj się (lub kontynuuj jako gość), aby powiązać zapisane trasy z kontem.",

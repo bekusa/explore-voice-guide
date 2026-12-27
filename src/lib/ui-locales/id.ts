@@ -568,6 +568,7 @@ export const ID: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Item tersimpan Anda ada di perangkat ini. Tambahkan email + kata sandi agar tersinkron di mana saja.",
   "auth.listenSignInTitle": "Masuk untuk mendengarkan",
   "auth.listenSignInDesc": "Narasi audio tersedia untuk pendengar yang masuk. Ketuk untuk melanjutkan — mode tamu juga berfungsi.",
+  "auth.createSignInTitle": "Masuk dan kami akan membuatkannya untuk Anda",
   "auth.listenSignInCta": "Masuk",
   "auth.saveSignInTitle": "Masuk untuk menyimpan",
   "auth.saveSignInDesc": "Masuk (atau lanjutkan sebagai tamu) agar tur tersimpan Anda terhubung dengan akun.",

@@ -571,6 +571,7 @@ export const MS: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Item tersimpan anda ada pada peranti ini. Tambah e-mel + kata laluan supaya tersegerak di mana-mana.",
   "auth.listenSignInTitle": "Log masuk untuk mendengar",
   "auth.listenSignInDesc": "Naratif audio tersedia untuk pendengar yang log masuk. Ketuk untuk teruskan — mod tetamu juga berfungsi.",
+  "auth.createSignInTitle": "Log masuk dan kami akan menciptanya untuk anda",
   "auth.listenSignInCta": "Log masuk",
   "auth.saveSignInTitle": "Log masuk untuk simpan",
   "auth.saveSignInDesc": "Log masuk (atau teruskan sebagai tetamu) supaya lawatan tersimpan anda dipautkan ke akaun.",

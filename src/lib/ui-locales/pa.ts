@@ -581,6 +581,7 @@ export const PA: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "ਸੁਣਨ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ",
   "auth.listenSignInDesc":
     "ਆਡੀਓ ਬਿਆਨ ਸਾਈਨ ਇਨ ਕੀਤੇ ਸੁਣਨ ਵਾਲਿਆਂ ਲਈ ਹੈ. ਜਾਰੀ ਰੱਖਣ ਲਈ ਦਬਾਓ — ਮਹਿਮਾਨ ਮੋਡ ਵੀ ਚੱਲਦਾ ਹੈ.",
+  "auth.createSignInTitle": "ਸਾਈਨ ਇਨ ਕਰੋ, ਅਸੀਂ ਇਹ ਤੁਹਾਡੇ ਲਈ ਤਿਆਰ ਕਰਾਂਗੇ",
   "auth.listenSignInCta": "ਸਾਈਨ ਇਨ",
   "auth.saveSignInTitle": "ਸੰਭਾਲਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ",
   "auth.saveSignInDesc":

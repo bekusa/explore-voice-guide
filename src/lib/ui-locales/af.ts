@@ -435,6 +435,7 @@ export const AF: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Jou gestoorde items leef op hierdie toestel. Voeg 'n e-pos en wagwoord by sodat hulle oral sinkroniseer.",
   "auth.listenSignInTitle": "Teken aan om te luister",
   "auth.listenSignInDesc": "Klankvertelling is beskikbaar vir aangetekende luisteraars. Tik om voort te gaan — gasmodus werk ook.",
+  "auth.createSignInTitle": "Teken aan en ons skep dit vir jou",
   "auth.listenSignInCta": "Teken aan",
   "auth.saveSignInTitle": "Teken aan om te stoor",
   "auth.saveSignInDesc": "Teken aan (of gaan voort as gas) sodat jou gestoorde toere aan 'n rekening gekoppel is.",

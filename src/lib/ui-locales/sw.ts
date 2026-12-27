@@ -435,6 +435,7 @@ export const SW: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Vilivyohifadhiwa vyako viko kwenye kifaa hiki. Ongeza barua pepe na nenosiri ili visawazishwe kila mahali.",
   "auth.listenSignInTitle": "Ingia ili kusikiliza",
   "auth.listenSignInDesc": "Usimulizi wa sauti unapatikana kwa wasikilizaji walioingia. Gusa kuendelea — hali ya mgeni pia inafanya kazi.",
+  "auth.createSignInTitle": "Ingia na tutakuandalia",
   "auth.listenSignInCta": "Ingia",
   "auth.saveSignInTitle": "Ingia ili kuhifadhi",
   "auth.saveSignInDesc": "Ingia (au endelea kama mgeni) ili ziara zako zilizohifadhiwa zifungamane na akaunti.",

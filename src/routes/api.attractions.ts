@@ -2,10 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { CORS_HEADERS, corsPreflight } from "@/lib/cors.server";
 import { getCachedAttractions, putCachedAttractions } from "@/lib/sharedCache.server";
 import { translateAttractionsPayload } from "@/lib/translatePayload.server";
-import { callClaude, parseClaudeJson } from "@/lib/anthropic.server";
+import { callClaude, DailyLimitError, parseClaudeJson } from "@/lib/anthropic.server";
 import { buildAttractionsSystem, buildAttractionsUser } from "@/lib/prompts";
 import { normalizeToCanonicalEnglish } from "@/lib/normalizeAttractionName.server";
 import { resolveCoords } from "@/lib/resolveCoords.server";
+import { requestUserId } from "@/lib/requestUser.server";
+import { guestCheckNeeded } from "@/lib/turnstile.server";
 import { describeThrown, logError } from "@/lib/errorLog.server";
 
 /**
@@ -76,7 +78,7 @@ export const Route = createFileRoute("/api/attractions")({
         // shot. Falls through to the normal flow if exclude is missing.
         const extras = extractExtensionExtras(rawBody);
         if (key && extras.exclude.length > 0 && extras.count > 0) {
-          return handleExtensionRequest(key, userLang, wantsTranslation, rawBody, extras);
+          return handleExtensionRequest(request, rawBody, key, userLang, wantsTranslation, extras);
         }
 
         // 1. Direct cache hit (e.g. user wants ka, ka cached)
@@ -111,6 +113,9 @@ export const Route = createFileRoute("/api/attractions")({
         if (!key) {
           return jsonResponse({ attractions: [] }, 200, "MISS", "no-query");
         }
+        const signedIn = (await requestUserId(request)) !== null;
+        const refused = signedIn ? null : await guestCheck(rawBody);
+        if (refused) return refused;
         try {
           const system = buildAttractionsSystem();
           const user = buildAttractionsUser({
@@ -149,6 +154,7 @@ export const Route = createFileRoute("/api/attractions")({
             user,
             maxTokens: 3072,
             label: "attractions",
+            signedIn,
           });
           const rawParsed = parseClaudeJson(text);
           // Coordinates NEVER come from Claude any more (it hallucinated
@@ -187,6 +193,7 @@ export const Route = createFileRoute("/api/attractions")({
 
           return jsonResponse(withCanonical(parsed, key.query), 200, "MISS");
         } catch (err) {
+          if (isGuestLimit(err)) return guestLimitResponse();
           /* This is the "AI is temporarily busy" the user sees.
            * Beka 2026-10-04 asked for it to be logged — it was the
            * single most-reported error with the least evidence behind
@@ -310,6 +317,38 @@ function jsonResponse(
   return new Response(body, { status, headers });
 }
 
+/**
+ * Guests share one daily allowance of NEW lists (ai_daily_limits). When
+ * it is used up a signed-in user can still make one, so the answer is
+ * "sign in", not "AI is busy". Beka 2026-12-27.
+ */
+function isGuestLimit(err: unknown): boolean {
+  return err instanceof DailyLimitError && err.audience === "guest";
+}
+
+function guestLimitResponse(): Response {
+  return jsonResponse({ attractions: [], reason: "signin" }, 401, "MISS", "signin");
+}
+
+/**
+ * A guest about to trigger a paid list: 403 "verify" with the site key
+ * until the request carries a valid Turnstile token (`human` in the
+ * body). postJSON in lib/api.ts does the check and repeats the request.
+ */
+async function guestCheck(rawBody: string): Promise<Response | null> {
+  let token: string | null = null;
+  try {
+    const human = (JSON.parse(rawBody) as { human?: unknown }).human;
+    if (typeof human === "string") token = human;
+  } catch {
+    /* no token */
+  }
+  const siteKey = await guestCheckNeeded(token);
+  return siteKey
+    ? jsonResponse({ attractions: [], reason: "verify", siteKey }, 403, "MISS", "verify")
+    : null;
+}
+
 /* ───────── Extension (background prefetch) helpers ───────── */
 
 type ExtensionExtras = { exclude: string[]; count: number };
@@ -383,10 +422,11 @@ function mergeAttractions(
  * already holds the first page in state and merges locally.
  */
 async function handleExtensionRequest(
+  request: Request,
+  rawBody: string,
   key: { query: string; language: string; filters: { interests?: string[]; duration?: string } },
   userLang: string,
   wantsTranslation: boolean,
-  _rawBody: string,
   extras: ExtensionExtras,
 ): Promise<Response> {
   /* ── Cache first. Beka 2026-11-08 ─────────────────────────────────
@@ -454,6 +494,10 @@ async function handleExtensionRequest(
     }
   }
 
+  const signedIn = (await requestUserId(request)) !== null;
+  const refused = signedIn ? null : await guestCheck(rawBody);
+  if (refused) return refused;
+
   let parsed: unknown;
   try {
     const system = buildAttractionsSystem();
@@ -475,9 +519,11 @@ async function handleExtensionRequest(
       user,
       maxTokens: 4096,
       label: "attractions",
+      signedIn,
     });
     parsed = parseClaudeJson(text);
   } catch (err) {
+    if (isGuestLimit(err)) return guestLimitResponse();
     console.warn("[api.attractions] upstream error", err);
     return new Response(
       JSON.stringify({

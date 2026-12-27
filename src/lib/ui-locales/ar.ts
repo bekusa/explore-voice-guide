@@ -563,6 +563,7 @@ export const AR: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "عناصرك المحفوظة على هذا الجهاز. أضف بريدًا إلكترونيًا + كلمة مرور لمزامنتها في كل مكان.",
   "auth.listenSignInTitle": "سجّل الدخول للاستماع",
   "auth.listenSignInDesc": "السرد الصوتي متاح للمستمعين المسجّلين. اضغط للمتابعة — وضع الضيف يعمل أيضًا.",
+  "auth.createSignInTitle": "سجّل الدخول وسننشئه لك",
   "auth.listenSignInCta": "تسجيل الدخول",
   "auth.saveSignInTitle": "سجّل الدخول للحفظ",
   "auth.saveSignInDesc": "سجّل الدخول (أو تابع كضيف) لتُربط جولاتك المحفوظة بحساب.",

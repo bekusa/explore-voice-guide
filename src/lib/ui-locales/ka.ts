@@ -646,6 +646,7 @@ export const KA: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "შენი შენახული ერთეულები ამ მოწყობილობაზეა. დაამატე ელფოსტა + პაროლი, რომ ისინი ყველგან დასინქრონდეს.",
   "auth.listenSignInTitle": "შედი მოსასმენად",
   "auth.listenSignInDesc": "აუდიო თხრობა ხელმისაწვდომია შესული მსმენელებისთვის. დააჭირე გასაგრძელებლად — სტუმრის რეჟიმიც მუშაობს.",
+  "auth.createSignInTitle": "შედი და შენთვის შევქმნით",
   "auth.listenSignInCta": "შესვლა",
   "auth.saveSignInTitle": "შედი შესანახად",
   "auth.saveSignInDesc": "შედი (ან გააგრძელე როგორც სტუმარი), რომ შენი შენახული ტურები ანგარიშს დაუკავშირდეს.",

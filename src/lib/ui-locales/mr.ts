@@ -435,6 +435,7 @@ export const MR: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "तुमचे जतन केलेले या डिव्हाइसवर आहे. ते सर्वत्र सिंक होण्यासाठी ईमेल आणि पासवर्ड जोडा.",
   "auth.listenSignInTitle": "ऐकण्यासाठी साइन इन करा",
   "auth.listenSignInDesc": "ऑडिओ निवेदन साइन इन केलेल्या श्रोत्यांसाठी उपलब्ध आहे. सुरू ठेवण्यासाठी टॅप करा — पाहुणे मोडही चालतो.",
+  "auth.createSignInTitle": "साइन इन करा, आम्ही ते तुमच्यासाठी तयार करू",
   "auth.listenSignInCta": "साइन इन",
   "auth.saveSignInTitle": "जतन करण्यासाठी साइन इन करा",
   "auth.saveSignInDesc": "तुमचे जतन केलेले दौरे खात्याशी जोडले जाण्यासाठी साइन इन करा (किंवा पाहुणे म्हणून सुरू ठेवा).",

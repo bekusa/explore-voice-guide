@@ -435,6 +435,7 @@ export const AZ: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Saxlamalarınız bu cihazda yaşayır. Hər yerdə sinxronlaşmaları üçün e-poçt və parol əlavə edin.",
   "auth.listenSignInTitle": "Dinləmək üçün daxil olun",
   "auth.listenSignInDesc": "Audio danışıq daxil olmuş dinləyicilər üçün mövcuddur. Davam etmək üçün toxunun — qonaq rejimi də işləyir.",
+  "auth.createSignInTitle": "Daxil olun, onu sizin üçün hazırlayaq",
   "auth.listenSignInCta": "Giriş",
   "auth.saveSignInTitle": "Saxlamaq üçün daxil olun",
   "auth.saveSignInDesc": "Saxlanılan turlarınızın hesaba bağlı olması üçün daxil olun (və ya qonaq kimi davam edin).",

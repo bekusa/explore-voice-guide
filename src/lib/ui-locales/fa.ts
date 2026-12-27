@@ -566,6 +566,7 @@ export const FA: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "موارد ذخیره‌شده شما روی این دستگاه است. ایمیل + رمز عبور اضافه کنید تا همه‌جا همگام شوند.",
   "auth.listenSignInTitle": "برای گوش دادن وارد شوید",
   "auth.listenSignInDesc": "روایت صوتی برای شنوندگان وارد‌شده در دسترس است. برای ادامه ضربه بزنید — حالت مهمان نیز کار می‌کند.",
+  "auth.createSignInTitle": "وارد شوید تا آن را برایتان بسازیم",
   "auth.listenSignInCta": "ورود",
   "auth.saveSignInTitle": "برای ذخیره وارد شوید",
   "auth.saveSignInDesc": "وارد شوید (یا به‌عنوان مهمان ادامه دهید) تا تورهای ذخیره‌شده شما به یک حساب پیوند بخورند.",

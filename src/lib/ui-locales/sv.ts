@@ -568,6 +568,7 @@ export const SV: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Dina sparade objekt finns på den här enheten. Lägg till e-post + lösenord för att synka dem överallt.",
   "auth.listenSignInTitle": "Logga in för att lyssna",
   "auth.listenSignInDesc": "Ljudberättelse är tillgänglig för inloggade lyssnare. Tryck för att fortsätta — gästläget fungerar också.",
+  "auth.createSignInTitle": "Logga in så skapar vi den åt dig",
   "auth.listenSignInCta": "Logga in",
   "auth.saveSignInTitle": "Logga in för att spara",
   "auth.saveSignInDesc": "Logga in (eller fortsätt som gäst) så att dina sparade turer kopplas till ett konto.",

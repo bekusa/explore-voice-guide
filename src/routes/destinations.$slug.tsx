@@ -1,3 +1,4 @@
+import { SignInPrompt } from "@/components/SignInPrompt";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
@@ -19,6 +20,7 @@ import {
   attractionSlug,
   fetchAttractions,
   fetchMoreAttractions,
+  needsSignIn,
   setAttractionHint,
   type Attraction,
 } from "@/lib/api";
@@ -559,6 +561,7 @@ function CityAttractionsSection({
   const [pageCount, setPageCount] = useState(1);
   const [loading, setLoading] = useState(true);
   const [loadingMore, setLoadingMore] = useState(false);
+  const [listNeedsSignIn, setListNeedsSignIn] = useState(false);
 
   // Initial fetch — first 10 attractions for the city.
   // `fetchAttractions` already unwraps the API response to a bare
@@ -570,6 +573,7 @@ function CityAttractionsSection({
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
+    setListNeedsSignIn(false);
     setItems([]);
     setAllRows([]);
     setPageCount(1);
@@ -582,7 +586,8 @@ function CityAttractionsSection({
       })
       .catch((err) => {
         if (cancelled) return;
-        console.error("[city] fetchAttractions failed", err);
+        if (needsSignIn(err)) setListNeedsSignIn(true);
+        else console.error("[city] fetchAttractions failed", err);
         setItems([]);
         setAllRows([]);
       })
@@ -623,8 +628,9 @@ function CityAttractionsSection({
         // stops offering more pages.
         setPageCount(CITY_MAX_PAGES);
       }
-    } catch {
+    } catch (err) {
       // Soft-fail: leave existing rows visible.
+      if (needsSignIn(err)) setListNeedsSignIn(true);
     } finally {
       setLoadingMore(false);
     }
@@ -646,7 +652,7 @@ function CityAttractionsSection({
         </div>
       )}
 
-      {!loading && items.length === 0 && (
+      {!loading && items.length === 0 && !listNeedsSignIn && (
         <div className="mt-4 text-[12px] text-muted-foreground">
           {t("city.noAttractions")}
         </div>
@@ -666,7 +672,9 @@ function CityAttractionsSection({
         </div>
       )}
 
-      {canLoadMore && (
+      {listNeedsSignIn && <SignInPrompt className="mt-4" />}
+
+      {canLoadMore && !listNeedsSignIn && (
         <button
           type="button"
           onClick={handleLoadMore}

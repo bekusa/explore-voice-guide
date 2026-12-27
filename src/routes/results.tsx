@@ -30,12 +30,14 @@ import {
   fetchAttractionsWithMeta,
   fetchGuideFresh,
   fetchMoreAttractions,
+  needsSignIn,
   setAttractionHint,
   type Attraction,
 } from "@/lib/api";
 import { usePreferredLanguage } from "@/hooks/usePreferredLanguage";
 import { useLazyPlacePhoto } from "@/hooks/useLazyPlacePhoto";
 import { useAuth } from "@/hooks/useAuth";
+import { SignInPrompt } from "@/components/SignInPrompt";
 import { useRequireSignIn } from "@/hooks/useRequireSignIn";
 import { AttractionCardShell } from "@/components/AttractionCardShell";
 import { AddToTripSheet } from "@/components/AddToTripSheet";
@@ -152,6 +154,8 @@ function ResultsPage() {
 
   const [results, setResults] = useState<Attraction[] | null>(null);
   const [loading, setLoading] = useState(true);
+  /** Guests' daily allowance of new lists is used up — signing in gets one. */
+  const [listNeedsSignIn, setListNeedsSignIn] = useState(false);
   // Background prefetch is in flight — drives the spinner on the
   // pagination dots so the user knows pages 2-3 are warming up.
   const [prefetching, setPrefetching] = useState(false);
@@ -166,6 +170,7 @@ function ResultsPage() {
     if (q !== canonicalizedRef.current) setQuery(q);
     let cancelled = false;
     setLoading(true);
+    setListNeedsSignIn(false);
     setResults(null);
     setPrefetching(false);
     // Discovery list is unbiased — interest tilts only the per-place
@@ -211,6 +216,13 @@ function ResultsPage() {
           const status = (err as { status?: number } | null)?.status;
           if (attempt === 0 && status == null && err instanceof TypeError && !cancelled) {
             return whenVisibleAndOnline().then(() => (cancelled ? undefined : run(1)));
+          }
+          if (needsSignIn(err)) {
+            if (!cancelled) {
+              setListNeedsSignIn(true);
+              setResults([]);
+            }
+            return;
           }
           /* Report BEFORE the early return. Beka 2026-10-15: "დღეს
            * დამიწერა AI temporary busy, მაგრამ ლოგებში ვერ ამოვიკითხე."
@@ -430,7 +442,10 @@ function ResultsPage() {
             </>
           )}
 
-          {!loading && results && results.length === 0 && <EmptyState query={q} />}
+          {!loading &&
+            results &&
+            results.length === 0 &&
+            (listNeedsSignIn ? <SignInPrompt className="mt-8" /> : <EmptyState query={q} />)}
 
           {!loading && results && results.length > 0 && (
             <>

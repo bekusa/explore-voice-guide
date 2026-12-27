@@ -566,6 +566,7 @@ export const CS: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Vaše uložené položky jsou v tomto zařízení. Přidejte e-mail + heslo, aby se synchronizovaly všude.",
   "auth.listenSignInTitle": "Přihlaste se k poslechu",
   "auth.listenSignInDesc": "Audio vyprávění je dostupné přihlášeným posluchačům. Klepnutím pokračujte — funguje i režim hosta.",
+  "auth.createSignInTitle": "Přihlaste se a my to pro vás vytvoříme",
   "auth.listenSignInCta": "Přihlásit se",
   "auth.saveSignInTitle": "Přihlaste se k uložení",
   "auth.saveSignInDesc": "Přihlaste se (nebo pokračujte jako host), aby byly vaše uložené prohlídky spojeny s účtem.",

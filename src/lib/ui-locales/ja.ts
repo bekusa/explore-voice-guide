@@ -569,6 +569,7 @@ export const JA: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "保存項目はこのデバイスにあります。どこでも同期するにはメールとパスワードを追加してください。",
   "auth.listenSignInTitle": "サインインして聴く",
   "auth.listenSignInDesc": "音声ナレーションはサインインしたリスナーが利用できます。タップして続行 — ゲストモードでも利用可能です。",
+  "auth.createSignInTitle": "サインインすると、あなたのために作成します",
   "auth.listenSignInCta": "サインイン",
   "auth.saveSignInTitle": "サインインして保存",
   "auth.saveSignInDesc": "サインイン（またはゲストとして続行）すると、保存したツアーがアカウントに紐付けられます。",

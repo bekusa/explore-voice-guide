@@ -568,6 +568,7 @@ export const HU: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "A mentett elemeid ezen az eszközön vannak. Adj hozzá e-mailt + jelszót, hogy mindenhol szinkronizálódjanak.",
   "auth.listenSignInTitle": "Jelentkezz be a hallgatáshoz",
   "auth.listenSignInDesc": "A hangos elbeszélés bejelentkezett hallgatók számára érhető el. Koppints a folytatáshoz — a vendég mód is működik.",
+  "auth.createSignInTitle": "Jelentkezz be, és elkészítjük neked",
   "auth.listenSignInCta": "Bejelentkezés",
   "auth.saveSignInTitle": "Jelentkezz be a mentéshez",
   "auth.saveSignInDesc": "Jelentkezz be (vagy folytasd vendégként), hogy a mentett túráid fiókhoz legyenek kötve.",

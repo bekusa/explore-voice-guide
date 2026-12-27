@@ -158,8 +158,10 @@ const FONT_HOST = /(^|\.)fonts\.(googleapis|gstatic)\.com$/i;
 
 /* Beka 2026-12-25: Google Analytics (added 2026-12-23) brought ~50
  * "Failed to load script" rows a day — ad blockers and crawlers refuse
- * gtag.js. The page does not need it. Dropped outright. */
-const ANALYTICS_HOST = /(^|\.)(googletagmanager|google-analytics)\.com$/i;
+ * gtag.js. The page does not need it. Dropped outright. Same for the
+ * Turnstile script (2026-12-27): blocked = we offer sign-in instead. */
+const ANALYTICS_HOST =
+  /(^|\.)(googletagmanager\.com|google-analytics\.com|challenges\.cloudflare\.com)$/i;
 
 /** A <link> to one of our .js chunks is only a preload hint: when the code
  * is really needed and missing, the import itself fails and is reported as

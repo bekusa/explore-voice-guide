@@ -569,6 +569,7 @@ export const BN: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "আপনার সংরক্ষিত আইটেম এই ডিভাইসে আছে। সর্বত্র সিঙ্ক করতে ইমেল + পাসওয়ার্ড যোগ করুন।",
   "auth.listenSignInTitle": "শোনার জন্য সাইন ইন করুন",
   "auth.listenSignInDesc": "অডিও বর্ণনা সাইন ইন করা শ্রোতাদের জন্য উপলব্ধ। চালিয়ে যেতে ট্যাপ করুন — অতিথি মোডও কাজ করে।",
+  "auth.createSignInTitle": "সাইন ইন করুন, আমরা এটি আপনার জন্য তৈরি করব",
   "auth.listenSignInCta": "সাইন ইন করুন",
   "auth.saveSignInTitle": "সংরক্ষণ করতে সাইন ইন করুন",
   "auth.saveSignInDesc": "সাইন ইন করুন (বা অতিথি হিসেবে চালিয়ে যান) যাতে আপনার সংরক্ষিত ট্যুর একটি অ্যাকাউন্টের সাথে সংযুক্ত হয়।",

@@ -317,6 +317,18 @@ function tolerantParse<T>(text: string): T {
  */
 const REQUEST_TIMEOUT_MS = 120_000;
 
+/** Routes where being signed in changes the answer: a new guide or list. */
+const AUTH_URLS = new Set<string>([GUIDE_URL, ATTRACTIONS_URL]);
+
+/**
+ * True for the server's 401 "sign in and we will write it" answer
+ * (/api/guide, /api/attractions). Not a failure: show the sign-in
+ * prompt, never an error.
+ */
+export function needsSignIn(err: unknown): boolean {
+  return (err as { status?: number } | null)?.status === 401;
+}
+
 async function postJSON<T>(url: string, body: unknown): Promise<T> {
   // Wire up an AbortController so the fetch actually stops on timeout
   // instead of leaving a dangling socket. Without this, a hung n8n
@@ -325,12 +337,36 @@ async function postJSON<T>(url: string, body: unknown): Promise<T> {
   const ac = new AbortController();
   const timer = setTimeout(() => ac.abort(), REQUEST_TIMEOUT_MS);
   try {
-    const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-      signal: ac.signal,
-    });
+    // Lazy import keeps the Supabase client out of server rendering.
+    const auth = AUTH_URLS.has(url) ? await (await import("./authHeader")).authHeader() : {};
+    const send = (payload: unknown) =>
+      fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...auth },
+        body: JSON.stringify(payload),
+        signal: ac.signal,
+      });
+    let res = await send(body);
+    // A guest asking for a list nobody has yet: prove it is a person
+    // (Cloudflare Turnstile, lib/turnstile.ts), then ask once more. If
+    // the check cannot be passed, offer sign-in instead of a dead end.
+    if (res.status === 403 && url === ATTRACTIONS_URL) {
+      const siteKey = await res
+        .json()
+        .then((d: { reason?: string; siteKey?: string }) =>
+          d?.reason === "verify" ? d.siteKey : undefined,
+        )
+        .catch(() => undefined);
+      if (siteKey) {
+        const human = await (await import("./turnstile")).turnstileToken(siteKey);
+        if (human) res = await send({ ...(body as Record<string, unknown>), human });
+        if (!human || res.status === 403) {
+          const err = new Error("Request failed (401)") as Error & { status?: number };
+          err.status = 401;
+          throw err;
+        }
+      }
+    }
     if (!res.ok) {
       // Carry the status ON the error, not only inside its text.
       // Beka 2026-10-15: client-side failures now get reported to

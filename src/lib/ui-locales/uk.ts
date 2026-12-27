@@ -567,6 +567,7 @@ export const UK: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Ваші збереження на цьому пристрої. Додайте ел. пошту та пароль, щоб синхронізувати їх усюди.",
   "auth.listenSignInTitle": "Увійдіть, щоб слухати",
   "auth.listenSignInDesc": "Аудіорозповідь доступна для авторизованих слухачів. Натисніть, щоб продовжити — гостьовий режим теж працює.",
+  "auth.createSignInTitle": "Увійдіть, і ми створимо це для вас",
   "auth.listenSignInCta": "Увійти",
   "auth.saveSignInTitle": "Увійдіть, щоб зберігати",
   "auth.saveSignInDesc": "Увійдіть (або продовжте як гість), щоб ваші збережені тури були привʼязані до акаунта.",

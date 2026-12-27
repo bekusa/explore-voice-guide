@@ -6,6 +6,7 @@ import { callClaude, parseClaudeJson } from "@/lib/anthropic.server";
 import { buildGuideSystem, buildGuideUser } from "@/lib/prompts";
 import { normalizeToCanonicalEnglish } from "@/lib/normalizeAttractionName.server";
 import { findSamePlaceGuide } from "@/lib/guideAlias.server";
+import { requestUserId } from "@/lib/requestUser.server";
 import { describeThrown, logError } from "@/lib/errorLog.server";
 import { normalizeGuidePayload } from "@/lib/guidePostprocess";
 
@@ -116,6 +117,16 @@ export const Route = createFileRoute("/api/guide")({
         if (!key) {
           return jsonResponse({ script: "" }, 200, "MISS", "no-name");
         }
+
+        // A NEW guide is written only for a signed-in user. Beka
+        // 2026-12-27: about nine in ten new guides were triggered by
+        // crawlers opening attraction pages, and they used up the
+        // month's Anthropic budget. Everything above — every guide that
+        // already exists, in every language — stays open to guests; the
+        // page turns this 401 into a sign-in prompt.
+        if (!(await requestUserId(request))) {
+          return jsonResponse({ script: "", reason: "signin" }, 401, "MISS", "signin");
+        }
         try {
           const system = buildGuideSystem();
           const user = buildGuideUser({
@@ -132,7 +143,13 @@ export const Route = createFileRoute("/api/guide")({
           // audible on a 1500-3000 word script. The attractions list
           // stays on Haiku where the structured-list output reads the
           // same either way and the latency win is worth keeping.
-          const text = await callClaude({ system, user, maxTokens: 8192, label: "guide" });
+          const text = await callClaude({
+            system,
+            user,
+            maxTokens: 8192,
+            label: "guide",
+            signedIn: true,
+          });
           // Post-process BEFORE caching so every downstream consumer
           // (cache rows, translations, the response) gets the cleaned
           // payload — see normalizeGuidePayload for what it fixes.

@@ -566,6 +566,7 @@ export const HI: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "आपके सहेजे गए आइटम इस डिवाइस पर हैं। हर जगह सिंक करने के लिए ईमेल + पासवर्ड जोड़ें।",
   "auth.listenSignInTitle": "सुनने के लिए साइन इन करें",
   "auth.listenSignInDesc": "ऑडियो वर्णन साइन इन किए गए श्रोताओं के लिए उपलब्ध है। जारी रखने के लिए टैप करें — अतिथि मोड भी काम करता है।",
+  "auth.createSignInTitle": "साइन इन करें, हम इसे आपके लिए तैयार करेंगे",
   "auth.listenSignInCta": "साइन इन करें",
   "auth.saveSignInTitle": "सहेजने के लिए साइन इन करें",
   "auth.saveSignInDesc": "साइन इन करें (या अतिथि के रूप में जारी रखें) ताकि आपके सहेजे गए टूर किसी खाते से जुड़ जाएँ।",

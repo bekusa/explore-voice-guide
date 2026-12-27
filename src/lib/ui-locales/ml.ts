@@ -588,6 +588,7 @@ export const ML: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "കേൾക്കാൻ സൈൻ ഇൻ ചെയ്യുക",
   "auth.listenSignInDesc":
     "ഓഡിയോ വിവരണം സൈൻ ഇൻ ചെയ്തവർക്കാണ്. തുടരാൻ അമർത്തുക — അതിഥി മോഡും പ്രവർത്തിക്കും.",
+  "auth.createSignInTitle": "സൈൻ ഇൻ ചെയ്യൂ, ഞങ്ങൾ ഇത് നിങ്ങൾക്കായി തയ്യാറാക്കാം",
   "auth.listenSignInCta": "സൈൻ ഇൻ",
   "auth.saveSignInTitle": "സേവ് ചെയ്യാൻ സൈൻ ഇൻ ചെയ്യുക",
   "auth.saveSignInDesc":

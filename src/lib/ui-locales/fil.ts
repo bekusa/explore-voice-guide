@@ -598,6 +598,7 @@ export const FIL: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "Mag-sign in para makinig",
   "auth.listenSignInDesc":
     "Available ang audio narration sa mga naka-sign in. I-tap para magpatuloy — gumagana rin ang Guest mode.",
+  "auth.createSignInTitle": "Mag-sign in at gagawin namin ito para sa iyo",
   "auth.listenSignInCta": "Mag-sign in",
   "auth.saveSignInTitle": "Mag-sign in para mag-save",
   "auth.saveSignInDesc":

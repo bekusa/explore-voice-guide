@@ -584,6 +584,7 @@ export const LT: Partial<Record<UiKey, string>> = {
   "auth.listenSignInTitle": "Prisijunkite, kad klausytumėte",
   "auth.listenSignInDesc":
     "Garso pasakojimas prieinamas prisijungusiems klausytojams. Spustelėkite, kad tęstumėte — tinka ir svečio režimas.",
+  "auth.createSignInTitle": "Prisijunkite ir mes tai sukursime jums",
   "auth.listenSignInCta": "Prisijungti",
   "auth.saveSignInTitle": "Prisijunkite, kad išsaugotumėte",
   "auth.saveSignInDesc":

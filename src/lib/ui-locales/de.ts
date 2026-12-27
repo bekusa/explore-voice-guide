@@ -574,6 +574,7 @@ export const DE: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Deine Speicherungen liegen auf diesem Gerät. Füge E-Mail + Passwort hinzu, damit sie überall synchronisiert werden.",
   "auth.listenSignInTitle": "Zum Anhören anmelden",
   "auth.listenSignInDesc": "Die Audioerzählung ist für angemeldete Hörer verfügbar. Tippe zum Fortfahren — der Gastmodus funktioniert auch.",
+  "auth.createSignInTitle": "Melde dich an und wir erstellen es für dich",
   "auth.listenSignInCta": "Anmelden",
   "auth.saveSignInTitle": "Zum Speichern anmelden",
   "auth.saveSignInDesc": "Melde dich an (oder fahre als Gast fort), damit deine gespeicherten Touren mit einem Konto verknüpft sind.",

@@ -569,6 +569,7 @@ export const NB: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "De lagrede elementene dine er på denne enheten. Legg til e-post + passord for å synkronisere dem overalt.",
   "auth.listenSignInTitle": "Logg inn for å lytte",
   "auth.listenSignInDesc": "Lydfortelling er tilgjengelig for innloggede lyttere. Trykk for å fortsette — gjestemodus fungerer også.",
+  "auth.createSignInTitle": "Logg inn, så lager vi den for deg",
   "auth.listenSignInCta": "Logg inn",
   "auth.saveSignInTitle": "Logg inn for å lagre",
   "auth.saveSignInDesc": "Logg inn (eller fortsett som gjest) for å knytte lagrede turer til en konto.",

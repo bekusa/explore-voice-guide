@@ -53,6 +53,8 @@ export type ErrorKind =
   | "crash"
   /** Browser-side only: an image / script / stylesheet failed to load. */
   | "resource"
+  /** Our own daily Claude limit was reached (ai_daily_limits) — by design, not a fault. */
+  | "budget"
   /** Our own bug or an unclassified upstream status. */
   | "unknown";
 

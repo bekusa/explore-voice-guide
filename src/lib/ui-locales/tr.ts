@@ -572,6 +572,7 @@ export const TR: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Kaydettikleriniz bu cihazda. Her yerde senkronize olmaları için e-posta + şifre ekleyin.",
   "auth.listenSignInTitle": "Dinlemek için giriş yapın",
   "auth.listenSignInDesc": "Sesli anlatım giriş yapan dinleyiciler için kullanılabilir. Devam etmek için dokunun — misafir modu da çalışır.",
+  "auth.createSignInTitle": "Giriş yapın, sizin için hazırlayalım",
   "auth.listenSignInCta": "Giriş yap",
   "auth.saveSignInTitle": "Kaydetmek için giriş yapın",
   "auth.saveSignInDesc": "Kayıtlı turlarınızın bir hesaba bağlı olması için giriş yapın (veya misafir olarak devam edin).",

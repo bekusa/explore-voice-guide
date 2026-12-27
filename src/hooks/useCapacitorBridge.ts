@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import type { AnyRouter } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
+import { pageAfterSignIn } from "@/lib/afterSignIn";
 
 /**
  * Native-platform bridge for the Capacitor-wrapped Android/iOS app.
@@ -127,7 +128,7 @@ export function useCapacitorBridge(router: AnyRouter) {
                 toast.error("Sign-in failed — please try again.");
                 console.error("[OAuth] exchangeCodeForSession failed:", error.message ?? error);
               } else {
-                router.navigate({ to: "/" });
+                router.history.push(pageAfterSignIn());
               }
             });
             return;
@@ -150,7 +151,7 @@ export function useCapacitorBridge(router: AnyRouter) {
                     toast.error("Sign-in failed — please try again.");
                     console.error("[OAuth] setSession failed:", error.message ?? error);
                   } else {
-                    router.navigate({ to: "/" });
+                    router.history.push(pageAfterSignIn());
                   }
                 });
               return;

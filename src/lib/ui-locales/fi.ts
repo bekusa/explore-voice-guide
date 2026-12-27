@@ -569,6 +569,7 @@ export const FI: Partial<Record<UiKey, string>> = {
   "auth.guestModeBlurb": "Tallennuksesi ovat tällä laitteella. Lisää sähköposti + salasana synkronoidaksesi ne kaikkialle.",
   "auth.listenSignInTitle": "Kirjaudu kuunnellaksesi",
   "auth.listenSignInDesc": "Äänikerronta on saatavilla kirjautuneille kuuntelijoille. Napauta jatkaaksesi — vierastila toimii myös.",
+  "auth.createSignInTitle": "Kirjaudu sisään, niin luomme sen sinulle",
   "auth.listenSignInCta": "Kirjaudu",
   "auth.saveSignInTitle": "Kirjaudu tallentaaksesi",
   "auth.saveSignInDesc": "Kirjaudu (tai jatka vieraana), jotta tallennetut kierroksesi liittyvät tiliin.",
