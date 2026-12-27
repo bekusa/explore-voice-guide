@@ -329,7 +329,24 @@ export function needsSignIn(err: unknown): boolean {
   return (err as { status?: number } | null)?.status === 401;
 }
 
-async function postJSON<T>(url: string, body: unknown): Promise<T> {
+/** Requests on their way, by url + body. */
+const inFlight = new Map<string, Promise<unknown>>();
+
+/**
+ * One request at a time for the same question. Beka 2026-12-27: the
+ * results page asked /api/attractions twice on opening — for a new place
+ * that is two paid lists and two Turnstile tick-boxes.
+ */
+function postJSON<T>(url: string, body: unknown): Promise<T> {
+  const key = `${url} ${JSON.stringify(body)}`;
+  const running = inFlight.get(key);
+  if (running) return running as Promise<T>;
+  const p = postOnce<T>(url, body).finally(() => inFlight.delete(key));
+  inFlight.set(key, p);
+  return p;
+}
+
+async function postOnce<T>(url: string, body: unknown): Promise<T> {
   // Wire up an AbortController so the fetch actually stops on timeout
   // instead of leaving a dangling socket. Without this, a hung n8n
   // webhook would keep LoadingMessages cycling indefinitely; Beka

@@ -16,6 +16,8 @@ const TICKBOX_MS = 60_000;
 
 const api = () => (window as unknown as { turnstile?: TurnstileApi }).turnstile;
 let loading: Promise<void> | null = null;
+/** Gives up the check now on screen: a newer request replaces it, so two tick-boxes never stack. */
+let dropCurrent: (() => void) | null = null;
 
 function loadScript(): Promise<void> {
   if (api()) return Promise.resolve();
@@ -36,6 +38,7 @@ function loadScript(): Promise<void> {
 
 /** A one-time token, or null when the check failed, was blocked or took too long. */
 export function turnstileToken(siteKey: string): Promise<string | null> {
+  dropCurrent?.();
   return new Promise((resolve) => {
     let box: HTMLDivElement | null = null;
     let widget: string | null = null;
@@ -43,6 +46,7 @@ export function turnstileToken(siteKey: string): Promise<string | null> {
     const finish = (token: string | null) => {
       if (done) return;
       done = true;
+      if (dropCurrent === drop) dropCurrent = null;
       clearTimeout(timer);
       // Next tick: Turnstile must not be removed from inside its own callback.
       setTimeout(() => {
@@ -56,6 +60,8 @@ export function turnstileToken(siteKey: string): Promise<string | null> {
       resolve(token);
     };
     let timer = setTimeout(() => finish(null), QUIET_MS);
+    const drop = () => finish(null);
+    dropCurrent = drop;
 
     loadScript()
       .then(() => {
