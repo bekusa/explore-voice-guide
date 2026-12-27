@@ -176,11 +176,38 @@ function holdOrDropImage(report: ClientErrorReport, message: string): boolean {
   if (host && (FONT_HOST.test(host) || ANALYTICS_HOST.test(host))) return true;
   if (!/^Failed to load img\b/.test(message) && !isPreloadHint(report, message)) return false;
   if (host && TILE_HOST.test(host)) return true;
+  return holdForHuman(report);
+}
+
+/** Keeps the report until a person touches the page; true while it is held. */
+function holdForHuman(report: ClientErrorReport): boolean {
   if (isAutomated()) return true;
   if (humanSeen) return false;
   watchForHuman();
   if (held.length < MAX_HELD) held.push(report);
   return true;
+}
+
+/**
+ * A js error that says nothing about where it happened: "Script error."
+ * (a script from another site) or a syntax error with no file and no
+ * stack line. Beka 2026-12-28: all 20 such rows of 27 Dec came from one
+ * crawler network opening a new place every few seconds. Held until a
+ * person touches the page, like images; errors that point into our own
+ * code are still sent at once.
+ */
+function isUntraceable(report: ClientErrorReport, message: string): boolean {
+  if (report.source) return false;
+  if (/^(Uncaught )?Script error\.?$/.test(message)) return true;
+  return /^(Uncaught )?SyntaxError\b/.test(message) && !/\n/.test((report.stack ?? "").trim());
+}
+
+/** Lovable's editor preview: a development build only the owner opens. */
+function isEditorPreview(): boolean {
+  return (
+    typeof location !== "undefined" &&
+    /(^|\.)(lovableproject\.com|lovable\.app|lovable\.dev)$/i.test(location.hostname)
+  );
 }
 
 /** Turn any thrown value into one short, useful line. */
@@ -261,12 +288,14 @@ function admit(signature: string): { repeats: number; limitReached: boolean } | 
 export function reportClientError(report: ClientErrorReport): void {
   try {
     if (typeof fetch !== "function") return;
+    if (isEditorPreview()) return;
 
     const message = describe(report.error);
     const status = report.status ?? null;
     const kind = report.kind ?? "network";
 
     if (kind === "resource" && holdOrDropImage(report, message)) return;
+    if (kind === "js" && isUntraceable(report, message) && holdForHuman(report)) return;
 
     // The host is part of a resource signature so that one broken photo
     // source cannot hide another inside the 60 s dedupe window.
