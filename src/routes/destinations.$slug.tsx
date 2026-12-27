@@ -577,7 +577,10 @@ function CityAttractionsSection({
     setItems([]);
     setAllRows([]);
     setPageCount(1);
-    fetchAttractions(query, lang)
+    // Same pause as /results: the first render is English, the visitor's
+    // language comes a moment later — do not ask in both.
+    new Promise((r) => setTimeout(r, 50))
+      .then(() => (cancelled ? [] : fetchAttractions(query, lang)))
       .then((res) => {
         if (cancelled) return;
         const all = Array.isArray(res) ? res.slice(0, CITY_PAGE_SIZE * CITY_MAX_PAGES) : [];

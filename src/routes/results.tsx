@@ -253,11 +253,18 @@ function ResultsPage() {
           });
           setResults([]);
         });
-    void run(0).finally(() => {
-      if (!cancelled) setLoading(false);
-    });
+    // The first render is always English; the visitor's own language
+    // arrives a moment later (useUiLang). Without this pause every
+    // non-English visitor asked twice, in two languages — for a new
+    // place that is two paid lists (Beka 2026-12-27).
+    const timer = setTimeout(() => {
+      void run(0).finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    }, 50);
     return () => {
       cancelled = true;
+      clearTimeout(timer);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, language]);
